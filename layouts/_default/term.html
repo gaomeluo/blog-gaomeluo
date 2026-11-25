@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="row">
+  <div id="main" class="col-mb-12 col-8" role="main">
+    <div class="archive-title">{{ .Title }}</div>
+    {{ $pag := .Paginate .Pages }}
+    {{ range $i, $p := $pag.Pages }}
+      {{ partial "post-card.html" (dict "p" $p "i" $i) }}
+    {{ end }}
+    {{ partial "pagination.html" . }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

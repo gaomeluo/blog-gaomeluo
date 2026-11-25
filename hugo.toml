@@ -1,0 +1,69 @@
+# ============================================
+# 么罗博客 — Hugo 配置
+# 静态生成 + Cloudflare Pages 托管
+# 原 Typecho 博客迁移（域名 blog.gaomeluo.com）
+# ============================================
+
+baseURL = "https://blog.gaomeluo.com/"
+languageCode = "zh-CN"
+title = "么罗博客"
+defaultContentLanguage = "zh"
+summaryLength = 60
+
+# ===== 站点副标题（顶栏/横幅用） =====
+[params]
+  description = "不要问我搞么罗，我都不知道要搞么罗~"
+
+# ===== 永久链接：1:1 还原原 Typecho 结构 =====
+[permalinks]
+  posts = "/archives/:slug/"   # 文章  → /archives/{slug}/
+  pages = "/:slug/"            # 独立页面（content/pages/ 的 section 即 pages）→ /{slug}/
+  categories = "/:slug/"      # 分类 term 页（content/categories/<slug>/）→ /{slug}/
+
+# ===== 分类法 =====
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# ===== 分页 =====
+[pagination]
+  pagerSize = 12
+
+# ===== 输出格式 =====
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+# ===== Markdown 渲染（允许原站 HTML / 图片标签）=====
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+    guessSyntax = true
+    style = "github"
+
+# ===== 顶部菜单（手写维护，对齐原 Typecho 站导航）=====
+[menus]
+  [[menus.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menus.main]]
+    name = "猿码"
+    url = "/yuanma/"
+    weight = 2
+  [[menus.main]]
+    name = "福利"
+    url = "/fuli/"
+    weight = 3
+  [[menus.main]]
+    name = "优惠券"
+    url = "/daijinqun/"
+    weight = 4
+  [[menus.main]]
+    name = "资源"
+    url = "/ziyuan/"
+    weight = 5

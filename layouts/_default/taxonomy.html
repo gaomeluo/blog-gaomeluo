@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="row">
+  <div id="main" class="col-mb-12 col-8" role="main">
+    <div class="archive-title">{{ .Title }}</div>
+    <div class="post-content">
+      <ul class="widget-list">
+        {{ range .Site.Taxonomies.categories }}
+          <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>（{{ .Pages | len }}）</li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

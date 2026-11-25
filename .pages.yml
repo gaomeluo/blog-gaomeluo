@@ -1,0 +1,93 @@
+# ============================================
+# Pages CMS 配置（浏览器写作后台，跑在 Cloudflare Pages）
+# 在线编辑：app.pagescms.org  →  授权 GitHub 仓库即可
+# 本文件必须放在仓库根目录
+# ============================================
+
+# ---- 媒体（图片）存放：对齐原 Typecho 的 usr/uploads ----
+# name 供正文富文本/图片按钮引用；input = 仓库内目录；output = 对外访问 URL 前缀
+media:
+  name: uploads
+  input: static/usr/uploads
+  output: /usr/uploads
+  extensions: [png, jpg, jpeg, gif, webp, svg]
+
+# ---- 内容集合 ----
+content:
+  # 文章 → content/posts/{slug}.md → 网址 /archives/{slug}/
+  - name: posts
+    label: 文章
+    type: collection
+    path: content/posts
+    filename: "{fields.slug}.md"
+    format: yaml-frontmatter
+    view:
+      fields: [title, date, draft]
+    fields:
+      - { name: title, label: 标题, type: string, required: true }
+      - { name: slug, label: 固定链接(slug), type: string, required: true }
+      # 日期格式对齐仓库内现有数据（无时区）
+      - { name: date, label: 日期, type: date, options: { format: yyyy-MM-dd'T'HH:mm:ss, time: true } }
+      - { name: draft, label: 草稿, type: boolean, default: true }
+      - { name: description, label: 摘要, type: text }
+      # 分类：用 select + list:true（可多选），显式 value/label
+      #   - 存的还是原 slug（yuanma / fuli / daijinqun / ziyuan），URL 不变
+      #   - 下拉里显示中文，方便你选
+      - name: categories
+        label: 分类
+        type: select
+        list: true
+        options:
+          values:
+            - value: yuanma
+              label: 猿码
+            - value: fuli
+              label: 福利
+            - value: daijinqun
+              label: 优惠券
+            - value: ziyuan
+              label: 资源
+      # 标签：自由标签（Hugo 自动生成 /tags/<标签>/ 页）
+      - name: tags
+        label: 标签
+        type: select
+        list: true
+        options:
+          values:
+            - value: vpn
+              label: VPN
+            - value: 教程
+              label: 教程
+            - value: 影视
+              label: 影视
+            - value: 工具
+              label: 工具
+            - value: 资源
+              label: 资源
+            - value: chatgpt
+              label: ChatGPT
+      # 正文：markdown 类型（原样保存，支持代码高亮）
+      #   加链接：[显示文字](网址)
+      #   代码块：用 ```语言 开头、``` 结尾 包裹
+      - name: body
+        label: 正文
+        type: markdown
+        description: "支持 Markdown：加链接用 [文字](网址)；代码用 ```语言 包裹可语法高亮；保存即生效。"
+
+  # 独立页面 → content/pages/{slug}.md → 网址 /{slug}/
+  - name: pages
+    label: 独立页面
+    type: collection
+    path: content/pages
+    filename: "{fields.slug}.md"
+    format: yaml-frontmatter
+    view:
+      fields: [title, draft]
+    fields:
+      - { name: title, label: 标题, type: string, required: true }
+      - { name: slug, label: 固定链接(slug), type: string, required: true }
+      - { name: draft, label: 草稿, type: boolean, default: false }
+      - name: body
+        label: 正文
+        type: markdown
+        description: "支持 Markdown：加链接用 [文字](网址)；代码用 ```语言 包裹可语法高亮。"
