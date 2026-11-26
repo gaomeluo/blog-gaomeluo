@@ -10,7 +10,7 @@ views: 15830
 
 
 
-![macfolx.png](https://image.gaomeluo.com/blog/2018/11/macfolx.png)
+![macfolx.png](https://img.inurl.link/i/725dbaf2-9bf9-4fcc-bf33-3eb098ab28f2)
 
 
 

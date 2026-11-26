@@ -12,7 +12,7 @@ views: 825
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1723370162.png)
+![](https://img.inurl.link/i/e9e30417-ff7f-4324-84cf-21d5bc2ac8ea)
 
 
 

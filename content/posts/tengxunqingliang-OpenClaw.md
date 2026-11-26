@@ -34,7 +34,7 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-![](https://image.gaomeluo.com/blog/2026/05/1779809671.png)
+![](https://img.inurl.link/i/d4bfd1f0-8354-4db8-9c14-6e8fc68eae76)
 
 
 
@@ -42,7 +42,7 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-![](https://image.gaomeluo.com/blog/2026/05/1779809708.png)
+![](https://img.inurl.link/i/23be0374-d0b2-49de-8267-2d286c0a2e7a)
 
 
 
@@ -50,7 +50,7 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-![](https://image.gaomeluo.com/blog/2026/05/1779809732.png)
+![](https://img.inurl.link/i/ffe7485b-c441-4a17-b00a-49200980e7a7)
 
 
 
@@ -58,7 +58,7 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-![](https://image.gaomeluo.com/blog/2026/05/1779809743.png)
+![](https://img.inurl.link/i/69d79c25-73dd-418d-8a32-863291b26e55)
 
 
 
@@ -72,7 +72,7 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-![](https://image.gaomeluo.com/blog/2026/05/1779809769.png)
+![](https://img.inurl.link/i/56fc305e-21a4-453c-bf66-9fab38173de4)
 
 
 
@@ -80,7 +80,7 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-![](https://image.gaomeluo.com/blog/2026/05/1779809802.png)
+![](https://img.inurl.link/i/9fa6aa63-1f5a-467f-b510-6f91c1fe7fca)
 
 
 

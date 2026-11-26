@@ -26,7 +26,7 @@ views: 7279
 
 
 
-![Linux01.png](https://image.gaomeluo.com/blog/2019/11/Linux01.png)
+![Linux01.png](https://img.inurl.link/i/39916efe-9dc8-4eb8-9af5-d704298e4016)
 
 
 
@@ -34,7 +34,7 @@ views: 7279
 
 
 
-![Linux02.png](https://image.gaomeluo.com/blog/2019/11/Linux02.png)
+![Linux02.png](https://img.inurl.link/i/4e89fa0e-bbca-4082-aa78-9151853fcbf1)
 
 
 
@@ -42,7 +42,7 @@ views: 7279
 
 
 
-![Linux03.png](https://image.gaomeluo.com/blog/2019/11/Linux03.png)
+![Linux03.png](https://img.inurl.link/i/972d8cae-c657-4aed-b823-4f7c63335238)
 
 
 
@@ -50,7 +50,7 @@ views: 7279
 
 
 
-![Linux04.png](https://image.gaomeluo.com/blog/2019/11/Linux04.png)
+![Linux04.png](https://img.inurl.link/i/5e879a12-3921-4cb6-9179-6c6044b1af25)
 
 
 
@@ -62,7 +62,7 @@ views: 7279
 
 
 
-![Linux05.png](https://image.gaomeluo.com/blog/2019/11/Linux05.png)
+![Linux05.png](https://img.inurl.link/i/dedefa65-ecde-41e4-b48b-4f1155d8cbe8)
 
 
 

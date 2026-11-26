@@ -96,7 +96,7 @@ sudo apt upgrade -y
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694135786.png)
+![](https://img.inurl.link/i/8daca05d-0a41-4c8b-9b1f-418a82d8f2af)
 
 
 
@@ -116,7 +116,7 @@ sudo apt install nagios4 nagios-plugins
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1694135846.png)
+![](https://img.inurl.link/i/e3b988ce-25df-437a-a663-a51601b6539d)
 
 
 
@@ -140,7 +140,7 @@ sudo systemctl restart apache2
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694135920.png)
+![](https://img.inurl.link/i/539be66a-ee1e-40c6-aade-61ebcc0ddc3d)
 
 
 
@@ -158,7 +158,7 @@ sudo systemctl start nagios
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136097.png)
+![](https://img.inurl.link/i/c837f5f5-0b56-41a2-bce9-b0fe3e48642b)
 
 
 
@@ -176,7 +176,7 @@ sudo systemctl enable nagios
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136146.png)
+![](https://img.inurl.link/i/590486d6-cc7a-4827-83dc-3e680a831b80)
 
 
 
@@ -188,7 +188,7 @@ sudo systemctl start apache2
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136178.png)
+![](https://img.inurl.link/i/33a5af9a-a644-4f6e-9740-6a4443ad5c25)
 
 
 
@@ -218,7 +218,7 @@ sudo systemctl start apache2
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136237.png)
+![](https://img.inurl.link/i/277baefe-7c28-490b-bade-e19cc1689f4a)
 
 
 
@@ -246,7 +246,7 @@ http://fosslinux/nagios
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136307.png)
+![](https://img.inurl.link/i/7f0f0be3-3717-4729-993d-608c98b2d31c)
 
 
 
@@ -254,7 +254,7 @@ http://fosslinux/nagios
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136326.png)
+![](https://img.inurl.link/i/98599ff6-0c91-4a43-be93-7d0d6217deb9)
 
 
 
@@ -286,7 +286,7 @@ sudo apt install build-essential apache2 php libgd-dev libapache2-mod-php libper
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136516.png)
+![](https://img.inurl.link/i/8878778c-4187-439a-898f-4b715cc06d79)
 
 
 
@@ -336,7 +336,7 @@ cd nagios-4.4.6
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136589.png)
+![](https://img.inurl.link/i/498b9fab-75a4-4844-9739-2db584cb45a0)
 
 
 
@@ -378,7 +378,7 @@ sudo make install-webconf
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136629.png)
+![](https://img.inurl.link/i/ca9323dc-632b-42e5-a1d9-263033d636f7)
 
 
 
@@ -404,7 +404,7 @@ sudo systemctl restart apache2
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136749.png)
+![](https://img.inurl.link/i/79c0ee99-6762-401e-9643-fc98e00f1d0b)
 
 
 
@@ -422,13 +422,13 @@ systemctl start和systemctl enable命令启动 Nagios 服务并将其配置为�
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136800.png)
+![](https://img.inurl.link/i/e6e20f93-703b-4add-8642-9077d463bda6)
 
 
 
 **设置通知：**在“联系人”部分中配置通知设置，以便在出现问题时通过电子邮件、短信或其他方式接收警报。这可以确保在发生重大事件时及时通知相关人员。
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136819.png)
+![](https://img.inurl.link/i/ff64b48c-1c69-425f-a3d7-19d8d7652366)
 
 
 
@@ -436,7 +436,7 @@ systemctl start和systemctl enable命令启动 Nagios 服务并将其配置为�
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136847.png)
+![](https://img.inurl.link/i/5b6f325c-ce29-4e1c-9455-2cf46d7472c3)
 
 
 
@@ -468,7 +468,7 @@ sudo systemctl stop apache2
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136937.png)
+![](https://img.inurl.link/i/a3c07c94-1621-4f5c-bcc7-29c0a6caad68)
 
 
 
@@ -486,7 +486,7 @@ sudo apt remove nagios4 nagios-plugins
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694136981.png)
+![](https://img.inurl.link/i/04cee649-6c1e-4c89-bcc8-fd5ea30fc234)
 
 
 
@@ -506,7 +506,7 @@ sudo rm -rf /etc/nagios
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/09/1694137130.png)
+![](https://img.inurl.link/i/fe1e8594-12d6-458f-9641-3a4e3db78aeb)
 
 这些命令删除 Nagios 安装目录和配置文件，确保彻底删除。
 

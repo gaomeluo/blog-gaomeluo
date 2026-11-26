@@ -8,7 +8,7 @@ views: 651
 ---
 o&o diskrecovery中文版是一款独具特色的存贮设备数据恢复软件,能直接恢复硬盘、存储卡、数码相机中的文件，只要没有被重复填写数据,即时已经进行了格式化，O&O DiskRecovery也能救你于水火。能辨别修复包括Word 文档、Excel表格、Access数据库和各种常用图形、图像、电影、音乐(JPEG,AVI,MPEG,MP3,WAV,BMP,TIFF,Corel Draw,Photoshop,Framemaker,Adobe Illustrator,and many more)在内300余种文件格式。
 
-![](https://image.gaomeluo.com/blog/2024/11/1732361977.png)
+![](https://img.inurl.link/i/33e985fc-1a46-4ab1-a10e-cf683934c863)
 
 
 
@@ -24,7 +24,7 @@ o&o diskrecovery中文版是一款独具特色的存贮设备数据恢复软件,
 
   
 
-![](https://image.gaomeluo.com/blog/2024/11/1732362064.png)
+![](https://img.inurl.link/i/d14ea854-1d54-4c6a-ad3d-7962c5d8743e)
 
 
 
@@ -32,7 +32,7 @@ o&o diskrecovery中文版是一款独具特色的存贮设备数据恢复软件,
 
 
 
-![](https://image.gaomeluo.com/blog/2024/11/1732362098.png)
+![](https://img.inurl.link/i/a95f9c77-db81-4abb-a179-2f43a05c9458)
 
 
 

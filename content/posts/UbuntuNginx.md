@@ -70,7 +70,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693808916.png)
+![](https://img.inurl.link/i/08e7b953-13e4-4600-ad05-0d82a398bf49)
 
 
 
@@ -100,7 +100,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693808977.png)
+![](https://img.inurl.link/i/390b0483-9b0c-42a0-86e5-63c70ef4fb2a)
 
 
 
@@ -132,7 +132,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693809159.png)
+![](https://img.inurl.link/i/dcd8b487-c4e2-4c0c-9bb0-5eef66a2913b)
 
 
 
@@ -158,7 +158,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693809221.png)
+![](https://img.inurl.link/i/b60af3f9-09ac-44d3-bde2-cec5d7c785dd)
 
 
 
@@ -186,7 +186,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693809295.png)
+![](https://img.inurl.link/i/b991790c-f992-4ce4-b2a2-5f4c4682e7f5)
 
 
 
@@ -276,7 +276,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693809453.png)
+![](https://img.inurl.link/i/f84e42fa-ba7b-4b61-95d0-d784a480eb44)
 
 
 
@@ -310,7 +310,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693809535.png)
+![](https://img.inurl.link/i/19f7b4c4-0cbf-4032-b14f-3573a66324f8)
 
 
 
@@ -324,7 +324,7 @@ Nginx 在 Ubuntu 存储库中可用。因此，您不需要添加任何其他第
 
 
 
-![](https://image.gaomeluo.com/blog/2023/09/1693809579.png)
+![](https://img.inurl.link/i/90260860-91e6-469b-90a2-8573a9d6385f)
 
 
 

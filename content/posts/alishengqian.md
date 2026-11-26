@@ -22,7 +22,7 @@ views: 4703
 
 #### 或者直接用手机浏览器直接扫描下方二维码
 
-![](https://image.gaomeluo.com/aliyun/2019/05/62BF7FB0.jpg)
+![](https://img.inurl.link/i/60789ffd-dc31-46a4-b73d-93275b5234da)
 
 
 
@@ -34,7 +34,7 @@ views: 4703
 
 #### 3、依次领取9折折扣码，以及下方的代金券
 
-![](https://image.gaomeluo.com/aliyun/2019/05/05BFE72737.jpg)
+![](https://img.inurl.link/i/67dcb5bf-dbce-4aa4-b8da-8c669d2f94d9)
 
 
 

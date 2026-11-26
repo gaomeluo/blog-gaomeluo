@@ -8,7 +8,7 @@ views: 629
 ---
 这款工具非常强大，可以实现“语音识别、字幕翻译、AI配音、人声分离、音频翻译、视频翻译”等功能。
 
-![](https://image.gaomeluo.com/blog/2025/01/1735979135.png)
+![](https://img.inurl.link/i/3c15b4fa-e975-49db-9eaf-7ef7416783ab)
 
 另外，这款工具是免费在线可用的，不需要自己提供GPU资源！平时有一些小量需求或者偶尔使用的用户可以收藏了。举个例子，如下：
 
@@ -18,7 +18,7 @@ views: 629
 
 
 
-![](https://image.gaomeluo.com/blog/2025/01/1735979270.png)
+![](https://img.inurl.link/i/a776f476-cb3b-4c26-92f4-c33a1e7c71f3)
 
 
 
@@ -30,7 +30,7 @@ views: 629
 
 
 
-![](https://image.gaomeluo.com/blog/2025/01/1735979818.png)
+![](https://img.inurl.link/i/cba8cd01-28c3-45cc-9943-10e30d5277bf)
 
 
 
@@ -38,7 +38,7 @@ views: 629
 
 
 
-![](https://image.gaomeluo.com/blog/2025/01/1735979898.png)
+![](https://img.inurl.link/i/789d0bc4-9804-496b-81e7-178fc3890087)
 
 
 
@@ -54,7 +54,7 @@ views: 629
 
 
 
-![](https://image.gaomeluo.com/blog/2025/01/1735979674.png)
+![](https://img.inurl.link/i/7d226310-9a95-4a36-b257-b8a596682b34)
 
 #####积分说明
 

@@ -40,7 +40,7 @@ views: 11860
 
 
 
-![banwagong001.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong001.jpg)
+![banwagong001.jpg](https://img.inurl.link/i/b18aad79-a967-4666-a9e2-8d2f7fd8ea32)
 
 
 
@@ -48,7 +48,7 @@ views: 11860
 
 
 
-![banwagong002.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong002.jpg)
+![banwagong002.jpg](https://img.inurl.link/i/b226d067-eeb5-4290-ab6b-f9a91401afad)
 
 
 
@@ -56,7 +56,7 @@ views: 11860
 
 
 
-![banwagong003.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong003.jpg)
+![banwagong003.jpg](https://img.inurl.link/i/0ccd7cec-f332-4be2-94ee-ca7b9c166173)
 
 
 
@@ -64,7 +64,7 @@ views: 11860
 
 
 
-![banwagong004.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong004.jpg)
+![banwagong004.jpg](https://img.inurl.link/i/9a8928e6-f1b5-4606-bd52-32ba7c317a9d)
 
 
 
@@ -72,7 +72,7 @@ views: 11860
 
 
 
-![banwagong005.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong005.jpg)
+![banwagong005.jpg](https://img.inurl.link/i/c6e3e308-4a86-4cbf-ad3f-d9d5f902142d)
 
 
 
@@ -80,11 +80,11 @@ views: 11860
 
 
 
-![banwagong006.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong006.jpg)
+![banwagong006.jpg](https://img.inurl.link/i/b8d763a2-35a9-4685-95fa-b6e303fec67e)
 
 
 
-![banwagong007.jpg](https://image.gaomeluo.com/blog/2018/12/banwagong007.jpg)
+![banwagong007.jpg](https://img.inurl.link/i/0cbac6d4-7c41-41c2-a58c-1cee4fdf637a)
 
 
 

@@ -6,7 +6,7 @@ draft: false
 categories: ["fuli", "ziyuan"]
 views: 763
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1724576562.png)
+![](https://img.inurl.link/i/36323df6-f3ca-4a67-92fc-f50af5e83277)
 
 
 
@@ -24,11 +24,11 @@ views: 763
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724576634.png)
+![](https://img.inurl.link/i/540470ab-72e3-436f-9706-f2587dd918c7)
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724576662.png)
+![](https://img.inurl.link/i/2fc8a6aa-7595-488b-b39f-12b6c9b33229)
 
 
 

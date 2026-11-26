@@ -6,7 +6,7 @@ draft: false
 categories: ["fuli", "daijinqun"]
 views: 4323
 ---
-![20191028213253.png](https://image.gaomeluo.com/blog/2019/10/20191028213253.png)
+![20191028213253.png](https://img.inurl.link/i/936d3b66-2f9d-4885-a850-3c8ec84c13b1)
 
 > 11月6-7日，由腾讯云发起的首届Techo开发者大会将在北京嘉里大酒店火热来袭！
 

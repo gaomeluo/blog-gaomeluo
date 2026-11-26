@@ -50,7 +50,7 @@ sudo systemctl status ssh
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1693373072.png)
+![](https://img.inurl.link/i/4433455a-2fb9-416e-a34d-a79047e65d0c)
 
 检查systemctl服务状态
 
@@ -96,7 +96,7 @@ sudo passwd sftpuser
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/08/1693373613.png)
+![](https://img.inurl.link/i/f6996bde-7fc5-425b-997b-21bc2d0e3b81)
 
 创建专用 SFTP 组和用户
 
@@ -136,7 +136,7 @@ ForceCommand internal-sftp
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/08/1693373878.png)
+![](https://img.inurl.link/i/4685e1b7-1894-4d00-856f-2975de7d871c)
 
 配置sftp服务
 
@@ -182,7 +182,7 @@ sudo systemctl restart ssh
 
 ```
 
-![](https://image.gaomeluo.com/blog/2023/08/1693374253.png)
+![](https://img.inurl.link/i/a28061c8-7c03-447a-ac6a-9f1a25833016)
 
 调整目录权限并重启SSH服务
 
@@ -200,7 +200,7 @@ sftp sftpuser@your_server_ip
 
 sftpuser出现提示时输入您设置的密码。
 
-![](https://image.gaomeluo.com/blog/2023/08/1693374364.png)
+![](https://img.inurl.link/i/b5d8782f-f4be-4d20-ad1d-b245837b22f3)
 
 
 

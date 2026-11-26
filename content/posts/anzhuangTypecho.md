@@ -90,7 +90,7 @@ Typecho官网下载地址：`https://typecho.org/`
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725790204.png)
+![](https://img.inurl.link/i/fb1c90bc-5a33-4f5b-a531-d15900f88c62)
 
 
 
@@ -98,7 +98,7 @@ Typecho官网下载地址：`https://typecho.org/`
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725790268.png)
+![](https://img.inurl.link/i/13b9f151-e050-429e-ac63-fc89d3bf2e0d)
 
 
 
@@ -106,7 +106,7 @@ Typecho官网下载地址：`https://typecho.org/`
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725790304.png)
+![](https://img.inurl.link/i/5a702ea8-f0d8-473b-b1f5-494c0cba180e)
 
 
 
@@ -114,7 +114,7 @@ Typecho官网下载地址：`https://typecho.org/`
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725790335.png)
+![](https://img.inurl.link/i/67caec16-83e7-49b5-99ae-e2025ea13e17)
 
 
 
@@ -122,7 +122,7 @@ Typecho官网下载地址：`https://typecho.org/`
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725790360.png)
+![](https://img.inurl.link/i/ad90ac3e-7c9d-4c8d-b081-c951aee9485f)
 
 
 
@@ -130,7 +130,7 @@ Typecho官网下载地址：`https://typecho.org/`
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725790396.png)
+![](https://img.inurl.link/i/f3ac1752-750e-4bf9-bc6e-ff66069f7529)
 
 
 

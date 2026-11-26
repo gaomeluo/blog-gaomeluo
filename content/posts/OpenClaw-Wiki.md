@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 446
 ---
-![](https://image.gaomeluo.com/blog/2026/06/1781271409.png)
+![](https://img.inurl.link/i/c57645b7-a463-4881-99ee-ace7bf1c608b)
 
 
 
@@ -34,7 +34,7 @@ Andrej Karpathy 在 2026 年 4 月提出了一个更聪明的模式——**LLM W
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781271477.png)
+![](https://img.inurl.link/i/1980cf18-360c-44d1-9e96-01fd1a3e01e5)
 
 
 
@@ -42,7 +42,7 @@ Andrej Karpathy 在 2026 年 4 月提出了一个更聪明的模式——**LLM W
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781271494.png)
+![](https://img.inurl.link/i/38f7740a-f0db-4391-8c03-6232dc6f5aba)
 
 
 
@@ -94,7 +94,7 @@ Karpathy 提出了经典的三层架构：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781271593.png)
+![](https://img.inurl.link/i/d830e569-b414-4283-b56b-9715dc6e52bd)
 
 
 
@@ -102,7 +102,7 @@ Karpathy 提出了经典的三层架构：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781271684.png)
+![](https://img.inurl.link/i/23264e81-50bb-4fcf-bc73-d5cdd39ba9e3)
 
 
 
@@ -120,7 +120,7 @@ Karpathy 提出了经典的三层架构：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781271749.png)
+![](https://img.inurl.link/i/e2b3cf1c-eff8-4072-a1f4-4bbe4c3da2ae)
 
 
 
@@ -176,7 +176,7 @@ Lint（检查）：定期让 LLM 做健康检查
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781271806.png)
+![](https://img.inurl.link/i/b52e4b12-783f-45e0-8d49-784c61aae9e6)
 
 
 
@@ -304,7 +304,7 @@ LLM 不会无聊、不会忘记更新交叉引用、一次可以触及 15 个文
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272135.png)
+![](https://img.inurl.link/i/d135d0f3-da2c-4e42-ac4d-e10ffaadcc14)
 
 
 
@@ -314,7 +314,7 @@ LLM 不会无聊、不会忘记更新交叉引用、一次可以触及 15 个文
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272163.png)
+![](https://img.inurl.link/i/8ccf6edf-06ee-40a6-bb89-fb1ae85424dc)
 
 
 
@@ -366,7 +366,7 @@ Firecrail 的问题：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272260.png)
+![](https://img.inurl.link/i/5224c9b2-0b7e-492e-9177-79237fbee012)
 
 
 
@@ -436,7 +436,7 @@ Firecrail 的问题：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272415.png)
+![](https://img.inurl.link/i/877936b9-0921-4635-bcc5-0cb952d05ad2)
 
 
 
@@ -446,7 +446,7 @@ Firecrail 的问题：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272436.png)
+![](https://img.inurl.link/i/d22afb95-6940-464e-ab19-2e365e15586b)
 
 
 
@@ -516,7 +516,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272545.png)
+![](https://img.inurl.link/i/c545b895-bb4f-425f-a263-51f520003b38)
 
 
 
@@ -682,7 +682,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 **技术栈总结**：
 
-![](https://image.gaomeluo.com/blog/2026/06/1781272883.png)
+![](https://img.inurl.link/i/542faf51-a5fe-4d34-9281-088ebe071f74)
 
 
 

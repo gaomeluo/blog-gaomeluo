@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 321
 ---
-![](https://image.gaomeluo.com/blog/2026/06/1780927635.png)
+![](https://img.inurl.link/i/4baa6a00-515a-4ef5-9af6-28bc8abe7374)
 
 ##一、前期准备：
 
@@ -34,7 +34,7 @@ OpenClaw本身不直接连接QQ，需要通过“QQ机器人”作为中间桥�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780927791.png)
+![](https://img.inurl.link/i/201d9334-477f-4aa0-afd2-7ba92b5d0b7e)
 
 
 
@@ -44,7 +44,7 @@ OpenClaw本身不直接连接QQ，需要通过“QQ机器人”作为中间桥�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780928002.png)
+![](https://img.inurl.link/i/7c8ad34a-f603-4f1c-ae81-862f23f2f771)
 
 
 
@@ -56,7 +56,7 @@ AppSecret
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780929395.png)
+![](https://img.inurl.link/i/d3839d95-4585-4aa9-9e2c-863d1054973b)
 
 
 
@@ -78,11 +78,11 @@ AppSecret
 
 （如果你是自己在云服务器上搭建的OpenClaw，参考教程：**[【教程】手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "【教程】手把手教你在云服务器上安装openclaw")**）
 
-![](https://image.gaomeluo.com/blog/2026/06/1780929375.png)
+![](https://img.inurl.link/i/3be81aed-32cf-470a-bae8-5b7a9253b582)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780929149.png)
+![](https://img.inurl.link/i/881158c6-e770-4428-b80a-314550d1758e)
 
 
 
@@ -90,7 +90,7 @@ AppSecret
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780929440.png)
+![](https://img.inurl.link/i/f5759e1d-0d4b-4484-9197-c5750a0ca261)
 
 
 
@@ -106,7 +106,7 @@ AppSecret
 
 ####阿里云的位置大概如下：
 
-![](https://image.gaomeluo.com/blog/2026/06/1780930578.png)
+![](https://img.inurl.link/i/9cd7cacd-3813-4aa4-9224-bb3c6aeeb04b)
 
 
 
@@ -116,7 +116,7 @@ AppSecret
 
 ####腾讯云的位置大概如下：
 
-![](https://image.gaomeluo.com/blog/2026/06/1780930664.png)
+![](https://img.inurl.link/i/1cdef80e-4385-4688-baf9-d7f1546d4339)
 
 
 
@@ -136,7 +136,7 @@ AppSecret
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780930917.png)
+![](https://img.inurl.link/i/1f798a66-9883-4542-bbf9-a54c63316886)
 
 
 

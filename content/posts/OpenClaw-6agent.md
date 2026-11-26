@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 316
 ---
-![](https://image.gaomeluo.com/blog/2026/05/1780148998.png)
+![](https://img.inurl.link/i/db20b446-9984-48f6-b294-bea0a10adf60)
 
 
 
@@ -40,7 +40,7 @@ views: 316
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017099.png)
+![](https://img.inurl.link/i/0cb0514d-b877-4f63-acb7-e9aa7be62af2)
 
 
 
@@ -76,7 +76,7 @@ Task Watcher 异步监控— Agent 承诺"审核通过后通知你"但实际做�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017155.png)
+![](https://img.inurl.link/i/271a0ade-7204-4cac-bf83-8b7767dd622d)
 
 
 
@@ -88,7 +88,7 @@ Task Watcher 异步监控— Agent 承诺"审核通过后通知你"但实际做�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017261.png)
+![](https://img.inurl.link/i/9d107d8d-f435-4525-b7e7-d7bd65c15b77)
 
 
 
@@ -100,7 +100,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017278.png)
+![](https://img.inurl.link/i/a66919e9-ded6-40fc-a7a3-5a0b520995a8)
 
 #####AI 哨兵（ainews）— 情报中枢
 
@@ -114,9 +114,9 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017299.png)
+![](https://img.inurl.link/i/b47910ac-cc04-48d5-867f-c0d8988cc154)
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017320.png)
+![](https://img.inurl.link/i/ec5eb4e3-0ca9-4b72-ae56-338225c2af95)
 
 
 
@@ -136,7 +136,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017439.png)
+![](https://img.inurl.link/i/ecba003b-9b81-4e39-9ba5-17b48adddbc8)
 
 
 
@@ -164,7 +164,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017531.png)
+![](https://img.inurl.link/i/887028d1-7e5b-435c-9635-de1eff03fb11)
 
 
 
@@ -172,7 +172,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017598.png)
+![](https://img.inurl.link/i/4cd069e5-7199-4833-b793-cdd4a352eca3)
 
 
 
@@ -192,7 +192,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017654.png)
+![](https://img.inurl.link/i/ba5e6d2e-4ce1-4e61-8df2-5e45148ddd31)
 
 
 
@@ -204,11 +204,11 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017679.png)
+![](https://img.inurl.link/i/c703265b-2496-411f-a9b2-2bfed5e7a8e5)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017692.png)
+![](https://img.inurl.link/i/bd2d8ab3-bf4a-487c-8e31-86392ff7d5e1)
 
 
 
@@ -236,7 +236,7 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017751.png)
+![](https://img.inurl.link/i/5ea9c24e-f755-4fb9-9543-422bb2108328)
 
 
 
@@ -248,7 +248,7 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017789.png)
+![](https://img.inurl.link/i/1fe12e05-ba20-422b-8871-5d9bc9474a47)
 
 
 
@@ -380,7 +380,7 @@ Agent 7×24 运行，session 会持续膨胀——你设计得再好，运行一
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781017956.png)
+![](https://img.inurl.link/i/cb8c703e-bb27-474d-9c0c-8ba33d890ac3)
 
 
 
@@ -436,7 +436,7 @@ chatbot 和 Agent 的分水岭就在这里：Agent 应该能从错误中学习�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018059.png)
+![](https://img.inurl.link/i/6c2820a2-534c-44d9-ba6f-f4fc21733bc1)
 
 
 
@@ -444,7 +444,7 @@ chatbot 和 Agent 的分水岭就在这里：Agent 应该能从错误中学习�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018094.png)
+![](https://img.inurl.link/i/fb3947bc-d9eb-46fc-a994-fee00982afb2)
 
 
 
@@ -498,7 +498,7 @@ SOUL.md 修改— 需要用户确认（Agent 不能自己改自己的"宪法"）
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018135.png)
+![](https://img.inurl.link/i/e075cb7c-4ace-43d8-8403-f5769c41f778)
 
 
 
@@ -510,7 +510,7 @@ Zoe 每周还会做记忆系统维护——分析各 Agent 的 MEMORY 状态，�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018156.png)
+![](https://img.inurl.link/i/f68cf50e-2ce0-4f1d-acdf-eeb5a6ee61dc)
 
 
 
@@ -532,7 +532,7 @@ L5 的 ontology 知识图谱记录实体关系（Agent/Task/MarketInsight/Decisi
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018190.png)
+![](https://img.inurl.link/i/6e215097-7a4f-4d52-a35f-19ec6488c698)
 
 
 
@@ -540,7 +540,7 @@ L5 的 ontology 知识图谱记录实体关系（Agent/Task/MarketInsight/Decisi
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018211.png)
+![](https://img.inurl.link/i/5e68f871-4ae3-4d3e-bff9-80e7d9a36da8)
 
 
 
@@ -556,11 +556,11 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018230.png)
+![](https://img.inurl.link/i/58bead6a-a619-4606-af81-21ce4f854347)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018242.png)
+![](https://img.inurl.link/i/1067ee8c-60bf-4568-b166-7afdf4d94e86)
 
 
 
@@ -572,7 +572,7 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018260.png)
+![](https://img.inurl.link/i/0362a5d0-63cc-4876-b6d8-febceabea909)
 
 
 
@@ -592,7 +592,7 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018304.png)
+![](https://img.inurl.link/i/d04f1c49-d823-4f66-a392-6eeada80e8d0)
 
 
 
@@ -608,7 +608,7 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-![12132.png](https://image.gaomeluo.com/blog/2026/06/12132.png)
+![12132.png](https://img.inurl.link/i/92137021-e4ed-47af-9be2-8e5568d16970)
 
 
 
@@ -652,7 +652,7 @@ Step 1 — Zoe 发起议题 + Macro/Trading 按协议 confirmed：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018452.png)
+![](https://img.inurl.link/i/b9433818-b0c9-4de6-992b-07c3d6df40ee)
 
 
 
@@ -660,7 +660,7 @@ Step 2 — Trading 基于 Macro 研判给出详细策略（confirmed 输出）�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018475.png)
+![](https://img.inurl.link/i/dca7d682-3ffa-41f3-8bb6-ac9150f3c343)
 
 
 
@@ -668,7 +668,7 @@ Step 3 — Trading 输出 final（DRI 结论 + 完整推理过程）：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018492.png)
+![](https://img.inurl.link/i/4af118f5-a100-462f-be2a-71b65d064668)
 
 
 
@@ -676,7 +676,7 @@ Step 4 — 协议收敛（final 后全员静默）：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018508.png)
+![](https://img.inurl.link/i/f2f1f030-7297-4d90-b37b-170fab1eff21)
 
 
 
@@ -700,7 +700,7 @@ Step 4 — 协议收敛（final 后全员静默）：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018593.png)
+![](https://img.inurl.link/i/4bd7032e-fca4-4e9c-b058-d04b34cb8ff1)
 
 
 
@@ -734,11 +734,11 @@ DRI 原则：一个问题只有一个 Directly Responsible Individual 出最终�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018699.png)
+![](https://img.inurl.link/i/8c9f2bd9-c2d2-47bd-bad2-4f7027933a7b)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018713.png)
+![](https://img.inurl.link/i/b22ada0c-71ca-4420-83ec-9bc3cba53b2c)
 
 
 
@@ -758,7 +758,7 @@ Agent 之间不是各干各的，是上游主动为下游准备接口：
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018758.png)
+![](https://img.inurl.link/i/8973d81a-c755-402f-bd51-3756c44707c3)
 
 
 
@@ -782,7 +782,7 @@ Zoe 消费 Tech Radar 后做源码级评估，判断对现有系统的影响—�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018802.png)
+![](https://img.inurl.link/i/0be01160-6317-4008-af95-9528c56199de)
 
 
 
@@ -830,7 +830,7 @@ Zoe 自主设计并委派 ACP 编码专家实现了一套通信 Guardrail + 请�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018858.png)
+![](https://img.inurl.link/i/194be591-70cf-4444-b208-8a3b2a3513b4)
 
 
 
@@ -864,7 +864,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781018882.png)
+![](https://img.inurl.link/i/3cf6967f-7a29-4770-a49b-552a49260679)
 
 
 
@@ -984,7 +984,7 @@ LLM 模型分层
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781019008.png)
+![](https://img.inurl.link/i/9090ec96-3418-4ba8-9de0-bd7a7d0b2dcb)
 
 
 
@@ -1008,7 +1008,7 @@ Fallback 链：gpt-5.4 → k2.5 → qwen3.5-plus → ollama/qwen3:8b
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781019057.png)
+![](https://img.inurl.link/i/13dcd63e-2cbc-4cde-8d1e-ad1f9810a849)
 
 
 
@@ -1016,7 +1016,7 @@ Fallback 链：gpt-5.4 → k2.5 → qwen3.5-plus → ollama/qwen3:8b
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1781019097.png)
+![](https://img.inurl.link/i/66538e03-4c31-4f24-ba9f-66996191b7a6)
 
 
 

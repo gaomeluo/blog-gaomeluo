@@ -26,7 +26,7 @@ Windows系统搭建的网站，程序后台一般都有上传文件的功能，�
 
 
 
-![winscfjdx01.jpg](https://image.gaomeluo.com/blog/2019/03/winscfjdx01.jpg)
+![winscfjdx01.jpg](https://img.inurl.link/i/17261434-e719-442b-b14e-a4352f2fbc5e)
 
 
 
@@ -34,7 +34,7 @@ Windows系统搭建的网站，程序后台一般都有上传文件的功能，�
 
 
 
-![winscfjdx02.jpg](https://image.gaomeluo.com/blog/2019/03/winscfjdx02.jpg)
+![winscfjdx02.jpg](https://img.inurl.link/i/0fdeeef2-2d3f-4162-8e55-fd87af685a38)
 
 
 
@@ -42,7 +42,7 @@ Windows系统搭建的网站，程序后台一般都有上传文件的功能，�
 
 
 
-![winscfjdx03.jpg](https://image.gaomeluo.com/blog/2019/03/winscfjdx03.jpg)
+![winscfjdx03.jpg](https://img.inurl.link/i/c01c44ab-275e-4db3-ac1c-6e7ee9bb3bdc)
 
 
 
@@ -50,7 +50,7 @@ Windows系统搭建的网站，程序后台一般都有上传文件的功能，�
 
 
 
-![winscfjdx04.jpg](https://image.gaomeluo.com/blog/2019/03/winscfjdx04.jpg)
+![winscfjdx04.jpg](https://img.inurl.link/i/1845900b-3a3c-4534-b300-4560d4f69570)
 
 
 

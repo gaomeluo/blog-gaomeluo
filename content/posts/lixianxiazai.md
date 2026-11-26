@@ -72,7 +72,7 @@ views: 7950
 
 
 
-![1-1.png](https://image.gaomeluo.com/blog/2020/07/1-1.png)
+![1-1.png](https://img.inurl.link/i/1b7d7835-06a6-4f2b-a0e0-eedefa42a889)
 
 
 
@@ -90,13 +90,13 @@ views: 7950
 
 打开 `http://IP:8081` ，出现登录窗口就OK了，用户名和密码都是：superuser
 
-![1-2.png](https://image.gaomeluo.com/blog/2020/07/1-2.png)
+![1-2.png](https://img.inurl.link/i/b6ac4da4-1ba4-4d86-a4b1-4426d07da550)
 
 
 
 然后再修改一下默认密码，之后就可以看到一个类似云盘的界面了，我们可以自行上传我们的文件，在线预览 视频、PDF、图片、Office 文档也是小意思。这样我们就可以将我们的下载或者上传的资源很方便的分享给我们的朋友了，当然还可以开一个新的账号给小伙伴们使用。榨干你云服务器的所有价值，～
 
-![1-3.png](https://image.gaomeluo.com/blog/2020/07/1-3.png)
+![1-3.png](https://img.inurl.link/i/cccf4ec4-9cc8-405b-9a86-c3dd45ea65c8)
 
 
 
@@ -108,15 +108,15 @@ views: 7950
 
 完全一个网页版迅雷嘛，支持下载BT、HTTP、FTP、磁力、电驴等等，对于冷门资源睡觉前添加下载，一觉醒来就可以慢速下载回来了～～如果是一些中国网络下载慢的资源，可能一瞬间就可以下载完毕，我们就可以全速下载回来了！
 
-![1-4.png](https://image.gaomeluo.com/blog/2020/07/1-4.png)
+![1-4.png](https://img.inurl.link/i/d3281a60-4ef3-42c8-af50-8e8bf3824974)
 
-![1-5.png](https://image.gaomeluo.com/blog/2020/07/1-5.png)
+![1-5.png](https://img.inurl.link/i/1b55456e-f7b6-4ea7-862f-a9a386478fdf)
 
 
 
 最重要的是可以看小姐姐了（前提是你的云服务器带宽要尽量大一些，才能流畅在线观看）
 
-![1-0.jpg](https://image.gaomeluo.com/blog/2020/07/1-0.jpg)
+![1-0.jpg](https://img.inurl.link/i/9293ed87-a9a1-4efa-b914-52782cb14bfc)
 
 
 

@@ -30,7 +30,7 @@ Typecho好是好，但是它的分类页、tag标签页面的title无法自定�
 
 1、打开Typecho所在的数据库，找到typecho_metas表，新建一个title字段，我建的seotitle字段，如下图：
 
-![20181118130159.png](https://image.gaomeluo.com/blog/2018/11/20181118130159.png)
+![20181118130159.png](https://img.inurl.link/i/56f08462-ecb3-4b24-b85e-c801045d181c)
 
 
 
@@ -38,7 +38,7 @@ Typecho好是好，但是它的分类页、tag标签页面的title无法自定�
 
 
 
-![20181118133314.png](https://image.gaomeluo.com/blog/2018/11/20181118133314.png)
+![20181118133314.png](https://img.inurl.link/i/eea212c7-f518-4dde-85f9-a9c32f38b553)
 
 
 
@@ -50,7 +50,7 @@ Typecho好是好，但是它的分类页、tag标签页面的title无法自定�
 
 
 
-![20181118133751.png](https://image.gaomeluo.com/blog/2018/11/20181118133751.png)
+![20181118133751.png](https://img.inurl.link/i/f0323a4c-b287-44ab-b9d2-87d826e9cbbd)
 
 
 

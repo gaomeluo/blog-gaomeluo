@@ -26,7 +26,7 @@ views: 227
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780754991.png)
+![](https://img.inurl.link/i/484d5ce1-4a94-4824-8613-389a6dff2a43)
 
 
 
@@ -88,7 +88,7 @@ Milvus存历史交易信息用于复盘（我选择云端部署，主要是稳�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780755133.png)
+![](https://img.inurl.link/i/f420246c-991c-4624-9755-c07fb019b7c2)
 
 
 
@@ -1160,11 +1160,11 @@ OpenClaw的Skills机制刚好干这个事。你可以在Agent的工作目录下�
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780755523.png)
+![](https://img.inurl.link/i/8531c71b-bd45-4cd2-9f9f-1af65e341949)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780755546.png)
+![](https://img.inurl.link/i/3dbc1691-1211-47d4-8742-5a14250ec42a)
 
 
 

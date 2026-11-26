@@ -50,7 +50,7 @@ views: 6339
 
 
 
-![alivstengxun.png](https://image.gaomeluo.com/blog/2019/05/alivstengxun.png)
+![alivstengxun.png](https://img.inurl.link/i/38107908-9462-4336-9c21-53aacb32e330)
 
 
 

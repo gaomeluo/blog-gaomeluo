@@ -30,7 +30,7 @@ views: 17799
 
 
 
-![bsddtfwq1.png](https://image.gaomeluo.com/blog/2019/03/bsddtfwq1.png)
+![bsddtfwq1.png](https://img.inurl.link/i/f381e652-8ffe-41f5-8594-73a0404ce0c7)
 
 
 
@@ -64,11 +64,11 @@ views: 17799
 
 　　**1.修改三台服务器配置文件改变端口号**
 
-![bsddtfwq2.png](https://image.gaomeluo.com/blog/2019/03/bsddtfwq2.png)
+![bsddtfwq2.png](https://img.inurl.link/i/0d1e14a2-f6d4-47c5-bb02-1e4aeac0559e)
 
 
 
-![bsddtfwq3.png](https://image.gaomeluo.com/blog/2019/03/bsddtfwq3.png)
+![bsddtfwq3.png](https://img.inurl.link/i/f48deba4-c3c1-4a09-8284-d6989be68022)
 
 
 
@@ -164,7 +164,7 @@ server {
 
 　　**3.为服务器添加权重**
 
-![bsddtfwq4.png](https://image.gaomeluo.com/blog/2019/03/bsddtfwq4.png)
+![bsddtfwq4.png](https://img.inurl.link/i/e6bcfc7a-d90c-4be7-9d89-aa2cf72ba666)
 
 
 
@@ -172,7 +172,7 @@ server {
 
 　　 当项目正常上线时,服务不能直接停止,应该通过nginx进行配置
 
-![bsddtfwq5.png](https://image.gaomeluo.com/blog/2019/03/bsddtfwq5.png)
+![bsddtfwq5.png](https://img.inurl.link/i/c3a6850a-d197-43aa-ab48-671bb251c52b)
 
 
 
@@ -192,7 +192,7 @@ server {
 
 　　2.将warjar包放入tomcat中.
 
-![bsddtfwq6.png](https://image.gaomeluo.com/blog/2019/03/bsddtfwq6.png)
+![bsddtfwq6.png](https://img.inurl.link/i/631b7081-5dd0-4b9d-a850-2f2003e5a6c9)
 
 
 

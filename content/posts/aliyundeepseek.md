@@ -18,7 +18,7 @@ views: 492
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740471793.png)
+![](https://img.inurl.link/i/ee69f1a0-298e-4eb0-ab11-89f7e772ba4c)
 
 
 
@@ -222,7 +222,7 @@ docker compose 部署时出现下面的错误
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740472679.png)
+![](https://img.inurl.link/i/c2274732-afdc-403d-9e06-4e20dd3674dd)
 
 
 
@@ -230,7 +230,7 @@ docker compose 部署时出现下面的错误
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740472716.png)
+![](https://img.inurl.link/i/f2861393-8e80-4bb6-8306-f0759e1dba12)
 
 
 

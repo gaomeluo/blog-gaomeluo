@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 959
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1724493421.png)
+![](https://img.inurl.link/i/58eb5aea-ffbd-4f9a-a7b6-89bba7fe66c6)
 
 
 
@@ -212,7 +212,7 @@ docker cli
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724493824.png)
+![](https://img.inurl.link/i/ed88a4c5-34f2-47fb-8c1c-17379b6a45fb)
 
 
 
@@ -220,7 +220,7 @@ docker cli
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724493890.png)
+![](https://img.inurl.link/i/937fce9d-e971-4dd5-af4b-2d768e196155)
 
 
 

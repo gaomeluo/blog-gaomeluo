@@ -76,7 +76,7 @@ RAM是主账号的一个子用户, 可以按需给给该子用户最小的权限
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740204410.png)
+![](https://img.inurl.link/i/ebe7b1d2-49e2-444f-ae90-ca62b126cc58)
 
 
 
@@ -86,7 +86,7 @@ RAM是主账号的一个子用户, 可以按需给给该子用户最小的权限
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740204601.png)
+![](https://img.inurl.link/i/61430b44-7f78-4537-aa50-4d972c828466)
 
 
 
@@ -94,7 +94,7 @@ RAM是主账号的一个子用户, 可以按需给给该子用户最小的权限
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740204663.png)
+![](https://img.inurl.link/i/241d2d44-fffd-4d29-a5f9-a5faf5b18f39)
 
 
 
@@ -104,7 +104,7 @@ RAM是主账号的一个子用户, 可以按需给给该子用户最小的权限
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1740204809.png)
+![](https://img.inurl.link/i/0d9e385a-317c-4e7b-be9d-2ee776b1b1a9)
 
 
 

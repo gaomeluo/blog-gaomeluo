@@ -12,7 +12,7 @@ views: 18265
 
 那么怎么买百度网盘会员最划算呢？
 
-![bnaidusvip-1.png](https://image.gaomeluo.com/blog/2023/02/bnaidusvip-1.png)
+![bnaidusvip-1.png](https://img.inurl.link/i/e2d2cbfa-34c7-4b38-bdfc-52fbf545bf81)
 
 # 百度网盘会员怎么买最便宜？
 

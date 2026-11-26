@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 7191
 ---
-![0001.jpg](https://image.gaomeluo.com/blog/2019/11/0001.jpg)
+![0001.jpg](https://img.inurl.link/i/3df20ada-a739-4ec0-bcea-e4c11b4dbc5c)
 
 双十一是一个全民狂欢的购物节，对于我们程序圈也不例外。各大云厂商都举行了促销活动，然而对于一些技术小白，一直会有一个苦恼，到底该选哪一厂商的云服务器呢？
 
@@ -28,7 +28,7 @@ views: 7191
 
 新手购买价格
 
-![0005.png](https://image.gaomeluo.com/blog/2019/11/0005.png)
+![0005.png](https://img.inurl.link/i/cf635c95-e579-4397-909d-43e6da7fbbbe)
 
 
 
@@ -38,7 +38,7 @@ views: 7191
 
 这里有个小插曲，我看到某微信平台发的一篇文章，发现这篇评测简直就是纯属为了黑而黑，如下图：
 
-![0002.png](https://image.gaomeluo.com/blog/2019/11/0002.png)
+![0002.png](https://img.inurl.link/i/d6196078-220d-4762-ab66-57fe314fb832)
 
 上图的两种规格的服务器他做的对比，我特意去3家平台对比了下，这里阿里云的价格比其他2家的要高，难道没看到他们这几款规格服务器的带宽吗？把另外2家的1M服务器跟阿里云同规格3M的服务器做对比，这样的价格对比有意义吗？
 
@@ -78,7 +78,7 @@ views: 7191
 
 最后，我们再来看看中国公有云市场份额，如下图：
 
-![0003.png](https://image.gaomeluo.com/blog/2019/11/0003.png)
+![0003.png](https://img.inurl.link/i/3368de7c-a1bc-43f5-a4b9-51365dd6cc9b)
 
 (引用IDC《中国公有云服务市场2019上半年跟踪》报告制图)
 

@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma", "ziyuan"]
 views: 782
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1724572366.png)
+![](https://img.inurl.link/i/0116d6fe-a599-4d4b-b024-107207f559a0)
 
 ##介绍
 
@@ -26,7 +26,7 @@ views: 782
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724574717.png)
+![](https://img.inurl.link/i/042a5a3b-4af3-438d-86c8-de54b70a5467)
 
 
 
@@ -94,11 +94,11 @@ views: 782
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724574910.png)
+![](https://img.inurl.link/i/20c067e7-2d58-4783-a165-fc7b478e7634)
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724574932.png)
+![](https://img.inurl.link/i/f2d6fcbc-7db8-4948-82f1-b0448e251e10)
 
 
 

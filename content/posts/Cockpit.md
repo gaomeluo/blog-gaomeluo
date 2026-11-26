@@ -146,7 +146,7 @@ Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724744680.png)
+![](https://img.inurl.link/i/1b2b4688-4b09-482a-ac07-806eeab66b4d)
 
 
 
@@ -154,7 +154,7 @@ Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1724744713.png)
+![](https://img.inurl.link/i/089b5e28-467b-4e6e-a532-6cb0e37ac0e7)
 
 
 

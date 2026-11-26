@@ -54,7 +54,7 @@ PTS 广泛应用于各种压力测试和性能测试场景，包括但不限于�
 
 
 
-![alipts1.png](https://image.gaomeluo.com/blog/2019/03/alipts1.png)
+![alipts1.png](https://img.inurl.link/i/9bda4a8f-a97a-4185-8f6d-94d262ba7fc9)
 
 
 

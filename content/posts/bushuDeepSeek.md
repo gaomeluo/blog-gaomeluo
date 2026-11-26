@@ -24,7 +24,7 @@ views: 707
 
 在做的小伙伴可能跟我一样在使用DeepSeek时，经常遇到“服务器繁忙，请稍后再试。”
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520231.png)
+![](https://img.inurl.link/i/f3245a32-a28c-4257-93f6-1eae2a62c615)
 
 先说说为啥我推荐这个版本吧。DeepSeek-R1-1.5B 是一个轻量级的模型，参数量只有 15 亿，听起来是不是很“迷你”？但别小瞧了它，这可是个“小而精”的家伙。它只需要 3GB 的显存就能运行，这意味着即使你的电脑配置不高，也能轻松驾驭它。
 
@@ -40,7 +40,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520396.png)
+![](https://img.inurl.link/i/0e2585dd-e565-49cc-874c-ac854710352e)
 
 
 
@@ -58,7 +58,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520462.png)
+![](https://img.inurl.link/i/08b0915a-9402-42a6-8d21-7fc23ddc39af)
 
 
 
@@ -70,7 +70,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520557.png)
+![](https://img.inurl.link/i/86a85972-0739-434c-a79a-3aeaafbb0b21)
 
 
 
@@ -78,7 +78,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520571.png)
+![](https://img.inurl.link/i/32a41738-a6b3-46c5-8044-124932a643a2)
 
 
 
@@ -102,7 +102,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520601.png)
+![](https://img.inurl.link/i/ab24e337-1fb2-43e9-97dd-db34e3782b23)
 
 
 
@@ -112,7 +112,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520646.png)
+![](https://img.inurl.link/i/21bf8d97-a155-4550-afbf-33772be489c6)
 
 
 
@@ -132,7 +132,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520806.png)
+![](https://img.inurl.link/i/cc9286d8-481b-4be9-aaee-4547550acf22)
 
 
 
@@ -140,7 +140,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520824.png)
+![](https://img.inurl.link/i/0710e05f-1ead-48d5-97b4-4c0585919882)
 
 
 
@@ -148,7 +148,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520841.png)
+![](https://img.inurl.link/i/48d68c50-58f5-4983-9356-2427327efd3d)
 
 
 
@@ -160,7 +160,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520868.png)
+![](https://img.inurl.link/i/a3149fb4-a026-4817-ba3c-410198135600)
 
 
 
@@ -190,7 +190,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520891.png)
+![](https://img.inurl.link/i/97839d00-f7d8-468e-876f-cc908034df0d)
 
 
 
@@ -198,7 +198,7 @@ views: 707
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739520913.png)
+![](https://img.inurl.link/i/30f5614d-f80e-4b3a-8cbc-f6cdf602e8fe)
 
 
 

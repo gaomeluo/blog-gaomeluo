@@ -24,7 +24,7 @@ views: 21440
 
 按Y确认安装：
 
-![安装-Stow.jpg](https://image.gaomeluo.com/blog/2018/11/Installing-Stow.jpg)
+![安装-Stow.jpg](https://img.inurl.link/i/14fdfab4-4b2e-4cd7-afab-b480d00aa691)
 
 现在已经安装了stow，我们必须选择存储包文件的位置。
 
@@ -74,7 +74,7 @@ make install
 
 “prefix”选项告诉我们将包放在给定的位置。此位置只是步骤2中选定的目录，其中包名称作为单独的文件夹添加。这会导致文件安装到给定位置，如下所示：
 
-![安装档案功能于斯托Directory.jpg](https://image.gaomeluo.com/blog/2018/11/Installing-Files-in-Stow-Directory.jpg)
+![安装档案功能于斯托Directory.jpg](https://img.inurl.link/i/a663bc79-c56b-4f76-918d-400263587475)
 
 现在我们将包中所需的所有文件放在stow目录的文件夹中。
 
@@ -94,7 +94,7 @@ make install
 
 该软件包现已安装在您的系统上。这是“hello”命令的截图：
 
-![Installing-with-Stow.jpg](https://image.gaomeluo.com/blog/2018/11/Installing-with-Stow.jpg)
+![Installing-with-Stow.jpg](https://img.inurl.link/i/f545ed49-25ae-4ccc-a59e-e7679a20a0af)
 
 
 
@@ -108,7 +108,7 @@ make install
 
 已经完成了！您可以在下面看到该命令在此步骤后不再有效：
 
-![Removing-Software-with-Stow.jpg](https://image.gaomeluo.com/blog/2018/11/Removing-Software-with-Stow.jpg)
+![Removing-Software-with-Stow.jpg](https://img.inurl.link/i/3209a4a6-e741-4cd4-b460-ee28ce7e3f7b)
 
 
 

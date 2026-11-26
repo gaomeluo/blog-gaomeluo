@@ -18,7 +18,7 @@ views: 1994
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691746932.png)
+![](https://img.inurl.link/i/c335933c-a3ed-411c-ba02-4f1f9345d325)
 
 
 
@@ -32,7 +32,7 @@ views: 1994
 
 ###一、阿里云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1691747315.png)
+![](https://img.inurl.link/i/dd92c2f0-acb4-49e7-803a-bbf0c8116b9f)
 
 ####1、新人优惠入口
 
@@ -72,7 +72,7 @@ views: 1994
 
 ###二、腾讯云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1691748508.png)
+![](https://img.inurl.link/i/0c3e191c-e632-4f2e-8e6b-08e9d0dd7810)
 
 ####1、新人优惠入口
 
@@ -104,7 +104,7 @@ views: 1994
 
 ###三、华为云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1691749039.png)
+![](https://img.inurl.link/i/1dbe6680-9e4f-48e3-a791-8152e1fd9ca8)
 
 ####1、新人优惠入口
 

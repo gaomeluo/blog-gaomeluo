@@ -18,7 +18,7 @@ views: 4696
 
 ####1、腾讯云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1691986557.png)
+![](https://img.inurl.link/i/2405cd35-f3f9-49d5-95b5-d4ecb6b7c7b8)
 
 **服务器规格：**2核 2G 50GB SSD盘 300GB月流量 4M带宽的配置，有效期1年。
 
@@ -34,7 +34,7 @@ views: 4696
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691986910.png)
+![](https://img.inurl.link/i/711950b2-fae2-4f1c-923b-c0d51ce1dc1c)
 
 
 
@@ -52,7 +52,7 @@ views: 4696
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691987454.png)
+![](https://img.inurl.link/i/441d097e-1b93-4ed0-aab2-7ec05aee52cc)
 
 **服务器规格：**2核 4G 40GB 高IO盘 1Mbit/s带宽的配置，有效期1年。
 
@@ -68,9 +68,9 @@ views: 4696
 
 ####3、阿里云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1691993548.png)
+![](https://img.inurl.link/i/c3c4cb39-9761-47cd-a7aa-d75df3f1acc6)
 
-![](https://image.gaomeluo.com/blog/2023/08/1691993512.png)
+![](https://img.inurl.link/i/2d8832b2-c333-4a2d-884a-e27f567531be)
 
 
 
@@ -88,7 +88,7 @@ views: 4696
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691994349.png)
+![](https://img.inurl.link/i/92d5e2cb-74fc-4a37-be66-88fedf56bcf3)
 
 
 
@@ -138,7 +138,7 @@ views: 4696
 
 #####1>普通网站应用场景/小型app
 
-![](https://image.gaomeluo.com/blog/2023/08/1691999447.png)
+![](https://img.inurl.link/i/7127add7-fb8a-4716-9535-8e09a9875116)
 
 
 
@@ -154,7 +154,7 @@ views: 4696
 
 #####2>企业电商/中大型app
 
-![](https://image.gaomeluo.com/blog/2023/08/1691999958.png)
+![](https://img.inurl.link/i/0e4ebd0e-b57e-4e13-b15b-cf8bd66bf547)
 
 **服务器规格：**2核 4G（8G、16G） 50GB SSD云盘 1M带宽的配置（带宽可选、可升级），有效期1年。
 
@@ -168,7 +168,7 @@ views: 4696
 
 ####2、腾讯云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1692159539.png)
+![](https://img.inurl.link/i/9fe89cec-4714-4492-ac84-24207c07db9b)
 
 
 
@@ -188,7 +188,7 @@ views: 4696
 
 ####3、华为云服务器
 
-![](https://image.gaomeluo.com/blog/2023/08/1692002724.png)
+![](https://img.inurl.link/i/3accabd3-473e-4b0d-b837-784f0be02f9f)
 
 
 

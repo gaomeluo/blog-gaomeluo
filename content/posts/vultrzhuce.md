@@ -24,7 +24,7 @@ views: 13321
 
 
 
-![vultr-1.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-1.jpg)
+![vultr-1.jpg](https://img.inurl.link/i/03865468-5c7f-4a56-ab96-a1108446e531)
 
 
 
@@ -32,7 +32,7 @@ views: 13321
 
 
 
-![vultr-2.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-2.jpg)
+![vultr-2.jpg](https://img.inurl.link/i/7574043e-d983-4316-a0c4-a6ea63a88ea1)
 
 
 
@@ -44,7 +44,7 @@ views: 13321
 
 
 
-![vultr-3.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-3.jpg)
+![vultr-3.jpg](https://img.inurl.link/i/9eeeac45-d325-467e-96f2-a066e6a1b15b)
 
 
 
@@ -66,7 +66,7 @@ views: 13321
 
 
 
-![vultr-4.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-4.jpg)
+![vultr-4.jpg](https://img.inurl.link/i/514d3bb3-e092-4d90-9e9b-e8d76e4a928b)
 
 
 
@@ -78,7 +78,7 @@ views: 13321
 
 
 
-![vultr-5.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-5.jpg)
+![vultr-5.jpg](https://img.inurl.link/i/a2c2ea1d-8fe3-43ac-80c8-f9e324812817)
 
 
 
@@ -90,7 +90,7 @@ views: 13321
 
 
 
-![vultr-6.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-6.jpg)
+![vultr-6.jpg](https://img.inurl.link/i/156d1c85-eb0a-4bec-9ee6-3d9255ce34bc)
 
 
 
@@ -102,7 +102,7 @@ views: 13321
 
 
 
-![vultr-7.jpg](https://image.gaomeluo.com/blog/2018/12/vultr-7.jpg)
+![vultr-7.jpg](https://img.inurl.link/i/a1348a4e-1adf-48c6-8a8b-9318adc420a3)
 
 
 

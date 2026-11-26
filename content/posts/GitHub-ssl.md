@@ -56,11 +56,11 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1782138995.png)
+![](https://img.inurl.link/i/cc3487f0-c9ca-4b65-930a-8054d00c3fe6)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1782139026.png)
+![](https://img.inurl.link/i/e32331be-6f0b-4edd-a208-f2cbf70f27e8)
 
 
 
@@ -70,11 +70,11 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1782139503.png)
+![](https://img.inurl.link/i/a78acd9d-c761-4a09-93eb-8d2149103a57)
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1782139542.png)
+![](https://img.inurl.link/i/dac769bf-8127-4ca1-93b6-b5eb5e6ffde6)
 
 
 
@@ -84,7 +84,7 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1782139657.png)
+![](https://img.inurl.link/i/d4da0dc9-3549-4e50-8bf4-5a4a9aecd4b1)
 
 
 
@@ -114,4 +114,4 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1782139781.png)
+![](https://img.inurl.link/i/dbcd3c30-530e-4b9f-99e3-537ecbb585ea)

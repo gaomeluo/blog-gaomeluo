@@ -22,7 +22,7 @@ QQ/TIM 实际效果：对方撤回消息后，你的聊天界面不会有任何�
 
 
 
-![](https://image.gaomeluo.com/blog/2024/11/1732088440.png)
+![](https://img.inurl.link/i/7a406fed-f8b6-4dc9-97f9-60261c052de6)
 
 
 

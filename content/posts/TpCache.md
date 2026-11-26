@@ -48,7 +48,7 @@ https://pan.xunlei.com/s/VOefRe1Tk85ovkzU7rdeHbU7A1?pwd=meay#
 
 下载好TpCache插件，放入网站根目录/usr/plugins/文件夹下。
 
-![](https://image.gaomeluo.com/blog/2024/09/1727081454.png)
+![](https://img.inurl.link/i/8d68effb-c2b9-4f8c-9fe1-078d24c69dbc)
 
 解压压缩包，将文件夹重命名为TpCache，
 
@@ -76,7 +76,7 @@ https://pan.xunlei.com/s/VOefRe1Tk85ovkzU7rdeHbU7A1?pwd=meay#
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1727081982.png)
+![](https://img.inurl.link/i/c95e0e2d-8a2f-47af-8c28-3318976a5648)
 
 
 
@@ -92,7 +92,7 @@ https://pan.xunlei.com/s/VOefRe1Tk85ovkzU7rdeHbU7A1?pwd=meay#
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1727082269.png)
+![](https://img.inurl.link/i/535e4df5-7612-43ab-a488-a79c3f8cdf0c)
 
 
 

@@ -128,7 +128,7 @@ https://github.com/dexhunter/seedance2-skill
 
 
 
-![](https://image.gaomeluo.com/blog/2026/06/1780753461.png)
+![](https://img.inurl.link/i/7252c683-85d4-4ed1-8a0b-81bb0d061ee6)
 
 
 

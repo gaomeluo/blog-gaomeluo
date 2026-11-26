@@ -34,11 +34,11 @@ views: 1294
 
 
 
-下载后，解压成.Crx格式，然后拖到相应的浏览器里安装，安装成功后浏览器扩展栏将出现如下图标：![](https://image.gaomeluo.com/blog/2024/08/1723514822.png)
+下载后，解压成.Crx格式，然后拖到相应的浏览器里安装，安装成功后浏览器扩展栏将出现如下图标：![](https://img.inurl.link/i/1e80bcad-7055-4f44-994f-1bbffd2609e2)
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1723514838.png)
+![](https://img.inurl.link/i/5d76e2f2-9135-4a31-86fb-da7c7d09b566)
 
 ##2.安装脚本【网盘直链下载助手】
 
@@ -52,7 +52,7 @@ views: 1294
 
 打开上面的网址，点击下图中绿色按钮
 
-![](https://image.gaomeluo.com/blog/2024/08/1723515413.png)
+![](https://img.inurl.link/i/57b92388-1311-44f2-bd2f-26bddb51f77a)
 
 
 
@@ -60,7 +60,7 @@ views: 1294
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1723515489.png)
+![](https://img.inurl.link/i/0731233e-fb7b-499f-bce4-c8f31da47de0)
 
 
 
@@ -68,7 +68,7 @@ views: 1294
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1723515641.png)
+![](https://img.inurl.link/i/93f57df4-d2cc-46d8-bd96-c3c1589349b7)
 
 
 
@@ -84,7 +84,7 @@ IDM软件下载并安装成功后会自动安装 IDM 浏览器扩展，如下图
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1723515618.png)
+![](https://img.inurl.link/i/c20a7dea-2226-439f-b6cb-0f51c826b244)
 
 
 
@@ -92,7 +92,7 @@ IDM软件下载并安装成功后会自动安装 IDM 浏览器扩展，如下图
 
 
 
-![d493cddb5a1cdc3dbe5369304bfa2353763.gif](https://image.gaomeluo.com/blog/2024/08/d493cddb5a1cdc3dbe5369304bfa2353763.gif)
+![d493cddb5a1cdc3dbe5369304bfa2353763.gif](https://img.inurl.link/i/4e9d434a-0eed-4dec-8557-f8af48c744e9)
 
 
 

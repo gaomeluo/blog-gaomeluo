@@ -6,7 +6,7 @@ draft: false
 categories: ["ziyuan"]
 views: 1258
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1723447383.png)
+![](https://img.inurl.link/i/8bc86a1b-60b9-4096-9a3a-bb3a59cf0f1b)
 
 
 
@@ -90,13 +90,13 @@ idm下载百度网盘内容教程：《[IDM如何下载百度网盘里的资料�
 
 ####2、下载 YouTube 视频
 
-正确安装之后，IDM浏览器插件在启用状态下浏览YouTube时候，视屏的右上角都会出现一个![](https://image.gaomeluo.com/blog/2024/08/1723513045.png)这样的图标（下图中的图标是更改设置后的显示）
+正确安装之后，IDM浏览器插件在启用状态下浏览YouTube时候，视屏的右上角都会出现一个![](https://img.inurl.link/i/fb0716c1-58bc-4e97-9f33-b441f016ae77)这样的图标（下图中的图标是更改设置后的显示）
 
 
 
 点击图标就会该视频可以下载的不同格式文件
 
-![](https://image.gaomeluo.com/blog/2024/08/1723513066.png)
+![](https://img.inurl.link/i/d30755fc-08dd-4aa2-884a-fb2a9095db61)
 
 选择一个点击下载即可。
 

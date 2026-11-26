@@ -6,7 +6,7 @@ draft: false
 categories: ["ziyuan"]
 views: 655
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1724575267.png)
+![](https://img.inurl.link/i/23740a4f-c68b-4d5d-a0a5-6a3d53d62396)
 
 
 

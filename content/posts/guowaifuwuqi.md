@@ -20,7 +20,7 @@ views: 6370
 
 ####搬瓦工官网：https://inurl.link/bandwagonhost
 
-![](https://image.gaomeluo.com/blog/2023/08/1693287999.png)
+![](https://img.inurl.link/i/aa803cb4-828f-409d-813f-bafdeaf13666)
 
 
 
@@ -48,7 +48,7 @@ views: 6370
 
 ####vultr官网：https://inurl.link/vultr
 
-![](https://image.gaomeluo.com/blog/2023/08/1693289465.png)
+![](https://img.inurl.link/i/e9cb43d1-c0df-4880-8427-d932a25c8e1d)
 
 
 

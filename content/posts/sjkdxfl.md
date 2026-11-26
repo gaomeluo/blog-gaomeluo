@@ -24,7 +24,7 @@ views: 8312
 
 
 
-![sjkdxfl01.jpg](https://image.gaomeluo.com/blog/2019/03/sjkdxfl01.jpg)
+![sjkdxfl01.jpg](https://img.inurl.link/i/024e0a8a-b9c9-4ea6-968f-eb40ab355d2b)
 
 
 
@@ -1964,7 +1964,7 @@ Amoeba for MySQL致力于MySQL的分布式数据库前端代理层，它主要�
 
 
 
-![sjkdxfl02.jpg](https://image.gaomeluo.com/blog/2019/03/sjkdxfl02.jpg)
+![sjkdxfl02.jpg](https://img.inurl.link/i/86624337-1d35-4115-80ed-e68459d00d44)
 
 
 

@@ -10,7 +10,7 @@ views: 9754
 
 wordpress是目前全球使用最多的建站程序之一，在国内也有非常多的人在使用，今天我们就来讲一讲如何安装wordpress程序。
 
-![wordpress-1.jpg](https://image.gaomeluo.com/blog/2020/08/wordpress-1.jpg)
+![wordpress-1.jpg](https://img.inurl.link/i/88dd7fa6-dfb9-4d40-8779-fed7f35094ad)
 
 
 
@@ -76,7 +76,7 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 在解压的文件夹里，找到`wp-config-sample.php`文件，重命名为：`wp-config.php`，并填写相关信息，如下图，填写完成之后，记得保存一下。
 
-![wordpress-2.png](https://image.gaomeluo.com/blog/2020/08/wordpress-2.png)
+![wordpress-2.png](https://img.inurl.link/i/816bc44f-c0ff-4926-bc8c-7d9edb0e9690)
 
 **注意：**数据库连接地址不用动它。因为这里是直接在服务器里创建的数据库。
 
@@ -92,7 +92,7 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 用`FileZilla`登录到网站的根目录，先把根目录里面的`index.html`文件给删除了，然后把上面的文件直接上传上去。
 
-![wordpress-3.png](https://image.gaomeluo.com/blog/2020/08/wordpress-3.png)
+![wordpress-3.png](https://img.inurl.link/i/a9bae16d-59d8-4069-b734-75005aa50a24)
 
 上传后，如上图。
 
@@ -102,15 +102,15 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 打开浏览器，输入域名，即可弹出安装界面。填上相关网站信息，点击”安装Wordpress”按钮，按照提示一步一步的来，即可完成。
 
-![wordpress-4.png](https://image.gaomeluo.com/blog/2020/08/wordpress-4.png)
+![wordpress-4.png](https://img.inurl.link/i/7787341c-707e-4eef-b582-60f3acdace9d)
 
 
 
-![wordpress-5.png](https://image.gaomeluo.com/blog/2020/08/wordpress-5.png)
+![wordpress-5.png](https://img.inurl.link/i/92597e11-a2c4-4014-8846-b088ee0e5139)
 
 
 
-![wordpress-6.png](https://image.gaomeluo.com/blog/2020/08/wordpress-6.png)
+![wordpress-6.png](https://img.inurl.link/i/5797cf92-f19b-4541-af0a-d943baf24235)
 
 到了上面的这个“世界，您好！”这一步，说明你的wordpress已经安装好了。
 

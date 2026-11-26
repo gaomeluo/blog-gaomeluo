@@ -10,7 +10,7 @@ views: 936
 
 
 
-为此，我把收集的胎教音乐做了分类如下：![](https://image.gaomeluo.com/blog/2024/08/1723362358.png)
+为此，我把收集的胎教音乐做了分类如下：![](https://img.inurl.link/i/fc3573f8-4c27-4944-b0cf-29d967a16439)
 
 
 

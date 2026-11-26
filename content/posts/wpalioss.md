@@ -50,7 +50,7 @@ views: 834
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725960064.png)
+![](https://img.inurl.link/i/a04b2f40-1627-4ae8-b1fd-9adf3eb51c08)
 
 
 
@@ -60,7 +60,7 @@ views: 834
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725960179.png)
+![](https://img.inurl.link/i/3728b228-a461-4e92-a6e4-d3e75956868c)
 
 
 
@@ -70,7 +70,7 @@ views: 834
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725960745.png)
+![](https://img.inurl.link/i/a53fe25d-c6eb-4680-9ae9-1b0d6ae0b3be)
 
 
 
@@ -86,7 +86,7 @@ views: 834
 
 
 
-![](https://image.gaomeluo.com/blog/2024/09/1725960325.png)
+![](https://img.inurl.link/i/1779138c-66e8-4208-9c94-121104241b42)
 
 
 
@@ -96,7 +96,7 @@ views: 834
 
 如何创建Access Key，参考下图：
 
-![](https://image.gaomeluo.com/blog/2024/09/1725960532.png)
+![](https://img.inurl.link/i/6cde0950-dee7-4fcd-bb25-2b811e41ccbf)
 
 
 

@@ -30,7 +30,7 @@ views: 672
 
 基于以上痛点，我自己做了个邮箱系统，完全解决了以上痛点，并且开源了这个系统。
 
-![](https://image.gaomeluo.com/blog/2026/08/1786721300.png)
+![](https://img.inurl.link/i/464ed09a-74b6-47b0-8858-4e1cc2a45145)
 
 
 
@@ -46,7 +46,7 @@ views: 672
 
 
 
-![](https://image.gaomeluo.com/blog/2026/08/1786721751.png)
+![](https://img.inurl.link/i/fa348cc7-a811-4d26-b6a0-df8a1771debc)
 
 
 
@@ -56,7 +56,7 @@ views: 672
 
 ##系统架构
 
-![](https://image.gaomeluo.com/blog/2026/08/1786722091.png)
+![](https://img.inurl.link/i/a7b2ef19-8056-416c-a86b-85af8fdda945)
 
 
 

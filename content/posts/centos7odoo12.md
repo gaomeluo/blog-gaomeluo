@@ -420,7 +420,7 @@ python3 -m venv odoo12-venv`
 
 如果安装已成功完成，您应该能够看到Odoo屏幕，以便您可以创建第一个数据库。
 
-![Install-Odoo-12-CentOS-7.jpg](https://image.gaomeluo.com/blog/2018/11/Install-Odoo-12-CentOS-7.jpg)
+![Install-Odoo-12-CentOS-7.jpg](https://img.inurl.link/i/b7501758-bf4a-4397-aba4-074329657b9b)
 
 出现上图，说明你已在CentOS 7 VPS上安装了最新的Odoo 12 
 

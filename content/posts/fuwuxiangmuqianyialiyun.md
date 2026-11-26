@@ -106,7 +106,7 @@ https://help.aliyun.com/document_detail/56990.html
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691836602.png)
+![](https://img.inurl.link/i/bca01e32-c64b-4731-9bad-943267ac78ce)
 
 
 
@@ -114,7 +114,7 @@ https://help.aliyun.com/document_detail/56990.html
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691836624.png)
+![](https://img.inurl.link/i/9e687ffa-f953-4204-9782-4663fe4491e7)
 
 
 
@@ -138,7 +138,7 @@ https://help.aliyun.com/document_detail/56990.html
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691836735.png)
+![](https://img.inurl.link/i/dbf84cf2-8e82-40b8-91e2-eb6d4b8dd0e7)
 
 
 
@@ -148,7 +148,7 @@ https://help.aliyun.com/document_detail/56990.html
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691836769.png)
+![](https://img.inurl.link/i/5acfb447-9e9d-4ac5-b949-d71ce625f90e)
 
 
 
@@ -194,7 +194,7 @@ https://help.aliyun.com/knowledge_detail/51138.html
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691836924.png)
+![](https://img.inurl.link/i/53656fd3-2b56-4383-9791-98406a6a919c)
 
 
 
@@ -206,7 +206,7 @@ https://help.aliyun.com/zh/dts/user-guide/migrate-data-from-a-self-managed-mysql
 
 
 
-![](https://image.gaomeluo.com/blog/2023/08/1691836960.png)
+![](https://img.inurl.link/i/3b9c5f27-f848-44c4-a91b-6e1db5cff188)
 
 
 

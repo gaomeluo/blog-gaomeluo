@@ -8,11 +8,11 @@ views: 3711
 ---
 ###一、网络性能测试指标
 
-![](https://image.gaomeluo.com/blog/2023/08/1691910433.png)
+![](https://img.inurl.link/i/cde2a6e4-8716-4bdb-b380-e7da1ca11b95)
 
 ###二、工具基本信息!
 
-![](https://image.gaomeluo.com/blog/2023/08/1691910460.png)
+![](https://img.inurl.link/i/b17c8bfa-1333-48de-ad7d-44a2075f5b74)
 
 ###三、搭建测试环境
 
@@ -284,7 +284,7 @@ iperf -c 10.0.0.1 -b 2048M -t 300 -P 8
 
 #####字段解释
 
-![](https://image.gaomeluo.com/blog/2023/08/1691911585.png)
+![](https://img.inurl.link/i/21e934c5-50ab-4011-b611-94b4394b1e94)
 
 
 
@@ -342,7 +342,7 @@ iperf -c 10.0.0.1 -b 2048M -t 300 -P 8
 
 关注 SUM 行，其中 sender 表示发送数据量，receiver 表示接受数据量。其中 Transfer 表示数据量，Bandwidth 表示带宽。
 
-![](https://image.gaomeluo.com/blog/2023/08/1691911677.png)
+![](https://img.inurl.link/i/a4bdb3a8-64f6-464d-a00a-22cf4dd446fd)
 
 
 

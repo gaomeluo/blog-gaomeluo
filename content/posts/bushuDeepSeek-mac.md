@@ -28,7 +28,7 @@ views: 1091
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589314.png)
+![](https://img.inurl.link/i/569ded86-9953-42c2-8f81-dba3bf6089d6)
 
 
 
@@ -36,7 +36,7 @@ views: 1091
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589330.png)
+![](https://img.inurl.link/i/5336a3e5-23a5-4a21-9d9d-e48c2c8a2573)
 
 
 
@@ -44,7 +44,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589352.png)
+![](https://img.inurl.link/i/9811572b-c4eb-459e-8286-8bd10fef5751)
 
 
 
@@ -54,7 +54,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589384.png)
+![](https://img.inurl.link/i/87bb8f12-1e4d-4c16-a142-ab69936dacb4)
 
 
 
@@ -62,7 +62,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589408.png)
+![](https://img.inurl.link/i/e2c8d996-ca7e-495e-8e7f-88ddfab7ed93)
 
 
 
@@ -70,7 +70,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589425.png)
+![](https://img.inurl.link/i/d0b149b6-e8f1-4809-8463-7b352955e31f)
 
 
 
@@ -78,7 +78,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589437.png)
+![](https://img.inurl.link/i/f4081b06-3fb7-4590-91ad-5a27075be283)
 
 
 
@@ -86,7 +86,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589451.png)
+![](https://img.inurl.link/i/6e7891d7-4e74-4071-bd04-37d9f072e2f5)
 
 
 
@@ -94,7 +94,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589469.png)
+![](https://img.inurl.link/i/47ffaa0d-115e-4897-99ff-8b9079a85768)
 
 
 
@@ -102,7 +102,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589483.png)
+![](https://img.inurl.link/i/7944e806-9773-45cf-9425-65ba59f8b5ea)
 
 
 
@@ -110,7 +110,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589547.png)
+![](https://img.inurl.link/i/7905d844-ebc5-4c7c-a2c0-0623215a7625)
 
 
 
@@ -122,7 +122,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589583.png)
+![](https://img.inurl.link/i/ffe824d5-0cf4-4a14-b3ea-9121eac1b0e2)
 
 
 
@@ -132,7 +132,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589601.png)
+![](https://img.inurl.link/i/7eb786d3-3bb3-4f73-bc07-7bd8dc465645)
 
 
 
@@ -140,7 +140,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589618.png)
+![](https://img.inurl.link/i/30085f10-8598-4925-95b7-97afc3b0c615)
 
 使用 Enchanted 时也要确保 Ollama 在后台运行。
 
@@ -152,7 +152,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589646.png)
+![](https://img.inurl.link/i/7762e440-c7aa-4da9-b7b8-dff343c705b1)
 
 
 
@@ -160,7 +160,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589660.png)
+![](https://img.inurl.link/i/e1a38255-e22f-4d34-a97f-d00518a2e5fd)
 
 
 
@@ -178,7 +178,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589679.png)
+![](https://img.inurl.link/i/982537fe-738e-44de-8d3b-84de37cda899)
 
 
 
@@ -186,7 +186,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739589778.png)
+![](https://img.inurl.link/i/2efd5677-95e8-4e4a-b92a-dc5133b30c44)
 
 
 

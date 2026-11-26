@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 1340
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1723532619.png)
+![](https://img.inurl.link/i/0d6d3c9e-cbfb-4473-8efa-5622079965c0)
 
 
 

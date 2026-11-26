@@ -30,11 +30,11 @@ YOURLS是一款使用PHP+Mysql开发的短链接程序，相比公共短网址�
 
 ### 截图
 
-![shorturl-1.png](https://image.gaomeluo.com/blog/2019/01/shorturl-1.png)
+![shorturl-1.png](https://img.inurl.link/i/9fc5daf2-8c61-44ae-8524-ff850f7274b2)
 
 
 
-![shorturl-2.png](https://image.gaomeluo.com/blog/2019/01/shorturl-2.png)
+![shorturl-2.png](https://img.inurl.link/i/1d2a8a80-f6a9-421a-85f7-6491664fd699)
 
 ### 准备
 

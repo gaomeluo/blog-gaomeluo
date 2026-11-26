@@ -10,7 +10,7 @@ views: 4065
 
 ####传送门：https://iil.ink/baiduaigc
 
-![](https://image.gaomeluo.com/blog/2023/07/1688951307.png)
+![](https://img.inurl.link/i/fdfcb25e-8da8-4a8f-8693-2c53f08b3179)
 
 百度这个AIGC创作平台可以让您通过输入文本、选择素材、编辑模板等方式，快速生成短视频。操作非常简单。
 
@@ -22,7 +22,7 @@ views: 4065
 
 免费！每日签到可获取生成额度资源。
 
-![](https://image.gaomeluo.com/blog/2023/07/1688951489.png)
+![](https://img.inurl.link/i/ead83475-6169-4319-80a5-ea0b3a42629e)
 
 
 
@@ -38,7 +38,7 @@ copydone整合了文字、图片、音视频多模态内容智能生成能力，
 
 
 
-![](https://image.gaomeluo.com/blog/2023/07/1688952766.png)
+![](https://img.inurl.link/i/3212682b-f02d-4850-ab8c-4d8c84ef3783)
 
 
 

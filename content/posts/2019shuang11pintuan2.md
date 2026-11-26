@@ -16,7 +16,7 @@ views: 3843
 
 ###阿里云学生机云翼计划官方网址：[https://promotion.aliyun.com/ntms/act/campus2018.html](https://iil.ink/yunyi2018)
 
-![1155acba77.png](https://image.gaomeluo.com/blog/2019/10/1155acba77.png)
+![1155acba77.png](https://img.inurl.link/i/1cf61b48-de31-4f5a-918e-2f7b6fa6250c)
 
 
 
@@ -50,7 +50,7 @@ views: 3843
 
 
 
-![9370DF1A.png](https://image.gaomeluo.com/blog/2019/10/9370DF1A.png)
+![9370DF1A.png](https://img.inurl.link/i/6eab1f38-3e74-4e4b-b475-b6a2be376f8c)
 
 
 

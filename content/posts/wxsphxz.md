@@ -6,11 +6,11 @@ draft: false
 categories: ["ziyuan"]
 views: 746
 ---
-![](https://image.gaomeluo.com/blog/2024/08/1723532001.png)
+![](https://img.inurl.link/i/2be3551f-51b1-47d5-8fbb-9bd5042c914f)
 
 
 
-![](https://image.gaomeluo.com/blog/2024/08/1723532009.png)
+![](https://img.inurl.link/i/67d45c08-a0f8-4ff1-839a-245293a6ddde)
 
 ##使用方法：
 

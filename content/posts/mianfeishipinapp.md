@@ -18,7 +18,7 @@ views: 1164
 
 ###APP预览
 
-![](https://image.gaomeluo.com/blog/2024/08/1723537154.png)
+![](https://img.inurl.link/i/343dcc63-6a89-4f8b-b5db-6d7cd0a96974)
 
 
 

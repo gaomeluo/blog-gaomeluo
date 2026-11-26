@@ -56,7 +56,7 @@ DeepSeek 就能吃下你给它的各种“知识大餐”，然后变得更聪�
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523558.png)
+![](https://img.inurl.link/i/11781350-cf6d-4bfa-8e53-23f2baf6073e)
 
 
 
@@ -64,7 +64,7 @@ DeepSeek 就能吃下你给它的各种“知识大餐”，然后变得更聪�
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523572.png)
+![](https://img.inurl.link/i/d9119f48-6ae3-4ab4-8d1e-fd68fb38f346)
 
 
 
@@ -72,7 +72,7 @@ DeepSeek 就能吃下你给它的各种“知识大餐”，然后变得更聪�
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523587.png)
+![](https://img.inurl.link/i/3665b72d-6109-42b0-8701-0ff02d576b76)
 
 
 
@@ -104,7 +104,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523641.png)
+![](https://img.inurl.link/i/f2ca7d54-42d8-477c-9e69-380ea41eb3ee)
 
 
 
@@ -112,7 +112,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523654.png)
+![](https://img.inurl.link/i/b2528b4f-b657-4259-969f-eded3622937f)
 
 
 
@@ -128,7 +128,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523682.png)
+![](https://img.inurl.link/i/67f7c6ff-0236-487f-99de-6b879c011344)
 
 
 
@@ -148,7 +148,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523777.png)
+![](https://img.inurl.link/i/3495ea92-1289-41fb-89e7-f9ef349ab2e0)
 
 
 
@@ -160,7 +160,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523861.png)
+![](https://img.inurl.link/i/ea4f9677-2eca-4ba5-ba24-2c722f1acce5)
 
 
 
@@ -168,15 +168,15 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523881.png)
+![](https://img.inurl.link/i/ae8491e8-e44d-439d-9027-b124afbfd03c)
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523907.png)
+![](https://img.inurl.link/i/c4b81472-95b2-49b0-872f-1007ea1237cc)
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523930.png)
+![](https://img.inurl.link/i/b07bcc6d-8f5f-4d73-8070-23e7ec980b9c)
 
 
 
@@ -184,7 +184,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739523988.png)
+![](https://img.inurl.link/i/bdd409f5-534e-4ca8-973a-11ba5ef85a57)
 
 
 
@@ -196,7 +196,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739524015.png)
+![](https://img.inurl.link/i/c99c78ef-b685-4dca-abf1-6e9c5c67bc4e)
 
 
 
@@ -204,7 +204,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739524043.png)
+![](https://img.inurl.link/i/56f60249-65cf-488b-8464-a947e2531998)
 
 
 
@@ -212,7 +212,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-![](https://image.gaomeluo.com/blog/2025/02/1739524068.png)
+![](https://img.inurl.link/i/c6864376-8424-4525-9c0f-a36f1188e066)
 
 
 
