@@ -17,7 +17,7 @@ export async function onRequest(context) {
   const ghPath = url.pathname.replace(/^\/api\/v3/, '') + url.search;
 
   // ⚠️ 路径白名单：仅放行本站仓库与 /user
-  if (!/^\/(repos\/gaomeluo\/inurl-top|user)(\/.*)?$/.test(ghPath)) {
+  if (!/^\/(repos\/gaomeluo\/blog-gaomeluo|user)(\/.*)?$/.test(ghPath)) {
     return new Response('Forbidden: 该路径不在允许的反代范围内。', { status: 403 });
   }
 

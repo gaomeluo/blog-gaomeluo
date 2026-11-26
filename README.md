@@ -3,7 +3,7 @@
 个人博客站点。
 
 - **静态生成**：[Hugo](https://gohugo.io/)（`hugo.exe --minify` 构建）
-- **部署**：Cloudflare Pages（仓库 `gaomeluo/inurl-top`，分支 `main`，push 即自动构建部署）
+- **部署**：Cloudflare Pages（仓库 `gaomeluo/blog-gaomeluo`，分支 `main`，push 即自动构建部署）
 - **文章后台**：自研深色风编辑界面（纯静态 `static/editor.html`，访问 `https://inurl.top/editor.html`），完整 CRUD + 实时 Markdown 预览；登录与读写复用 Cloudflare Functions 的 `/auth` 与 `/api/v3`（即原 Decap 那套 OAuth 基建）
 - **评论**：Giscus（按文章 pathname 绑定 GitHub Discussions）
 
