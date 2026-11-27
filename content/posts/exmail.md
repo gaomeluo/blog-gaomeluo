@@ -24,7 +24,7 @@ views: 672
 
 
 
-####预览官网：https://mail.inurl.link/
+#### 预览官网：https://mail.inurl.link/
 
 
 
@@ -54,7 +54,7 @@ views: 672
 
 
 
-##系统架构
+## 系统架构
 
 ![](https://img.inurl.link/i/a7b2ef19-8056-416c-a86b-85af8fdda945)
 
@@ -98,7 +98,7 @@ views: 672
 
 
 
-##一、准备工作
+## 一、准备工作
 
 
 
@@ -120,15 +120,15 @@ views: 672
 
 
 
-##二、下载代码、安装环境
+## 二、下载代码、安装环境
 
 
 
-####源码下载地址：https://inurl.link/inurl-exmail
+#### 源码下载地址：https://inurl.link/inurl-exmail
 
 
 
-###1 放好代码
+### 1 放好代码
 
 
 
@@ -138,7 +138,7 @@ views: 672
 
 
 
-###2 安装 Node.js
+### 2 安装 Node.js
 
 
 
@@ -160,7 +160,7 @@ views: 672
 
 
 
-###3 进入代码目录
+### 3 进入代码目录
 
 
 
@@ -184,7 +184,7 @@ cd D:\mail-panel
 
 
 
-##三、修改 wrangler.toml（共 5 处）
+## 三、修改 wrangler.toml（共 5 处）
 
 
 
@@ -216,7 +216,7 @@ cd D:\mail-panel
 
 
 
-##四、登录 Cloudflare
+## 四、登录 Cloudflare
 
 
 
@@ -250,7 +250,7 @@ npx wrangler login
 
 
 
-###1 建库
+### 1 建库
 
 
 
@@ -278,7 +278,7 @@ database_id = "a1b2c3d4-1234-5678-9abc-def012345678"
 
 
 
-###2 把 ID 填回配置
+### 2 把 ID 填回配置
 
 
 
@@ -298,7 +298,7 @@ database_id = "a1b2c3d4-1234-5678-9abc-def012345678"
 
 
 
-###3 初始化表结构
+### 3 初始化表结构
 
 
 
@@ -320,7 +320,7 @@ npx wrangler d1 execute maildb --remote --file=./schema.sql
 
 
 
-##六、创建附件存储桶（R2）
+## 六、创建附件存储桶（R2）
 
 
 
@@ -342,7 +342,7 @@ npx wrangler r2 bucket create mail-attachments
 
 
 
-##七、设置登录密码和签名密钥
+## 七、设置登录密码和签名密钥
 
 
 
@@ -350,7 +350,7 @@ npx wrangler r2 bucket create mail-attachments
 
 
 
-###1 设置后台登录密码
+### 1 设置后台登录密码
 
 
 
@@ -370,7 +370,7 @@ npx wrangler secret put ADMIN_PASSWORD
 
 
 
-###2 设置签名密钥
+### 2 设置签名密钥
 
 
 
@@ -394,11 +394,11 @@ npx wrangler secret put AUTH_SECRET
 
 
 
-##八、安装依赖并部署
+## 八、安装依赖并部署
 
 
 
-###1 安装依赖
+### 1 安装依赖
 
 
 
@@ -414,7 +414,7 @@ npm install
 
 
 
-###2 正式部署
+### 2 正式部署
 
 
 
@@ -452,7 +452,7 @@ https://mail-panel-xxxx.workers.dev
 
 
 
-##九、开启收信（最关键的一步）
+## 九、开启收信（最关键的一步）
 
 
 
@@ -496,7 +496,7 @@ https://mail-panel-xxxx.workers.dev
 
 
 
-##十、登录后台做初始设置
+## 十、登录后台做初始设置
 
 
 

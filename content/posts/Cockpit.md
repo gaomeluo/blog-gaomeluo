@@ -6,9 +6,9 @@ draft: false
 categories: ["yuanma"]
 views: 959
 ---
-###一、基本介绍
+### 一、基本介绍
 
-####1，什么是 Cockpit？
+#### 1，什么是 Cockpit？
 
 （1）Cockpit 是一个免费且开源的基于 web 的 Linux 服务器管理工具并且在 CentOS 8 和 RHEL 8 中，Cockpit 更是成为其默认服务器管理工具。
 
@@ -18,7 +18,7 @@ views: 959
 
 
 
-####2，Cockpit 的功能和特点
+#### 2，Cockpit 的功能和特点
 
 Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
@@ -46,9 +46,9 @@ Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
 
 
-###二、安装配置
+### 二、安装配置
 
-####1，安装 dnf
+#### 1，安装 dnf
 
 我们需要使用 dnf 命令安装 Cockpit，但 CentOS 7 并不包含该命令，需要按照如下步骤进行安装。而对于 CentOS 8 自带了 dnf，则可以跳过此步骤。
 
@@ -78,7 +78,7 @@ Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
 
 
-####2，安装 Cockpit
+#### 2，安装 Cockpit
 
 
 
@@ -140,7 +140,7 @@ Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
 
 
-###三、使用说明
+### 三、使用说明
 
 浏览器访问 `http://服务器IP:9090`，打开 Cockpit 的 Web 界面，输入用户密码后登录。(系统的用户名和密码)
 
@@ -158,7 +158,7 @@ Cockpit 使用 systemd 完成从运行守护进程到服务几乎所有的功能
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[【教程】怎样搭建https网站？](https://blog.gaomeluo.com/archives/btanzhuanghttps/ "【教程】怎样搭建https网站？")】
 

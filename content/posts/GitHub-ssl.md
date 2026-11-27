@@ -12,15 +12,15 @@ views: 655
 
 大家使用 GitHub Pagas 部署网站后，可能需要绑定自己的域名，其实这个操作非常简单。另外，GitHub Pages 还免费提供了 HTTPS，开启也很简单。
 
-##一、DNS 配置
+## 一、DNS 配置
 
-###顶级域名
+### 顶级域名
 
 在云服务厂商的 DNS 配置下，分别创建 IPV4 和 IPV6 的解析记录，指向 GitHub Pages 的 IP 地址，这个地址是不会变化的。
 
 
 
-####IPV4
+#### IPV4
 
 A记录，将域名解析指向 GitHub Pages 的 IP 地址。
 
@@ -36,7 +36,7 @@ A记录，将域名解析指向 GitHub Pages 的 IP 地址。
 
 
 
-####IPV6
+#### IPV6
 
 AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
@@ -64,7 +64,7 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-###子域名
+### 子域名
 
 如果有多个网站，希望给子域名，如`www.example.com`、`blog.example.com`，需要创建将子域名指向`<user>.github.io`的CNAME记录。
 
@@ -78,7 +78,7 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-##二、GitHub Pages 配置
+## 二、GitHub Pages 配置
 
 在仓库的Setting->Pages里，在自定义域名里输入 DNS 配置好的域名，点击保存，GitHub 会自动进行 DNS 校验，这个过程需要一点时间。
 
@@ -96,7 +96,7 @@ AAAA记录，请将顶点域指向 GitHub Pages 的 IP 地址。
 
 
 
-##三、CNAME 配置
+## 三、CNAME 配置
 
 配置完后，以后要是更新代码，推送提交到 GitHub 的情况，这时候会发现 GitHub Pages 绑定的域名失效了。
 

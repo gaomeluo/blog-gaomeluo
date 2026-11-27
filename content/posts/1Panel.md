@@ -6,11 +6,11 @@ draft: false
 categories: ["ziyuan"]
 views: 940
 ---
-###教程目的：
+### 教程目的：
 
 帮助小白用户，快速学会安装1Panel管理面板，并通过1Panel面板快速搭建建站环境。
 
-###所需材料：
+### 所需材料：
 
 云服务器一台，系统要选用Linux的，Linux相比win系统省配置。
 
@@ -24,7 +24,7 @@ views: 940
 
 
 
-####1、产品优势：
+#### 1、产品优势：
 
 
 
@@ -44,11 +44,11 @@ views: 940
 
 
 
-####2、在线安装命令
+#### 2、在线安装命令
 
 
 
-#####2.1、RedHat / CentOS
+##### 2.1、RedHat / CentOS
 
 
 
@@ -56,19 +56,19 @@ views: 940
 
 
 
-#####2.2、Ubuntu
+##### 2.2、Ubuntu
 
     curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh && sudo bash quick_start.sh
 
 
 
-#####2.3、Debian
+##### 2.3、Debian
 
     curl -sSL https://resource.fit2cloud.com/1panel/package/quick_start.sh -o quick_start.sh && bash quick_start.sh
 
 
 
-####3、SSH链接服务器安装1Panel
+#### 3、SSH链接服务器安装1Panel
 
 
 
@@ -148,7 +148,7 @@ views: 940
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[【教程】怎样搭建https网站？](https://blog.gaomeluo.com/archives/btanzhuanghttps/ "【教程】怎样搭建https网站？")】
 

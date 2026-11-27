@@ -62,7 +62,7 @@ views: 284
 
 
 
-##支持的消息类型
+## 支持的消息类型
 
 
 
@@ -88,6 +88,6 @@ views: 284
 
 
 
-##更多教程
+## 更多教程
 
 [【教程】手把手教你OpenClaw对接飞书教程](https://blog.gaomeluo.com/archives/openclaw-feishu/ "【教程】手把手教你OpenClaw对接飞书教程")

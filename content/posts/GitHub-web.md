@@ -8,7 +8,7 @@ views: 653
 ---
 废话不多说，先放上自己的个人主页网站。
 
-####传送门：https://me.lixiaoxin.com/
+#### 传送门：https://me.lixiaoxin.com/
 
 
 
@@ -34,7 +34,7 @@ views: 653
 
 
 
-##第一步：准备好你的 GitHub 账号
+## 第一步：准备好你的 GitHub 账号
 
 1、一个 GitHub 账号：https://github.com 注册即可
 
@@ -50,11 +50,11 @@ views: 653
 
 如果你对我的这个主页感兴趣，我把这个打包了，你可以下载，改一下。
 
-####传送门：https://pan.quark.cn/s/6fdc3e47c9f0?pwd=cTTp
+#### 传送门：https://pan.quark.cn/s/6fdc3e47c9f0?pwd=cTTp
 
 
 
-##第二步：创建一个仓库 (Repository)，配置网站
+## 第二步：创建一个仓库 (Repository)，配置网站
 
 
 
@@ -74,7 +74,7 @@ views: 653
 
 
 
-##第三步：把你的网站放上去
+## 第三步：把你的网站放上去
 
 
 
@@ -90,7 +90,7 @@ views: 653
 
 
 
-##第四步：配置GitHub Pages
+## 第四步：配置GitHub Pages
 
 
 
@@ -118,7 +118,7 @@ views: 653
 
 
 
-##第五步：查验并打开你的主页网站
+## 第五步：查验并打开你的主页网站
 
 
 
@@ -140,7 +140,7 @@ views: 653
 
 
 
-##第六步：绑定自定义域名
+## 第六步：绑定自定义域名
 
 
 

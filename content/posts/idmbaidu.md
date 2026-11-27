@@ -8,7 +8,7 @@ views: 1294
 ---
 想用IDM直接下载百度网盘里的资料，还得做一些准备工作。
 
-##1. 安装脚本管理器
+## 1. 安装脚本管理器
 
 这里以功能最强的 Tampermonkey 为例：
 
@@ -26,7 +26,7 @@ views: 1294
 
 
 
-####下载地址：
+#### 下载地址：
 
 夸克网盘：https://iil.ink/idmpojie
 
@@ -40,7 +40,7 @@ views: 1294
 
 ![](https://img.inurl.link/i/5d76e2f2-9135-4a31-86fb-da7c7d09b566)
 
-##2.安装脚本【网盘直链下载助手】
+## 2.安装脚本【网盘直链下载助手】
 
 点击下列地址安装网盘助手脚本
 
@@ -76,7 +76,7 @@ views: 1294
 
 
 
-##3.IDM下载网盘文件
+## 3.IDM下载网盘文件
 
 
 
@@ -96,12 +96,12 @@ IDM软件下载并安装成功后会自动安装 IDM 浏览器扩展，如下图
 
 
 
-####IDM破解版下载地址：https://blog.gaomeluo.com/archives/idm/
+#### IDM破解版下载地址：https://blog.gaomeluo.com/archives/idm/
 
    
 
    
 
-####扩展阅读：
+#### 扩展阅读：
 
 《[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/ "迅雷下载“学习资料”的教程")》

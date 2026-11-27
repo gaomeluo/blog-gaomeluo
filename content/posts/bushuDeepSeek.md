@@ -20,7 +20,7 @@ views: 707
 
 如果你的电脑是mac，移步【[【教程】怎么在Mac（以及iPhone）本地跑DeepSeek R1？](https://blog.gaomeluo.com/archives/bushuDeepSeek-mac/ "【教程】怎么在Mac（以及iPhone）本地跑DeepSeek R1？")】
 
-###一、为啥要部署 DeepSeek-R1-1.5B？
+### 一、为啥要部署 DeepSeek-R1-1.5B？
 
 在做的小伙伴可能跟我一样在使用DeepSeek时，经常遇到“服务器繁忙，请稍后再试。”
 
@@ -34,7 +34,7 @@ views: 707
 
 
 
-###二、DeepSeek 不同版本模型硬件要求
+### 二、DeepSeek 不同版本模型硬件要求
 
 以下是 DeepSeek 不同版本模型的硬件要求，小伙伴们可以结合自己电脑配置选择版本。
 
@@ -44,7 +44,7 @@ views: 707
 
 
 
-###三、本人硬件配置
+### 三、本人硬件配置
 
 
 
@@ -62,9 +62,9 @@ views: 707
 
 
 
-###四、部署步骤
+### 四、部署步骤
 
-####4.1 下载并安装Ollama
+#### 4.1 下载并安装Ollama
 
 访问官网：https://ollama.com/ 下载
 
@@ -88,7 +88,7 @@ views: 707
 
 注：如果下载过于缓慢可以使用迅雷之类的加速下载；
 
-####DeepSeek本地部署相关软件下载：
+#### DeepSeek本地部署相关软件下载：
 
 迅雷网盘：https://pan.xunlei.com/s/VOefM_o3wv09p0ERN-vVuUcVA1?pwd=ncg2#
 
@@ -106,7 +106,7 @@ views: 707
 
 
 
-####4.2 检验Ollama是否安装成功
+#### 4.2 检验Ollama是否安装成功
 
 命令行输入 ollama -v 命令，出现如下版本号说明安装成功
 
@@ -116,7 +116,7 @@ views: 707
 
 
 
-####4.3 通过 Ollama 拉取 DeepSeek 模型
+#### 4.3 通过 Ollama 拉取 DeepSeek 模型
 
 
 
@@ -152,7 +152,7 @@ views: 707
 
 
 
-####4.4 与DeepSeek对话
+#### 4.4 与DeepSeek对话
 
 
 
@@ -164,7 +164,7 @@ views: 707
 
 
 
-####4.5 安装WebUI
+#### 4.5 安装WebUI
 
 
 
@@ -172,7 +172,7 @@ views: 707
 
 
 
-####DeepSeek本地部署相关软件下载：
+#### DeepSeek本地部署相关软件下载：
 
 迅雷网盘：https://pan.xunlei.com/s/VOefM_o3wv09p0ERN-vVuUcVA1?pwd=ncg2#
 
@@ -202,7 +202,7 @@ views: 707
 
 
 
-###五、实际应用场景：DeepSeek-R1-1.5B 能干啥？
+### 五、实际应用场景：DeepSeek-R1-1.5B 能干啥？
 
 
 
@@ -218,7 +218,7 @@ views: 707
 
 
 
-###六、小结
+### 六、小结
 
 
 
@@ -230,7 +230,7 @@ views: 707
 
 
 
-####DeepSeek本地部署相关软件下载：
+#### DeepSeek本地部署相关软件下载：
 
 迅雷网盘：https://pan.xunlei.com/s/VOefM_o3wv09p0ERN-vVuUcVA1?pwd=ncg2#
 
@@ -240,8 +240,8 @@ views: 707
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
-####【[如何给本地部署的DeepSeek投喂数据？](https://blog.gaomeluo.com/archives/touweiDeepSeek/ "如何给本地部署的DeepSeek投喂数据？")】
+#### 【[如何给本地部署的DeepSeek投喂数据？](https://blog.gaomeluo.com/archives/touweiDeepSeek/ "如何给本地部署的DeepSeek投喂数据？")】
 
-####【[把DeepSeek部署到到WPS上，实现AI赋能](https://blog.gaomeluo.com/archives/DeepSeekWPS/ "把DeepSeek部署到到WPS上，实现AI赋能")】
+#### 【[把DeepSeek部署到到WPS上，实现AI赋能](https://blog.gaomeluo.com/archives/DeepSeekWPS/ "把DeepSeek部署到到WPS上，实现AI赋能")】

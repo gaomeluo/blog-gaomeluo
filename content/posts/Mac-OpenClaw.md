@@ -34,7 +34,7 @@ views: 285
 
 
 
-###一、核心问题:老Mac装不上Node 22
+### 一、核心问题:老Mac装不上Node 22
 
 如果你和我一样,遇到下图这个报错,那就对了——老Mac(macOS 12及以下)装不上Node 22。
 
@@ -44,15 +44,15 @@ views: 285
 
 
 
-####解决方案：有三种，我用的第一种
+#### 解决方案：有三种，我用的第一种
 
-####方案1：用nvm编译安装Node 22
+#### 方案1：用nvm编译安装Node 22
 
 这是我最后跑通的方案。nvm会绕过Homebrew,直接从源码编译Node,完美适配macOS 12。
 
 
 
-#####操作步骤:
+##### 操作步骤:
 
 
 
@@ -134,7 +134,7 @@ nvm会自动处理编译,通常10-20分钟能好。耐心等待就行。
 
 
 
-####方案2：直接下载官方安装包
+#### 方案2：直接下载官方安装包
 
 
 
@@ -148,7 +148,7 @@ https://nodejs.org/en/download/
 
 
 
-####方案3：长期方案——用OCLP升级macOS
+#### 方案3：长期方案——用OCLP升级macOS
 
 
 
@@ -164,7 +164,7 @@ https://nodejs.org/en/download/
 
 
 
-#####步骤简述:
+##### 步骤简述:
 
 
 
@@ -180,7 +180,7 @@ https://nodejs.org/en/download/
 
 
 
-###二、安装Moltbot
+### 二、安装Moltbot
 
 
 
@@ -198,7 +198,7 @@ https://nodejs.org/en/download/
 
 
 
-###三、配置Moltbot
+### 三、配置Moltbot
 
 
 
@@ -210,7 +210,7 @@ https://nodejs.org/en/download/
 
 
 
-####1、允许风险
+#### 1、允许风险
 
 
 
@@ -222,7 +222,7 @@ https://nodejs.org/en/download/
 
 
 
-####2、选择QuickStart
+#### 2、选择QuickStart
 
 
 
@@ -234,11 +234,11 @@ https://nodejs.org/en/download/
 
 
 
-####3、选择模型（重要！！！）
+#### 3、选择模型（重要！！！）
 
 
 
-#####模型传送门：[阿里云千问大模型](http://iil.ink/aliyunqwen "阿里云千问大模型")
+##### 模型传送门：[阿里云千问大模型](http://iil.ink/aliyunqwen "阿里云千问大模型")
 
 
 
@@ -298,7 +298,7 @@ https://nodejs.org/en/download/
 
 
 
-####4、配置对接应用
+#### 4、配置对接应用
 
 
 
@@ -314,7 +314,7 @@ https://nodejs.org/en/download/
 
 
 
-####5、配置号码
+#### 5、配置号码
 
 然后下一步需要配置号码,选择"这是我的个人手机号"。
 
@@ -324,7 +324,7 @@ https://nodejs.org/en/download/
 
 
 
-####6、WhatsApp扫码步骤
+#### 6、WhatsApp扫码步骤
 
 
 
@@ -340,7 +340,7 @@ https://nodejs.org/en/download/
 
 
 
-####7、Skills和Hooks配置
+#### 7、Skills和Hooks配置
 
 安装Skills这里,我建议先跳过。我刚开始选了几个,很慢,后来重新走了一遍流程。
 
@@ -358,7 +358,7 @@ https://nodejs.org/en/download/
 
 
 
-####8、启动界面
+#### 8、启动界面
 
 然后选择"Hatch in TUI"。
 
@@ -376,7 +376,7 @@ https://nodejs.org/en/download/
 
 
 
-####9、在WhatsApp里测试
+#### 9、在WhatsApp里测试
 
 
 
@@ -402,7 +402,7 @@ https://nodejs.org/en/download/
 
 
 
-###最后总结下
+### 最后总结下
 
 到这里,安装的步骤就完成了。
 
@@ -416,7 +416,7 @@ https://nodejs.org/en/download/
 
 
 
-####相关参考：
+#### 相关参考：
 
 [【教程】手把手教你OpenClaw对接飞书教程](https://blog.gaomeluo.com/archives/openclaw-feishu/ "【教程】手把手教你OpenClaw对接飞书教程")
 
@@ -424,6 +424,6 @@ https://nodejs.org/en/download/
 
 
 
-####OpenClaw项目实战：
+#### OpenClaw项目实战：
 
 [养虾实战教程：我用OpenClaw做了个能盯盘，也能深度复盘的投资agent](https://blog.gaomeluo.com/archives/OpenClaw-agent/ "养虾实战教程：我用OpenClaw做了个能盯盘，也能深度复盘的投资agent")

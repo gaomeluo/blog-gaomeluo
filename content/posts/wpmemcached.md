@@ -14,7 +14,7 @@ wordpress开启Memcached缓存，前题是你的服务器已经安装了PHP的�
 
 
 
-###开启教程：
+### 开启教程：
 
 
 
@@ -30,13 +30,13 @@ wordpress开启Memcached缓存，前题是你的服务器已经安装了PHP的�
 
 
 
-###注意事项：
+### 注意事项：
 
 这里有个坑，大家千万别踩着了！wordpress的官网上有个 插件：object-cache.php，但它只支持PHP的Memcache扩展。如果你安装的是Memcache，那可以使用，如果你安装的是 Memcached 请不要使用官网下载的object-cache.php。
 
 
 
-###object-cache.php下载地址：
+### object-cache.php下载地址：
 
 
 

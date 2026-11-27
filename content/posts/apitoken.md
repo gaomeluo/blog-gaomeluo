@@ -46,13 +46,13 @@ views: 744
 
 
 
-###官方网址：[https://token.inurl.link/](https://inurl.link/apitoken "https://token.inurl.link/")
+### 官方网址：[https://token.inurl.link/](https://inurl.link/apitoken "https://token.inurl.link/")
 
 
 
 下面就教大家如何使用它。
 
-##一、准备工作
+## 一、准备工作
 
 
 
@@ -68,7 +68,7 @@ views: 744
 
 
 
-####传送门：[https://token.inurl.link/models](https://token.inurl.link/models#free "https://token.inurl.link/models")
+#### 传送门：[https://token.inurl.link/models](https://token.inurl.link/models#free "https://token.inurl.link/models")
 
 
 
@@ -84,7 +84,7 @@ views: 744
 
 
 
-##二、注册聚合API Token
+## 二、注册聚合API Token
 
 
 
@@ -112,7 +112,7 @@ views: 744
 
 
 
-##三、把各家免费的Key做成统一的key
+## 三、把各家免费的Key做成统一的key
 
 
 
@@ -130,7 +130,7 @@ views: 744
 
 这个平台还把目前免费好用的Token都汇集了，你只需按图注册即可。
 
-####传送门：[https://token.inurl.link/models](https://token.inurl.link/models#free "https://token.inurl.link/models")
+#### 传送门：[https://token.inurl.link/models](https://token.inurl.link/models#free "https://token.inurl.link/models")
 
 
 
@@ -150,7 +150,7 @@ views: 744
 
 
 
-##四、一键启动本地代理（不用命令行！）
+## 四、一键启动本地代理（不用命令行！）
 
 
 
@@ -194,7 +194,7 @@ views: 744
 
 
 
-##五、统一令牌key，所有的AI智能体通吃（重点！）
+## 五、统一令牌key，所有的AI智能体通吃（重点！）
 
 “通吃”的真相就在这：你只在每个客户端填 3 个一样的值：
 
@@ -224,7 +224,7 @@ views: 744
 
 
 
-##六、接入 inurl 模型，让 AI智能体 自己换厂商
+## 六、接入 inurl 模型，让 AI智能体 自己换厂商
 
 
 
@@ -252,7 +252,7 @@ Model 直接填 inurl，代理自动挑一个有健康 Key 的厂商；某家挂
 
 
 
-###常见问题
+### 常见问题
 
 • 报“无法连通”？ 查三处：模型 id 一字不差 / Base URL 是 `http://localhost:3003/v1` / 对应厂商 Key 已添加。
 
@@ -268,4 +268,4 @@ Model 直接填 inurl，代理自动挑一个有健康 Key 的厂商；某家挂
 
 怎么样？赶紧上车吧！
 
-###传送门：[https://token.inurl.link/](https://inurl.link/apitoken "https://token.inurl.link/")
+### 传送门：[https://token.inurl.link/](https://inurl.link/apitoken "https://token.inurl.link/")

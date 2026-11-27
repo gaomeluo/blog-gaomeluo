@@ -22,7 +22,7 @@ views: 1258
 
 
 
-###软件说明
+### 软件说明
 
 IDM破解版,IDM绿色版,IDM中文破解版,IDM免激活直装版
 
@@ -62,7 +62,7 @@ IDM破解版,IDM绿色版,IDM中文破解版,IDM免激活直装版
 
 
 
-###下载地址：
+### 下载地址：
 
 夸克网盘：https://iil.ink/idmpojie
 
@@ -78,17 +78,17 @@ IDM破解版,IDM绿色版,IDM中文破解版,IDM免激活直装版
 
 
 
-###使用场景
+### 使用场景
 
 
 
-####1、百度网盘下载
+#### 1、百度网盘下载
 
 idm下载百度网盘内容教程：《[IDM如何下载百度网盘里的资料？](https://blog.gaomeluo.com/archives/idmbaidu/ "IDM如何下载百度网盘里的资料？")》
 
 
 
-####2、下载 YouTube 视频
+#### 2、下载 YouTube 视频
 
 正确安装之后，IDM浏览器插件在启用状态下浏览YouTube时候，视屏的右上角都会出现一个![](https://img.inurl.link/i/fb0716c1-58bc-4e97-9f33-b441f016ae77)这样的图标（下图中的图标是更改设置后的显示）
 

@@ -6,11 +6,11 @@ draft: false
 categories: ["yuanma"]
 views: 21440
 ---
-####《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
+#### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 
 
-###第1步：安装Stow
+### 第1步：安装Stow
 
 
 
@@ -30,7 +30,7 @@ views: 21440
 
 
 
-###第2步：选择存储包文件的位置
+### 第2步：选择存储包文件的位置
 
 
 
@@ -52,7 +52,7 @@ views: 21440
 
 
 
-###第3步：使用“make install”和“prefix”选项
+### 第3步：使用“make install”和“prefix”选项
 
 我们在上一篇文章中看到，从源代码安装需要以下命令：
 
@@ -80,7 +80,7 @@ make install
 
 
 
-###第4步：使用stow完成安装
+### 第4步：使用stow完成安装
 
 
 
@@ -98,7 +98,7 @@ make install
 
 
 
-###第5步：删除包
+### 第5步：删除包
 
 
 
@@ -116,7 +116,7 @@ make install
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[【图文】云服务器如何安装宝塔面板？](https://blog.gaomeluo.com/archives/anzhuangbt/ "【图文】云服务器如何安装宝塔面板？")】
 

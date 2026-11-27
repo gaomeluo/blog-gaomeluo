@@ -46,7 +46,7 @@ Andrej Karpathy 在 2026 年 4 月提出了一个更聪明的模式——**LLM W
 
 
 
-##前题
+## 前题
 
 已经配置好可用的 OpenClaw（这个部分可以参考之前的教程：[【教程】手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "【教程】手把手教你在云服务器上安装openclaw")）
 
@@ -56,11 +56,11 @@ Andrej Karpathy 在 2026 年 4 月提出了一个更聪明的模式——**LLM W
 
 
 
-##一、方法论：LLM Wiki Pattern
+## 一、方法论：LLM Wiki Pattern
 
 
 
-###1、核心思想
+### 1、核心思想
 
 
 
@@ -88,7 +88,7 @@ Wiki 模式完全不同：
 
 
 
-###2、三层架构
+### 2、三层架构
 
 Karpathy 提出了经典的三层架构：
 
@@ -116,7 +116,7 @@ Karpathy 提出了经典的三层架构：
 
 
 
-###3、两种知识库的对比
+### 3、两种知识库的对比
 
 
 
@@ -124,7 +124,7 @@ Karpathy 提出了经典的三层架构：
 
 
 
-###4、Wiki 模式的操作流程
+### 4、Wiki 模式的操作流程
 
 
 
@@ -170,7 +170,7 @@ Lint（检查）：定期让 LLM 做健康检查
 
 缺失的交叉引用
 
-###5、应用场景
+### 5、应用场景
 
 这个模式可以应用到很多场景：
 
@@ -180,7 +180,7 @@ Lint（检查）：定期让 LLM 做健康检查
 
 
 
-###6、两种导航文件
+### 6、两种导航文件
 
 随着 wiki 增长，两个特殊文件帮助 LLM（和你）导航：
 
@@ -216,7 +216,7 @@ Lint（检查）：定期让 LLM 做健康检查
 
 
 
-###7、Obsidian 技巧
+### 7、Obsidian 技巧
 
 **Obsidian Web Clipper：**浏览器扩展，将网页文章转为 markdown，快速将来源加入 raw 集合。
 
@@ -238,7 +238,7 @@ Lint（检查）：定期让 LLM 做健康检查
 
 
 
-###8、可选 CLI 工具
+### 8、可选 CLI 工具
 
 当 wiki 增长时，你可能需要一些小工具帮助 LLM 更高效地操作 wiki：
 
@@ -252,7 +252,7 @@ Lint（检查）：定期让 LLM 做健康检查
 
 
 
-###9、为什么 LLM 维护 Wiki 是革命性的
+### 9、为什么 LLM 维护 Wiki 是革命性的
 
 维护知识库繁琐的部分不是阅读或思考——是记账（bookkeeping）：
 
@@ -282,7 +282,7 @@ LLM 不会无聊、不会忘记更新交叉引用、一次可以触及 15 个文
 
 
 
-###10、与 Vannevar Bush Memex 的关系
+### 10、与 Vannevar Bush Memex 的关系
 
 这个想法在精神上与 Vannevar Bush 的 Memex（1945） 相关——一种个人策划的知识存储，文档间有关联 Trails。Bush 的愿景更接近这个而非 Web 变成的样子：私人、积极策划，文档间的连接与文档本身一样有价值。
 
@@ -292,9 +292,9 @@ LLM 不会无聊、不会忘记更新交叉引用、一次可以触及 15 个文
 
 
 
-##二、采集工具实践
+## 二、采集工具实践
 
-###1、采集链路全景
+### 1、采集链路全景
 
 采集是知识库的"源头活水"。没有持续的高质量输入，再好的知识库也会枯竭。
 
@@ -308,7 +308,7 @@ LLM 不会无聊、不会忘记更新交叉引用、一次可以触及 15 个文
 
 
 
-###2、为什么不用 Firecrawl？
+### 2、为什么不用 Firecrawl？
 
 最初考虑过 Firecrawl，但它太重了：
 
@@ -334,7 +334,7 @@ Firecrail 的问题：
 
 
 
-###3、SearXNG：搜索聚合引擎
+### 3、SearXNG：搜索聚合引擎
 
 **SearXNG** 是一个开源的元搜索引擎，聚合 99 个搜索引擎：
 
@@ -370,7 +370,7 @@ Firecrail 的问题：
 
 
 
-###4、crawl4ai：轻量级网页采集
+### 4、crawl4ai：轻量级网页采集
 
 **crawl4ai **是一个开源的网页采集工具，特点：
 
@@ -400,7 +400,7 @@ Firecrail 的问题：
 
 
 
-###5、CloakBrowser：复杂站点采集
+### 5、CloakBrowser：复杂站点采集
 
 **CloakBrowser** 是一款反检测浏览器，适合采集"难缠"的站点：
 
@@ -432,7 +432,7 @@ Firecrail 的问题：
 
 
 
-###6、三层采集对比
+### 6、三层采集对比
 
 
 
@@ -440,7 +440,7 @@ Firecrail 的问题：
 
 
 
-###7、采集后的处理
+### 7、采集后的处理
 
 采集只是第一步，更重要的是结构化：
 
@@ -466,9 +466,9 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-##三、实践：我的双库架构
+## 三、实践：我的双库架构
 
-###1、Obsidian 双库设计
+### 1、Obsidian 双库设计
 
 我的方案是用 Obsidian 分两个库，职责分离：
 
@@ -510,7 +510,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-###2、数据同步架构
+### 2、数据同步架构
 
 这是一个多端协同的架构，涉及 **PC、NAS、Gitea、OpenClaw** 四个角色：
 
@@ -572,7 +572,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-###3、为什么这样设计？
+### 3、为什么这样设计？
 
 **优点：**
 
@@ -600,7 +600,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-##四、工具部署：Ansible 自动化
+## 四、工具部署：Ansible 自动化
 
 为了方便管理和迁移，我用 Ansible Playbook 管理所有工具：
 
@@ -632,7 +632,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-##五、实验计划
+## 五、实验计划
 
 **目标：**用 2 个月验证 LLM Notebook 的可行性
 
@@ -666,7 +666,7 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-##六、总结
+## 六、总结
 
 **核心理念**：
 
@@ -700,6 +700,6 @@ raw/ → wiki/ 的转换由 OpenClaw 自动完成：
 
 
 
-#####更多OpenClaw的玩法
+##### 更多OpenClaw的玩法
 
-#####关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")
+##### 关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")

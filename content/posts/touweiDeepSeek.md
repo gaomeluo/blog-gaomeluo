@@ -10,7 +10,7 @@ views: 574
 
 
 
-####传送门：
+#### 传送门：
 
 **[【教程】本地部署 DeepSeek](https://blog.gaomeluo.com/archives/bushuDeepSeek/ "【教程】本地部署 DeepSeek")
 
@@ -40,7 +40,7 @@ DeepSeek 就能吃下你给它的各种“知识大餐”，然后变得更聪�
 
 
 
-###一、RAG是什么？
+### 一、RAG是什么？
 
 
 
@@ -88,7 +88,7 @@ RAG 就是让 DeepSeek 不仅能靠自己的知识库回答问题，还能通过
 
 
 
-###二、 拉取nomic-embed-text
+### 二、 拉取nomic-embed-text
 
 
 
@@ -116,7 +116,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-###三、RAG设置
+### 三、RAG设置
 
 
 
@@ -132,7 +132,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-###四、添加新知识
+### 四、添加新知识
 
 
 
@@ -188,7 +188,7 @@ https://ollama.com/library/nomic-embed-text
 
 
 
-###五、其他数据投喂测试
+### 五、其他数据投喂测试
 
 
 

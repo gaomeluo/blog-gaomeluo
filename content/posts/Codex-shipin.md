@@ -14,7 +14,7 @@ views: 583
 
 
 
-###1、HyperFrames：一句话生成动效视频
+### 1、HyperFrames：一句话生成动效视频
 
 
 
@@ -26,13 +26,13 @@ views: 583
 
 
 
-#####GitHub：
+##### GitHub：
 
 https://github.com/heygen-com/hyperframes
 
 
 
-###2、video-use：让 Codex 帮你剪视频
+### 2、video-use：让 Codex 帮你剪视频
 
 
 
@@ -44,13 +44,13 @@ https://github.com/heygen-com/hyperframes
 
 
 
-#####GitHub：
+##### GitHub：
 
 https://github.com/browser-use/video-use
 
 
 
-###3、Remotion Skills：用代码批量制作视频
+### 3、Remotion Skills：用代码批量制作视频
 
 
 
@@ -66,13 +66,13 @@ Remotion 官方提供的 Agent Skills。
 
 
 
-#####GitHub：
+##### GitHub：
 
 https://github.com/remotion-dev/skills
 
 
 
-###4、Generative Media Skills：AI 视频生成工具箱
+### 4、Generative Media Skills：AI 视频生成工具箱
 
 
 
@@ -88,13 +88,13 @@ https://github.com/remotion-dev/skills
 
 
 
-#####GitHub：
+##### GitHub：
 
 https://github.com/SamurAIGPT/Generative-Media-Skills
 
 
 
-###5、videocut-skills：中文视频剪辑 Agent
+### 5、videocut-skills：中文视频剪辑 Agent
 
 
 
@@ -104,13 +104,13 @@ https://github.com/SamurAIGPT/Generative-Media-Skills
 
 
 
-#####GitHub：
+##### GitHub：
 
 https://github.com/Ceeon/videocut-skills
 
 
 
-###6、seedance2-skill：帮即梦写专业视频提示词
+### 6、seedance2-skill：帮即梦写专业视频提示词
 
 
 
@@ -122,7 +122,7 @@ https://github.com/Ceeon/videocut-skills
 
 
 
-#####GitHub：
+##### GitHub：
 
 https://github.com/dexhunter/seedance2-skill
 
@@ -136,7 +136,7 @@ https://github.com/dexhunter/seedance2-skill
 
 
 
-###不知道怎么搭配，可以直接抄这几套：
+### 不知道怎么搭配，可以直接抄这几套：
 
 
 
@@ -184,4 +184,4 @@ Codex 真正有意思的地方，是你可以把这些 Skills 串成自己的视
 
 
 
-####如果是需要做文本内容创作的话，可以参考这篇文章《[Codex 中文内容创作者十大必装 Skills 来了！](https://blog.gaomeluo.com/archives/Codex-10Skills/ "Codex 中文内容创作者十大必装 Skills 来了！")》，让你事半功倍！
+#### 如果是需要做文本内容创作的话，可以参考这篇文章《[Codex 中文内容创作者十大必装 Skills 来了！](https://blog.gaomeluo.com/archives/Codex-10Skills/ "Codex 中文内容创作者十大必装 Skills 来了！")》，让你事半功倍！

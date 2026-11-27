@@ -10,7 +10,7 @@ views: 232
 
 
 
-####阿里云轻量云服务器购买地址：[传送门](https://iil.ink/aliyunopenclaw "传送门")
+#### 阿里云轻量云服务器购买地址：[传送门](https://iil.ink/aliyunopenclaw "传送门")
 
 
 
@@ -22,7 +22,7 @@ views: 232
 
 
 
-##一、部署 OpenClaw 核心优势
+## 一、部署 OpenClaw 核心优势
 
 OpenClaw 云端部署（阿里云轻量应用服务器）对比本地部署，解决了本地部署的诸多痛点，核心优势对比如下：
 
@@ -36,7 +36,7 @@ OpenClaw 云端部署（阿里云轻量应用服务器）对比本地部署，�
 
 
 
-##二、阿里云套餐选购与支付
+## 二、阿里云套餐选购与支付
 
 服务器实例配置选择
 
@@ -54,7 +54,7 @@ OpenClaw 云端部署（阿里云轻量应用服务器）对比本地部署，�
 
 
 
-##三、阿里云控制台配置 OpenClaw
+## 三、阿里云控制台配置 OpenClaw
 
 
 
@@ -280,6 +280,6 @@ Step 3：访问 WebUI 面板（可视化验证）
 
 
 
-##更多教程
+## 更多教程
 
 [【教程】手把手教你OpenClaw对接飞书教程](https://blog.gaomeluo.com/archives/openclaw-feishu/ "【教程】手把手教你OpenClaw对接飞书教程")

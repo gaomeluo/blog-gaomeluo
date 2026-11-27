@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 7950
 ---
-####《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
+#### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 
 
@@ -20,11 +20,11 @@ views: 7950
 
 嫌麻烦的，直接看下面的这个教程，直接起飞。
 
-###《[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/ "迅雷下载“学习资料”的教程")》
+### 《[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/ "迅雷下载“学习资料”的教程")》
 
 
 
-##介绍
+## 介绍
 
 教程里使用的是容器化的 Aria2 - 一款轻量级的多用户下载工具，可以下载HTTP、FTP、磁力、BT等。不过Aria2是命令行软件，我们还需要通过 AriaNG 来实现网页版的图形化控制就像一个网页版迅雷了。再通过 FileRun 实现文件的下载、预览和共享，让我们的离线下载更加多用途化。
 
@@ -52,7 +52,7 @@ views: 7950
 
 
 
-##安装 Docker
+## 安装 Docker
 
 我们购买ECS首先选择 Ubuntu 16.04 64位的系统，然后安装阿里云的 Docker 加速脚本，会自动安装阿里云提供的 Docker 安装脚本以及加速功能。
 
@@ -62,7 +62,7 @@ views: 7950
 
 
 
-##安装 MySQL
+## 安装 MySQL
 
 
 
@@ -76,7 +76,7 @@ views: 7950
 
 
 
-##安装离线下载服务：
+## 安装离线下载服务：
 
 会自动安装 Aria2、AriaNG和Filerun非常的省心：
 
@@ -86,7 +86,7 @@ views: 7950
 
 
 
-##体验一波FileRun
+## 体验一波FileRun
 
 打开 `http://IP:8081` ，出现登录窗口就OK了，用户名和密码都是：superuser
 
@@ -100,7 +100,7 @@ views: 7950
 
 
 
-##体验一波离线下载
+## 体验一波离线下载
 
 重头戏来了，我们的离线下载，进入 `http://ip:8081/dweb`
 
@@ -120,7 +120,7 @@ views: 7950
 
 
 
-####扩展阅读：
+#### 扩展阅读：
 
 《[【图文】云服务器如何安装宝塔面板？](https://blog.gaomeluo.com/archives/anzhuangbt/ "【图文】云服务器如何安装宝塔面板？")》
 

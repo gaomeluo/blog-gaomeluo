@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 6768
 ---
-####《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
+#### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 
 
@@ -14,7 +14,7 @@ views: 6768
 
 
 
-###1. 路由懒加载
+### 1. 路由懒加载
 
 
 
@@ -76,7 +76,7 @@ views: 6768
 
 
 
-###2. webpack动态导入
+### 2. webpack动态导入
 
 
 
@@ -110,7 +110,7 @@ views: 6768
 
 
 
-###3. 预取/预加载模块(prefetch/preload module)
+### 3. 预取/预加载模块(prefetch/preload module)
 
 
 
@@ -170,7 +170,7 @@ vue默认开启，可在vue.config.js中全局禁用prefetch，再针对指定�
 
 
 
-###4. 添加Gzip打包配置(compression-webpack-plugin)
+### 4. 添加Gzip打包配置(compression-webpack-plugin)
 
 `yarn add compression-webpack-plugin -D`
 
@@ -190,7 +190,7 @@ vue默认开启，可在vue.config.js中全局禁用prefetch，再针对指定�
 
 
 
-###5. 添加页面预渲染(prerender-spa-plugin)
+### 5. 添加页面预渲染(prerender-spa-plugin)
 
 
 
@@ -286,7 +286,7 @@ prerender-spa-plugin 利用了 Puppeteer 的爬取页面的功能。 Puppeteer �
 
 
 
-###6. 压缩js，删除console(terser-webpack-plugin)
+### 6. 压缩js，删除console(terser-webpack-plugin)
 
 
 
@@ -316,7 +316,7 @@ prerender-spa-plugin 利用了 Puppeteer 的爬取页面的功能。 Puppeteer �
 
 
 
-###7. bundle 分析(webpack-bundle-analyzer)
+### 7. bundle 分析(webpack-bundle-analyzer)
 
 
 
@@ -342,7 +342,7 @@ prerender-spa-plugin 利用了 Puppeteer 的爬取页面的功能。 Puppeteer �
 
 
 
-###8. WebP
+### 8. WebP
 
 
 
@@ -406,7 +406,7 @@ WebP（发音 weppy），是一种支持有损压缩和无损压缩的图片文�
 
 
 
-###9. 网页性能优化测试(googlespeed)
+### 9. 网页性能优化测试(googlespeed)
 
 
 
@@ -422,7 +422,7 @@ WebP（发音 weppy），是一种支持有损压缩和无损压缩的图片文�
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[怎么做服务器压力测试？](https://blog.gaomeluo.com/archives/fwqcy/ "怎么做服务器压力测试？")】
 

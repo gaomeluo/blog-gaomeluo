@@ -16,7 +16,7 @@ OpenCV 的用途非常广泛，包括医学图像分析，拼接街景图像，�
 
 本文介绍了如何在 CentOS 8 上安装 OpenCV。
 
-##准备条件
+## 准备条件
 
 在 CentOS 上安装 OpenCV 之前，您需要满足一些先决条件：
 
@@ -38,7 +38,7 @@ OpenCV 的用途非常广泛，包括医学图像分析，拼接街景图像，�
 
 
 
-##一、从 CentOS 储存库安装 OpenCV
+## 一、从 CentOS 储存库安装 OpenCV
 
 可从 CentOS 8 标准存储库中获得 OpenCV 软件包，但是没有针对 Python 的实现。
 
@@ -70,7 +70,7 @@ pkg-config --modversion opencv
 
 ```
 
-##二、从源代码安装 OpenCV
+## 二、从源代码安装 OpenCV
 
 
 
@@ -82,7 +82,7 @@ pkg-config --modversion opencv
 
 
 
-####1、安装必需和可选的依赖项：
+#### 1、安装必需和可选的依赖项：
 
 
 
@@ -102,7 +102,7 @@ sudo dnf install epel-release git gcc gcc-c++ cmake3 qt5-qtbase-devel \
 
 ```
 
-####2、克隆 OpenCV 和 OpenCV 的代码库：
+#### 2、克隆 OpenCV 和 OpenCV 的代码库：
 
 
 
@@ -116,7 +116,7 @@ mkdir -p ~/opencv_build &&  cd ~/opencv_build
 
 
 
-####3、下载完成后，创建一个临时构建目录，然后切换到该目录：
+#### 3、下载完成后，创建一个临时构建目录，然后切换到该目录：
 
 
 
@@ -166,7 +166,7 @@ cmake3 -D CMAKE_BUILD_TYPE=RELEASE \
 
 ```
 
-####4、通过运行以下命令开始编译过程：
+#### 4、通过运行以下命令开始编译过程：
 
 
 
@@ -184,7 +184,7 @@ make -j8
 
 
 
-####5、使用以下方法安装 OpenCV 库：
+#### 5、使用以下方法安装 OpenCV 库：
 
 
 
@@ -194,7 +194,7 @@ sudo make install
 
 ```
 
-####6、将 链接文件 opencv4.pc 文件指向 /usr/share/pkgconfig 目录的文件并运行 ldconfig 以重建库缓存。
+#### 6、将 链接文件 opencv4.pc 文件指向 /usr/share/pkgconfig 目录的文件并运行 ldconfig 以重建库缓存。
 
 
 
@@ -220,7 +220,7 @@ pkg-config --modversion opencv4
 
 ```
 
-####7、使用如下命令验证 Python cv2 模块是否运行：
+#### 7、使用如下命令验证 Python cv2 模块是否运行：
 
 
 
@@ -240,7 +240,7 @@ python3 -c " import cv2; print(cv2.__version__) "
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[如何在CentOS 7上安装Odoo 12](https://blog.gaomeluo.com/archives/centos7odoo12/ "如何在CentOS 7上安装Odoo 12")】
 

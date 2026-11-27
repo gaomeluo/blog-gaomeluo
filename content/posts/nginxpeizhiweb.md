@@ -6,11 +6,11 @@ draft: false
 categories: ["yuanma"]
 views: 7204
 ---
-####《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
+#### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 
 
-###一、配置文件的语法格式：
+### 一、配置文件的语法格式：
 
 先来看一个简单的nginx 配置
 
@@ -78,9 +78,9 @@ views: 7204
 
 
 
-###二、配置第一个静态WEB服务
+### 二、配置第一个静态WEB服务
 
-####1.创建站点目录
+#### 1.创建站点目录
 
 
 
@@ -88,7 +88,7 @@ views: 7204
 
 
 
-####2.编写静态文件
+#### 2.编写静态文件
 
 
 
@@ -96,7 +96,7 @@ views: 7204
 
 
 
-####3.配置 nginx.conf
+#### 3.配置 nginx.conf
 
 **配置server和location**
 
@@ -134,9 +134,9 @@ views: 7204
 
 
 
-###三、基本配置介绍说明
+### 三、基本配置介绍说明
 
-####1.监听端口
+#### 1.监听端口
 
 语法：listen address：
 
@@ -146,7 +146,7 @@ views: 7204
 
 
 
-####2.主机名称
+#### 2.主机名称
 
 语法：server_name name[……];
 
@@ -158,7 +158,7 @@ server_name后可以跟多个主机名称，如`server_name www.aaa.com、bbb.aa
 
 
 
-####3.location
+#### 3.location
 
 语法：location[=|～|～*|^～|@]/uri/{……}
 
@@ -184,7 +184,7 @@ server_name后可以跟多个主机名称，如`server_name www.aaa.com、bbb.aa
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[【图文】云服务器如何安装宝塔面板？](https://blog.gaomeluo.com/archives/anzhuangbt/ "【图文】云服务器如何安装宝塔面板？")】
 

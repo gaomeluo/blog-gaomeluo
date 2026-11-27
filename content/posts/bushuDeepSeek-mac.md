@@ -10,7 +10,7 @@ views: 1091
 
 
 
-#####传送门：[【教程】本地部署 DeepSeek](https://blog.gaomeluo.com/archives/bushuDeepSeek/ "【教程】本地部署 DeepSeek")
+##### 传送门：[【教程】本地部署 DeepSeek](https://blog.gaomeluo.com/archives/bushuDeepSeek/ "【教程】本地部署 DeepSeek")
 
 
 
@@ -22,7 +22,7 @@ views: 1091
 
 
 
-###安装 Ollama
+### 安装 Ollama
 
 第一步安装 Ollama，打开官网 ollama.com，点 Download，选择 macOS 版下载即可。把下载的 zip 包解压，并把 Ollama.app 文件放到访达「应用程序」文件夹。
 
@@ -48,7 +48,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-###安装 DeepSeep R1
+### 安装 DeepSeep R1
 
 接下来是安装 deepseek-r1，打开 https://ollama.com/library/deepseek-r1 。
 
@@ -126,7 +126,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-###想要用户界面
+### 想要用户界面
 
 如果你不喜欢通过终端使用，也可以安装 Enchanted 这个免费 Mac 软件（在 App Store 直接下载），它相当于给 Ollama 套了个壳（GUI）。
 
@@ -146,7 +146,7 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-###在 iPhone/iPad 上跑 DeepSeek R1 本地模型
+### 在 iPhone/iPad 上跑 DeepSeek R1 本地模型
 
 在 iPhone 和 iPad 本地安装和使用 DeepSeek R1 也很简单，先在 App Store（国区也可）下载「fullmoon」这款免费 App。
 
@@ -194,8 +194,8 @@ Ollama 没有用户界面。在安装和使用本地大模型时，需要保持 
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
-####【[如何给本地部署的DeepSeek投喂数据？](https://blog.gaomeluo.com/archives/touweiDeepSeek/ "如何给本地部署的DeepSeek投喂数据？")】
+#### 【[如何给本地部署的DeepSeek投喂数据？](https://blog.gaomeluo.com/archives/touweiDeepSeek/ "如何给本地部署的DeepSeek投喂数据？")】
 
-####【[把DeepSeek部署到到WPS上，实现AI赋能](https://blog.gaomeluo.com/archives/DeepSeekWPS/ "把DeepSeek部署到到WPS上，实现AI赋能")】
+#### 【[把DeepSeek部署到到WPS上，实现AI赋能](https://blog.gaomeluo.com/archives/DeepSeekWPS/ "把DeepSeek部署到到WPS上，实现AI赋能")】

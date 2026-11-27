@@ -18,7 +18,7 @@ views: 475
 
 
 
-###1、Humanizer-zh
+### 1、Humanizer-zh
 
 
 
@@ -30,7 +30,7 @@ views: 475
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -38,7 +38,7 @@ https://github.com/op7418/Humanizer-zh
 
 
 
-###2、dbskill
+### 2、dbskill
 
 
 
@@ -50,7 +50,7 @@ https://github.com/op7418/Humanizer-zh
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -58,7 +58,7 @@ https://github.com/dontbesilent2025/dbskill
 
 
 
-###3、content-research-writer
+### 3、content-research-writer
 
 
 
@@ -70,7 +70,7 @@ https://github.com/dontbesilent2025/dbskill
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -78,7 +78,7 @@ https://github.com/ComposioHQ/awesome-codex-skills/tree/master/content-research-
 
 
 
-###4、NotebookLM Claude Code Skill
+### 4、NotebookLM Claude Code Skill
 
 
 
@@ -90,7 +90,7 @@ https://github.com/ComposioHQ/awesome-codex-skills/tree/master/content-research-
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -98,7 +98,7 @@ https://github.com/PleasePrompto/notebooklm-skill
 
 
 
-###5、khazix-skills
+### 5、khazix-skills
 
 
 
@@ -110,7 +110,7 @@ https://github.com/PleasePrompto/notebooklm-skill
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -118,7 +118,7 @@ https://github.com/KKKKhazix/khazix-skills
 
 
 
-###6、ian-xiaohei-illustrations
+### 6、ian-xiaohei-illustrations
 
 
 
@@ -130,7 +130,7 @@ https://github.com/KKKKhazix/khazix-skills
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -138,7 +138,7 @@ https://github.com/helloianneo/ian-xiaohei-illustrations
 
 
 
-###7、guizang-social-card-skill
+### 7、guizang-social-card-skill
 
 
 
@@ -150,7 +150,7 @@ https://github.com/helloianneo/ian-xiaohei-illustrations
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -158,7 +158,7 @@ https://github.com/op7418/guizang-social-card-skill
 
 
 
-###8、baoyu-skills
+### 8、baoyu-skills
 
 
 
@@ -170,7 +170,7 @@ https://github.com/op7418/guizang-social-card-skill
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -178,7 +178,7 @@ https://github.com/JimLiu/baoyu-skills
 
 
 
-###9、guizang-ppt-skill
+### 9、guizang-ppt-skill
 
 
 
@@ -190,7 +190,7 @@ https://github.com/JimLiu/baoyu-skills
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -198,7 +198,7 @@ https://github.com/op7418/guizang-ppt-skill
 
 
 
-###10、html-anything
+### 10、html-anything
 
 
 
@@ -210,7 +210,7 @@ https://github.com/op7418/guizang-ppt-skill
 
 
 
-#####Github 链接：
+##### Github 链接：
 
 
 
@@ -248,4 +248,4 @@ https://github.com/nexu-io/html-anything
 
 
 
-####如果是需要做视频的话，可以参考这篇文章《[装完 Codex 不知道干什么？ 当然是做视频搞钱！](https://blog.gaomeluo.com/archives/Codex-shipin/ "装完 Codex 不知道干什么？ 当然是做视频搞钱！")》
+#### 如果是需要做视频的话，可以参考这篇文章《[装完 Codex 不知道干什么？ 当然是做视频搞钱！](https://blog.gaomeluo.com/archives/Codex-shipin/ "装完 Codex 不知道干什么？ 当然是做视频搞钱！")》

@@ -24,6 +24,6 @@ views: 4323
 
 
 
-###直接领取链接：~~（活动已失效）~~
+### 直接领取链接：~~（活动已失效）~~
 
-###请关注最新活动：[腾讯云代金券](https://iil.ink/tengxundaijinquan "腾讯云代金券")
+### 请关注最新活动：[腾讯云代金券](https://iil.ink/tengxundaijinquan "腾讯云代金券")

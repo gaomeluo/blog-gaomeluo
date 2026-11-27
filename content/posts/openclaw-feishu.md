@@ -6,13 +6,13 @@ draft: false
 categories: ["yuanma"]
 views: 317
 ---
-###前期准备：
+### 前期准备：
 
 对接前你需要已经安装好了OpenClaw，安装教程参考《**[手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "手把手教你在云服务器上安装openclaw")**》
 
 
 
-###对接步骤：
+### 对接步骤：
 
 
 

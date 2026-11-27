@@ -26,7 +26,7 @@ Github：https://github.com/unilei/aipan-netdisk-search
 
 
 
-###准备工作：
+### 准备工作：
 
 
 
@@ -44,7 +44,7 @@ Github：https://github.com/unilei/aipan-netdisk-search
 
 
 
-###在Vercel 部署
+### 在Vercel 部署
 
 ```
 
@@ -60,7 +60,7 @@ Github：https://github.com/unilei/aipan-netdisk-search
 
 
 
-###Docker执行
+### Docker执行
 
 docker cli
 
@@ -120,7 +120,7 @@ docker cli
 
 
 
-###Docker-compose
+### Docker-compose
 
 编译
 
@@ -146,7 +146,7 @@ docker cli
 
 
 
-###1. 克隆项目
+### 1. 克隆项目
 
 
 
@@ -154,7 +154,7 @@ docker cli
 
 
 
-###2. 安装依赖
+### 2. 安装依赖
 
 
 
@@ -176,7 +176,7 @@ docker cli
 
 
 
-###3. 设置prisma
+### 3. 设置prisma
 
 
 
@@ -186,7 +186,7 @@ docker cli
 
 
 
-###4. 运行到浏览器
+### 4. 运行到浏览器
 
 
 
@@ -208,7 +208,7 @@ docker cli
 
 
 
-###5. 在浏览器打开 http://localhost:3001
+### 5. 在浏览器打开 http://localhost:3001
 
 
 
@@ -224,22 +224,22 @@ docker cli
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 如果你喜欢折腾，那么下面的几款教程可能适合你。
 
-####【[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/ "迅雷下载“学习资料”的教程")】
+#### 【[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/ "迅雷下载“学习资料”的教程")】
 
-####【[Netflix使用教程及玩法！](https://inurl.top/archives/netflixjiaocheng/ "Netflix使用教程及玩法！")】
+#### 【[Netflix使用教程及玩法！](https://inurl.top/archives/netflixjiaocheng/ "Netflix使用教程及玩法！")】
 
-####【[国内如何观看迪士尼Disney+视频？](https://inurl.top/archives/Disney/ "国内如何观看迪士尼Disney+视频？")】
+#### 【[国内如何观看迪士尼Disney+视频？](https://inurl.top/archives/Disney/ "国内如何观看迪士尼Disney+视频？")】
 
 
 
 如果你不喜欢折腾，那么下面的几款教程可能适合你。
 
-####【[5折！爱奇艺、优酷会员、腾讯视频会员、京东Plus会员低至5折优惠购买攻略！](https://inurl.top/archives/shipinvip/ "5折！爱奇艺、优酷会员、腾讯视频会员、京东Plus会员低至5折优惠购买攻略！")】
+#### 【[5折！爱奇艺、优酷会员、腾讯视频会员、京东Plus会员低至5折优惠购买攻略！](https://inurl.top/archives/shipinvip/ "5折！爱奇艺、优酷会员、腾讯视频会员、京东Plus会员低至5折优惠购买攻略！")】
 
-####【[免费看电视剧、电影的APP，无广告（附下载地址）](https://blog.gaomeluo.com/archives/mianfeishipinapp/ "免费看电视剧、电影的APP，无广告（附下载地址）")】
+#### 【[免费看电视剧、电影的APP，无广告（附下载地址）](https://blog.gaomeluo.com/archives/mianfeishipinapp/ "免费看电视剧、电影的APP，无广告（附下载地址）")】
 
-####【[安卓电视盒子应用合集（附下载地址）](https://blog.gaomeluo.com/archives/dianshihezi/ "安卓电视盒子应用合集（附下载地址）")】
+#### 【[安卓电视盒子应用合集（附下载地址）](https://blog.gaomeluo.com/archives/dianshihezi/ "安卓电视盒子应用合集（附下载地址）")】

@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 9754
 ---
-####《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
+#### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 wordpress是目前全球使用最多的建站程序之一，在国内也有非常多的人在使用，今天我们就来讲一讲如何安装wordpress程序。
 
@@ -14,21 +14,21 @@ wordpress是目前全球使用最多的建站程序之一，在国内也有非�
 
 
 
-####注意：
+#### 注意：
 
 这里承接的是这篇教程《[从0到1，手把手教你创建网站【保姆级教程】](https://blog.gaomeluo.com/archives/jianzhan/ "从0到1，手把手教你创建网站【保姆级教程】")》
 
 
 
-###建站所需材料、工具：
+### 建站所需材料、工具：
 
-####1、域名
+#### 1、域名
 
 域名可以在阿里云、腾讯云、华为云等平台上都可以注册的。尽量选择.com、.cn、.net等后缀域名，因为好备案，一些奇怪后缀的域名有可能是无法备案的。考虑到这些后缀域名资源快要枯竭了，想注册一个好域名基本上不太可能了，可以选择可以备案的稀有后缀域名注册，尽量短一些。
 
 
 
-####2、服务器
+#### 2、服务器
 
 推荐使用云服务器。购买云服务器，分2种情况。一种是购买国内服务器，另一种是购买国外服务器。
 
@@ -38,7 +38,7 @@ wordpress是目前全球使用最多的建站程序之一，在国内也有非�
 
 
 
-####3、FTP工具
+#### 3、FTP工具
 
 FTP工具使用`FileZilla`就可以，免费的，还好用。
 
@@ -48,7 +48,7 @@ FTP工具使用`FileZilla`就可以，免费的，还好用。
 
 
 
-###搭建wordpress前准备工作：
+### 搭建wordpress前准备工作：
 
 
 
@@ -60,9 +60,9 @@ FTP工具使用`FileZilla`就可以，免费的，还好用。
 
 
 
-###wordpress安装详细步骤：
+### wordpress安装详细步骤：
 
-####1、下载wordpress程序安装包
+#### 1、下载wordpress程序安装包
 
 wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
@@ -72,7 +72,7 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 
 
-####2、更改数据库信息
+#### 2、更改数据库信息
 
 在解压的文件夹里，找到`wp-config-sample.php`文件，重命名为：`wp-config.php`，并填写相关信息，如下图，填写完成之后，记得保存一下。
 
@@ -82,7 +82,7 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 
 
-####3、上传wordpress程序
+#### 3、上传wordpress程序
 
 
 
@@ -98,7 +98,7 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 
 
-####4、安装wordpress程序
+#### 4、安装wordpress程序
 
 打开浏览器，输入域名，即可弹出安装界面。填上相关网站信息，点击”安装Wordpress”按钮，按照提示一步一步的来，即可完成。
 
@@ -116,7 +116,7 @@ wordpress官网下载地址：`https://cn.wordpress.org/download/`
 
 
 
-###Wordpress拓展
+### Wordpress拓展
 
 
 
@@ -130,7 +130,7 @@ wordpress安装完成之后，你可能还需要折腾折腾，由于某些不�
 
 
 
-####扩展阅读：
+#### 扩展阅读：
 
 《[【图文】云服务器如何安装宝塔面板？](https://blog.gaomeluo.com/archives/anzhuangbt/ "【图文】云服务器如何安装宝塔面板？")》
 

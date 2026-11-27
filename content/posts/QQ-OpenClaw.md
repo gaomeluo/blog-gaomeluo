@@ -8,7 +8,7 @@ views: 321
 ---
 ![](https://img.inurl.link/i/4baa6a00-515a-4ef5-9af6-28bc8abe7374)
 
-##一、前期准备：
+## 一、前期准备：
 
 1、对接前你需要已经安装好了OpenClaw，安装教程参考《[手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "手把手教你在云服务器上安装openclaw")》
 
@@ -22,7 +22,7 @@ views: 321
 
 
 
-##二、注册QQ开放平台并创建机器人
+## 二、注册QQ开放平台并创建机器人
 
 
 
@@ -68,11 +68,11 @@ AppSecret
 
 *
 
-##三、OpenClaw接入QQ
+## 三、OpenClaw接入QQ
 
 以我的教程来讲，针对不同的环境有2种方案接入方案。
 
-###1、原生接入
+### 1、原生接入
 
 到终端中依次执行下面的命令：
 
@@ -94,7 +94,7 @@ AppSecret
 
 
 
-###2、云服务器平台一键接入
+### 2、云服务器平台一键接入
 
 很多服务器厂商针对OpenClaw推出了专用“**应用镜像**”，可以一键接入。
 
@@ -104,7 +104,7 @@ AppSecret
 
 
 
-####阿里云的位置大概如下：
+#### 阿里云的位置大概如下：
 
 ![](https://img.inurl.link/i/9cd7cacd-3813-4aa4-9224-bb3c6aeeb04b)
 
@@ -114,7 +114,7 @@ AppSecret
 
 
 
-####腾讯云的位置大概如下：
+#### 腾讯云的位置大概如下：
 
 ![](https://img.inurl.link/i/1cdef80e-4385-4688-baf9-d7f1546d4339)
 
@@ -128,7 +128,7 @@ AppSecret
 
 
 
-##四、在QQ中与QQ机器人互动
+## 四、在QQ中与QQ机器人互动
 
 
 

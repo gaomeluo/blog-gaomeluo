@@ -10,11 +10,11 @@ views: 820
 
 
 
-###Cachify插件使用方法
+### Cachify插件使用方法
 
 
 
-####配置方法:
+#### 配置方法:
 
 配置方法非常简单，这里缓存方式推荐使用Mencached。（使用的前提需求服务器安装Mencached，参考教程：【[wordpress建站，如何对服务器进行优化？](https://blog.gaomeluo.com/archives/wpfuwuqiyouhua/ "wordpress建站，如何对服务器进行优化？")】）
 
@@ -24,7 +24,7 @@ views: 820
 
 
 
-####伪静态规则:
+#### 伪静态规则:
 
 插件内选项配置好之后，需要在 Nginx 站点伪静态中 添加下边的规则。
 
@@ -86,7 +86,7 @@ views: 820
 
 
 
-####查看方法:
+#### 查看方法:
 
 
 
@@ -94,7 +94,7 @@ views: 820
 
 
 
-###Cachify插件下载地址：
+### Cachify插件下载地址：
 
 
 

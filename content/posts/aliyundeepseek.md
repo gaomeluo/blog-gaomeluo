@@ -8,9 +8,9 @@ views: 492
 ---
 本教程教大家如何使用阿里云 GPU 实例 ECS 基于 Ollama + Open WebUI 部署 DeepSeek R1 模型的过程。
 
-##准备材料
+## 准备材料
 
-####阿里云服务器传送门：https://iil.ink/aliyungpu
+#### 阿里云服务器传送门：https://iil.ink/aliyungpu
 
 
 
@@ -22,7 +22,7 @@ views: 492
 
 
 
-##安装步骤
+## 安装步骤
 
 1、###Ubuntu 安装 ollama
 
@@ -238,7 +238,7 @@ docker compose 部署时出现下面的错误
 
 
 
-##扩展阅读：
+## 扩展阅读：
 
 [【教程】本地部署 DeepSeek](https://blog.gaomeluo.com/archives/bushuDeepSeek/ "【教程】本地部署 DeepSeek")
 

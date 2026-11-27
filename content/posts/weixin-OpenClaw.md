@@ -6,13 +6,13 @@ draft: false
 categories: ["yuanma"]
 views: 374
 ---
-###前期准备：
+### 前期准备：
 
 对接前你需要已经安装好了OpenClaw，安装教程参考《**[手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "手把手教你在云服务器上安装openclaw")**》
 
 
 
-##01、检查你的微信版本
+## 01、检查你的微信版本
 
 首先，微信需要升级到最新版。
 
@@ -50,7 +50,7 @@ views: 374
 
 
 
-##02、安装微信 OpenClaw CLI
+## 02、安装微信 OpenClaw CLI
 
 接入非常简单，在电脑上执行下面的命令：
 
@@ -114,7 +114,7 @@ views: 374
 
 
 
-##03、测试消息收发
+## 03、测试消息收发
 
 连接成功后，随便发个消息测试一下。
 
@@ -184,6 +184,6 @@ views: 374
 
 
 
-##更多教程
+## 更多教程
 
 [腾讯轻量云服务器配置的OpenClaw如何接入微信？](https://blog.gaomeluo.com/archives/tx-OpenClaw-weixin/ "腾讯轻量云服务器配置的OpenClaw如何接入微信？")

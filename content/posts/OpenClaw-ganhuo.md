@@ -10,7 +10,7 @@ views: 411
 
 
 
-####核心内容：
+#### 核心内容：
 
 1. OpenClaw与TRAE的协同工作原理
 
@@ -24,7 +24,7 @@ views: 411
 
 
 
-##一、方案介绍
+## 一、方案介绍
 
 
 
@@ -48,7 +48,7 @@ views: 411
 
 
 
-##二、配置前准备工作
+## 二、配置前准备工作
 
 
 
@@ -70,7 +70,7 @@ views: 411
 
 
 
-##三、一句话配置
+## 三、一句话配置
 
 
 
@@ -108,7 +108,7 @@ views: 411
 
 
 
-##四、安装后展示
+## 四、安装后展示
 
 
 
@@ -132,7 +132,7 @@ views: 411
 
 
 
-####案例一：用 OpenClaw 指挥 TRAE 制作一个官方论坛前端网页
+#### 案例一：用 OpenClaw 指挥 TRAE 制作一个官方论坛前端网页
 
 
 
@@ -142,7 +142,7 @@ views: 411
 
 
 
-####案例二：用飞书指挥 OpenClaw 作为项目经理，不断打磨案例一中的论坛前端
+#### 案例二：用飞书指挥 OpenClaw 作为项目经理，不断打磨案例一中的论坛前端
 
 
 
@@ -172,11 +172,11 @@ views: 411
 
 
 
-##五、TRAEClaw GitHub包地址
+## 五、TRAEClaw GitHub包地址
 
 
 
-####项目地址
+#### 项目地址
 
 GitHub 仓库：`https://github.com/firerlAGI/TraeClaw`
 
@@ -194,6 +194,6 @@ GitHub 仓库：`https://github.com/firerlAGI/TraeClaw`
 
 
 
-#####更多OpenClaw的玩法
+##### 更多OpenClaw的玩法
 
-#####关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")
+##### 关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")

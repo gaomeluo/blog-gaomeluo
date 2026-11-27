@@ -12,7 +12,7 @@ views: 762
 
 
 
-###TpCache缓存插件
+### TpCache缓存插件
 
 使用了TpCache+Redis组合以后，小伙伴纷纷反馈打开快到飞起。
 
@@ -22,7 +22,7 @@ TpCache缓存插件是减缓网站并发压力而开发的缓存插件，减少�
 
 
 
-###使用插件应注意事项
+### 使用插件应注意事项
 
 1.支持Memcache，Redis，Mysql三种驱动。
 
@@ -30,21 +30,21 @@ TpCache缓存插件是减缓网站并发压力而开发的缓存插件，减少�
 
 
 
-###下载TpCache插件
+### 下载TpCache插件
 
 
 
-#####1、夸克网盘链接：
+##### 1、夸克网盘链接：
 
 https://pan.quark.cn/s/dbf7d2712114
 
-#####2、迅雷网盘链接：
+##### 2、迅雷网盘链接：
 
 https://pan.xunlei.com/s/VOefRe1Tk85ovkzU7rdeHbU7A1?pwd=meay#
 
 
 
-###安装TpCache插件
+### 安装TpCache插件
 
 下载好TpCache插件，放入网站根目录/usr/plugins/文件夹下。
 
@@ -56,17 +56,17 @@ https://pan.xunlei.com/s/VOefRe1Tk85ovkzU7rdeHbU7A1?pwd=meay#
 
 
 
-#####如未安装Memcache，RedisPHP扩展，可以使用MySQL驱动；
+##### 如未安装Memcache，RedisPHP扩展，可以使用MySQL驱动；
 
 
 
 设置好后，可以强制刷新下首页试试看效果；
 
-####以上，如不想折腾redis则可到此结束。
+#### 以上，如不想折腾redis则可到此结束。
 
 
 
-###安装redis
+### 安装redis
 
 之前，我让大家用宝塔控制面板建站的作用体现到了（参考教程：[从0到1，手把手教你创建网站【保姆级教程】](https://blog.gaomeluo.com/archives/jianzhan/ "从0到1，手把手教你创建网站【保姆级教程】")），宝塔里面就可以直接安装redis。
 
@@ -84,7 +84,7 @@ https://pan.xunlei.com/s/VOefRe1Tk85ovkzU7rdeHbU7A1?pwd=meay#
 
 
 
-###安装 PHP redis扩展
+### 安装 PHP redis扩展
 
 
 

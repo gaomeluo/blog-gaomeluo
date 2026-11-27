@@ -14,7 +14,7 @@ views: 316
 
 
 
-####核心内容：
+#### 核心内容：
 
 1. 6个AI Agent如何接管日常工作，实现24小时自动化运转
 
@@ -24,7 +24,7 @@ views: 316
 
 
 
-##你的一天被接管了
+## 你的一天被接管了
 
 
 
@@ -72,7 +72,7 @@ Task Watcher 异步监控— Agent 承诺"审核通过后通知你"但实际做�
 
 
 
-##团队：1+5+6 阵型
+## 团队：1+5+6 阵型
 
 
 
@@ -80,7 +80,7 @@ Task Watcher 异步监控— Agent 承诺"审核通过后通知你"但实际做�
 
 
 
-#####Zoe（大龙虾）— CTO / 首席编排者
+##### Zoe（大龙虾）— CTO / 首席编排者
 
 
 
@@ -102,7 +102,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 ![](https://img.inurl.link/i/a66919e9-ded6-40fc-a7a3-5a0b520995a8)
 
-#####AI 哨兵（ainews）— 情报中枢
+##### AI 哨兵（ainews）— 情报中枢
 
 
 
@@ -124,7 +124,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-#####交易蜘蛛（Trading）— 量化分析师
+##### 交易蜘蛛（Trading）— 量化分析师
 
 
 
@@ -140,7 +140,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-#####Macro（首席经济学家）— 数据驱动的四层映射
+##### Macro（首席经济学家）— 数据驱动的四层映射
 
 
 
@@ -152,7 +152,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-#####内容蜘蛛（Content）— 内容策略师
+##### 内容蜘蛛（Content）— 内容策略师
 
 
 
@@ -180,7 +180,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-####管家蜘蛛（Butler）— 生活管家
+#### 管家蜘蛛（Butler）— 生活管家
 
 
 
@@ -196,7 +196,7 @@ Zoe 最有价值的能力是方案设计——三态通信协议、Task Watcher�
 
 
 
-####ACP 编码专家阵型
+#### ACP 编码专家阵型
 
 
 
@@ -212,7 +212,7 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-####团队设计教训
+#### 团队设计教训
 
 
 
@@ -224,7 +224,7 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-##一天是怎么过的
+## 一天是怎么过的
 
 
 
@@ -252,7 +252,7 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-##让这套系统跑起来：三个核心工程问题
+## 让这套系统跑起来：三个核心工程问题
 
 
 
@@ -260,11 +260,11 @@ Pi / Claude Code / Codex / OpenCode / Gemini / GPT-5.3-Codex，通过 ACP 协议
 
 
 
-##核心问题一：上下文是 Agent 的操作系统
+## 核心问题一：上下文是 Agent 的操作系统
 
 
 
-####问题：Agent 系统的热力学第二定律
+#### 问题：Agent 系统的热力学第二定律
 
 
 
@@ -280,7 +280,7 @@ Agent 就像一个没有操作系统的进程：它能处理输入、产出输�
 
 
 
-######P0 — 全团队瘫痪 8 小时
+###### P0 — 全团队瘫痪 8 小时
 
 
 
@@ -292,7 +292,7 @@ ainews 的 session 因为连续处理新闻和论文累积到235K tokens。Gatew
 
 
 
-######P1 — 3500 字报告被框架"优化"到 800 字
+###### P1 — 3500 字报告被框架"优化"到 800 字
 
 
 
@@ -300,7 +300,7 @@ ainews 的 session 因为连续处理新闻和论文累积到235K tokens。Gatew
 
 
 
-######P2 — 信息过载后关键规则失效
+###### P2 — 信息过载后关键规则失效
 
 
 
@@ -316,7 +316,7 @@ ainews 的 session 因为连续处理新闻和论文累积到235K tokens。Gatew
 
 
 
-#####第一层 — Context Engineering（设计 Agent 的信息架构）
+##### 第一层 — Context Engineering（设计 Agent 的信息架构）
 
 
 
@@ -372,7 +372,7 @@ Trading 的 15 个 Skills 中，stock_analysis（技术面评分）在每日扫�
 
 
 
-#####第二层 — Harness（框架自动管理）
+##### 第二层 — Harness（框架自动管理）
 
 
 
@@ -412,11 +412,11 @@ Agent 不需要"记住"所有对话——memoryFlush 提取的是 decisions/less
 
 
 
-##核心问题二：让 Agent 真正"记住"并"成长"
+## 核心问题二：让 Agent 真正"记住"并"成长"
 
 
 
-####问题：Agent 今天犯的错，明天还会犯
+#### 问题：Agent 今天犯的错，明天还会犯
 
 
 
@@ -432,7 +432,7 @@ chatbot 和 Agent 的分水岭就在这里：Agent 应该能从错误中学习�
 
 
 
-####解决：五层记忆 — 从人类认知模型中借鉴
+#### 解决：五层记忆 — 从人类认知模型中借鉴
 
 
 
@@ -518,7 +518,7 @@ L5 的 ontology 知识图谱记录实体关系（Agent/Task/MarketInsight/Decisi
 
 
 
-####真实进化案例
+#### 真实进化案例
 
 
 
@@ -580,7 +580,7 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-####假设驱动的迭代 — 从修 Bug 到科学方法
+#### 假设驱动的迭代 — 从修 Bug 到科学方法
 
 
 
@@ -600,7 +600,7 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-####自主进化机制：哪些是 OpenClaw 自带的，哪些是我们加的
+#### 自主进化机制：哪些是 OpenClaw 自带的，哪些是我们加的
 
 
 
@@ -612,11 +612,11 @@ Zoe 每周生成Tech Radar 报告，从 ainews 的情报中提取技术趋势，
 
 
 
-##核心问题三：多 Agent 协作是协议问题，不是群聊问题
+## 核心问题三：多 Agent 协作是协议问题，不是群聊问题
 
 
 
-####问题：把 Agent 放进群聊 ≠ 协作
+#### 问题：把 Agent 放进群聊 ≠ 协作
 
 
 
@@ -750,7 +750,7 @@ DRI 原则：一个问题只有一个 Directly Responsible Individual 出最终�
 
 
 
-#####五条联动链路
+##### 五条联动链路
 
 
 
@@ -786,7 +786,7 @@ Zoe 消费 Tech Radar 后做源码级评估，判断对现有系统的影响—�
 
 
 
-####Task Watcher — 解决"Agent 说了会做但实际没做"
+#### Task Watcher — 解决"Agent 说了会做但实际没做"
 
 
 
@@ -872,7 +872,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-##跑了半个月之后的认知变化
+## 跑了半个月之后的认知变化
 
 
 
@@ -896,7 +896,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-##如果你也想试试
+## 如果你也想试试
 
 
 
@@ -904,7 +904,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-####第 1-2 天：先让 1 个 Agent 稳定运行
+#### 第 1-2 天：先让 1 个 Agent 稳定运行
 
 
 
@@ -924,7 +924,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-####第 3-5 天：加第 2 个，开始处理协作
+#### 第 3-5 天：加第 2 个，开始处理协作
 
 
 
@@ -936,7 +936,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-####第 2 周起：逐步扩展到完整阵型
+#### 第 2 周起：逐步扩展到完整阵型
 
 
 
@@ -972,7 +972,7 @@ completed ≠ delivered：工作完成 ≠ 结果送达，分离两个状态避�
 
 
 
-##附录：技术栈快速参考
+## 附录：技术栈快速参考
 
 
 
@@ -1020,6 +1020,6 @@ Fallback 链：gpt-5.4 → k2.5 → qwen3.5-plus → ollama/qwen3:8b
 
 
 
-#####更多OpenClaw的玩法
+##### 更多OpenClaw的玩法
 
-#####关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")
+##### 关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")

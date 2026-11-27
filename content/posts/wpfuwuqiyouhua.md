@@ -18,7 +18,7 @@ views: 744
 
 
 
-###一、安装Memcached
+### 一、安装Memcached
 
 
 
@@ -38,7 +38,7 @@ views: 744
 
 
 
-###二、PHP开启 OPCache 和 Memcached 扩展
+### 二、PHP开启 OPCache 和 Memcached 扩展
 
 
 
@@ -50,7 +50,7 @@ views: 744
 
 
 
-###三、MySQL设置MySQL Query Cache
+### 三、MySQL设置MySQL Query Cache
 
 
 

@@ -6,7 +6,7 @@ draft: false
 categories: ["fuli", "ziyuan"]
 views: 1164
 ---
-###软件介绍
+### 软件介绍
 
 瓜子影视APP是一款专注于为用户提供高品质影视内容的平台。目前，我们已经在安卓端推出，而IOS和H5端的开发也正在紧锣密鼓地进行中。无论您是喜欢电影还是电视剧，我们都有您喜欢的内容。
 
@@ -16,7 +16,7 @@ views: 1164
 
 
 
-###APP预览
+### APP预览
 
 ![](https://img.inurl.link/i/343dcc63-6a89-4f8b-b5db-6d7cd0a96974)
 
@@ -54,13 +54,13 @@ views: 1164
 
 
 
-###下载地址：https://iil.ink/mianfeidianyingapp
+### 下载地址：https://iil.ink/mianfeidianyingapp
 
 备用链接：https://pan.xunlei.com/s/VOefmhOMAkhuIwtXCx9d6-fqA1?pwd=j5hb#
 
 
 
-####扩展阅读：
+#### 扩展阅读：
 
 【[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/ "迅雷下载“学习资料”的教程")】
 

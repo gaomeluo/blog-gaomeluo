@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 437
 ---
-##Hermes Agent 是什么
+## Hermes Agent 是什么
 
 在正式迁移之前，有必要了解一下 Hermes Agent 到底是什么。它是 Nous Research 打造的自进化 AI Agent，也是目前唯一一个内置学习闭环的 Agent 框架——它能从经验中创建技能，在使用过程中持续改进，主动保存知识，搜索自己的历史对话，并在跨会话中不断加深对用户的理解。
 
@@ -24,7 +24,7 @@ views: 437
 
 
 
-##Hermes 与 OpenClaw 的架构差异
+## Hermes 与 OpenClaw 的架构差异
 
 这两个工具表面上非常相似，但底层设计理念存在关键区别。OpenClaw 是围绕一个中央控制平面（Gateway）来组织的，由一个长期运行的进程负责会话管理、路由、工具执行和状态维护。而 Hermes 则把 Agent 自身的执行循环作为核心——一个可重复的"执行-学习-改进"周期，整个系统围绕这个循环来构建。
 
@@ -38,7 +38,7 @@ views: 437
 
 
 
-##迁移前的调研过程
+## 迁移前的调研过程
 
 我这次没有直接去翻 Hermes 的仓库文档，而是先和 Grok 聊了聊我的需求，让它帮我解读官方帖子的含义、梳理迁移的关键问题。
 
@@ -64,7 +64,7 @@ Grok 告诉我，hermes claw migrate 这行命令可以把 OpenClaw 里的记忆
 
 
 
-##正式迁移步骤
+## 正式迁移步骤
 
 调研完成后，我决定动手迁移。以下是我在终端中执行的完整流程。
 
@@ -122,7 +122,7 @@ Grok 告诉我，hermes claw migrate 这行命令可以把 OpenClaw 里的记忆
 
 
 
-##迁移后的文件变化
+## 迁移后的文件变化
 
 有几个重要的细节需要说明。迁移命令执行后，原来的 OpenClaw 文件夹会被重命名为 .openclaw.pre-migration，所有原始内容都完好保留。如果对 Hermes 不满意，可以随时切换回去。
 
@@ -136,7 +136,7 @@ Hermes 在兼容性上也做了细致的考虑。即使原来的 workspace 位�
 
 
 
-##实际使用体验
+## 实际使用体验
 
 迁移完成后，我用几个实际任务测试了 Hermes 的表现。
 
@@ -166,7 +166,7 @@ Hermes 在兼容性上也做了细致的考虑。即使原来的 workspace 位�
 
 
 
-##常用命令速查
+## 常用命令速查
 
 迁移和日常使用中会频繁用到以下命令：
 
@@ -196,6 +196,6 @@ Hermes 在兼容性上也做了细致的考虑。即使原来的 workspace 位�
 
 
 
-#####更多OpenClaw的玩法
+##### 更多OpenClaw的玩法
 
-#####关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")
+##### 关注教程：[玩转OpenClaw丨OpenClaw手把手的教程合辑](https://blog.gaomeluo.com/archives/wan-OpenClaw/ "玩转OpenClaw丨OpenClaw手把手的教程合辑")

@@ -6,7 +6,7 @@ draft: false
 categories: ["yuanma"]
 views: 61438
 ---
-####《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
+#### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 
 
@@ -14,7 +14,7 @@ Odoo被称为资源密集型应用程序，因此建议阿里云企业级性能�
 
 
 
-#####阿里云服务器：https://inurl.link/aliecs
+##### 阿里云服务器：https://inurl.link/aliecs
 
 
 
@@ -426,7 +426,7 @@ python3 -m venv odoo12-venv`
 
 
 
-###扩展阅读：
+### 扩展阅读：
 
 【[【图文】云服务器如何安装宝塔面板？](https://blog.gaomeluo.com/archives/anzhuangbt/ "【图文】云服务器如何安装宝塔面板？")】
 

@@ -14,7 +14,7 @@ views: 307
 
 
 
-##一、(新手必看) OpenClaw部署教程
+## 一、(新手必看) OpenClaw部署教程
 
 1、[【教程】手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "【教程】手把手教你在云服务器上安装openclaw")
 
@@ -30,7 +30,7 @@ views: 307
 
   
 
-##二、(实操必看) OpenClaw接入聊天应用
+## 二、(实操必看) OpenClaw接入聊天应用
 
 1、[【教程】手把手教你怎么把个人微信接入OpenClaw](https://blog.gaomeluo.com/archives/weixin-OpenClaw/ "【教程】手把手教你怎么把个人微信接入OpenClaw")
 
@@ -44,7 +44,7 @@ views: 307
 
 
 
-##三、OpenClaw使用场景及案例
+## 三、OpenClaw使用场景及案例
 
 1、[养虾实战教程：我用OpenClaw做了个能盯盘，也能深度复盘的投资agent](https://blog.gaomeluo.com/archives/OpenClaw-agent/ "养虾实战教程：我用OpenClaw做了个能盯盘，也能深度复盘的投资agent")
 

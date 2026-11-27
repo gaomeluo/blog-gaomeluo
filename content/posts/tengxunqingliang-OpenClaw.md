@@ -10,11 +10,11 @@ views: 276
 
 
 
-####腾讯轻量云服务器购买地址：[传送门](https://iil.ink/tengxunqingliang "传送门")
+#### 腾讯轻量云服务器购买地址：[传送门](https://iil.ink/tengxunqingliang "传送门")
 
 
 
-##前置准备工作
+## 前置准备工作
 
 OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack等常用聊天软件，并通过这些软件与OpenClaw进行交互。在您正式开始为OpenClaw配置接入微信之前，请依次检查如下事项是否准备完成：
 
@@ -92,6 +92,6 @@ OpenClaw（原Clawdbot）原生支持接入WhatsApp、Discord、Telegram、Slack
 
 
 
-##更多教程
+## 更多教程
 
 [【教程】手把手教你OpenClaw对接飞书教程](https://blog.gaomeluo.com/archives/openclaw-feishu/ "【教程】手把手教你OpenClaw对接飞书教程")
