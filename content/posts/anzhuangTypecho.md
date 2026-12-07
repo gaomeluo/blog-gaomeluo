@@ -5,6 +5,7 @@ date: "2024-09-08T18:16:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 841
+tags: ["Typecho", "服务器", "wordpress"]
 ---
 我之前的网站用的是Wordpress，后来转战到Typecho了，对于我这种用户来讲，Typecho已经足够使用了。
 

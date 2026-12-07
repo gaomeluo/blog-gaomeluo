@@ -5,6 +5,7 @@ date: "2023-09-14T13:40:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 7304
+tags: ["Linux", "centos"]
 ---
 OpenCV( 开源计算机视觉库)是一个开放源代码计算机视觉库，支持所有主要操作系统。它可以利用多核处理的优势，并具有 GPU 加速功能以实现实时操作。
 

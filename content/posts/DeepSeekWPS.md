@@ -5,6 +5,7 @@ date: "2025-11-22T21:43:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 707
+tags: ["AI智能"]
 ---
 在之前的教程中，我们说了怎么在本地部署DeepSeek以及如何给本地部署的DeepSeek投喂数据。对这类内容感兴趣的小伙伴看过来。
 

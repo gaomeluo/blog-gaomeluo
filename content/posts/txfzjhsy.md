@@ -5,6 +5,7 @@ date: "2020-03-25T17:52:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 8479
+tags: ["服务器", "负载均衡"]
 ---
 前面我们写过《[阿里云负载均衡SLB怎么用](https://blog.gaomeluo.com/archives/alfzjhsy/ "阿里云负载均衡SLB怎么用")》，今天我们来讲讲腾讯云负载均衡CLB怎么用。
 

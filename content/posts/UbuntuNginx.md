@@ -5,6 +5,7 @@ date: "2026-10-21T00:04:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 12747
+tags: ["服务器", "Nginx", "ubuntu"]
 ---
 ginx（发音为“engine-x”）是一种流行的 Web 服务器软件，以其高性能和可靠性而闻名。它是许多流行网站使用的开源软件，包括 Netflix、GitHub 和 WordPress。Nginx 可以用作 Web 服务器、负载均衡器、反向代理和 HTTP 缓存等。
 

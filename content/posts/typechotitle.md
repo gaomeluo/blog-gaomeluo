@@ -5,6 +5,7 @@ date: "2025-11-22T22:26:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 30095
+tags: ["Typecho"]
 ---
 本文承接的是这篇教程《[【教程】如何安装Typecho网站程序？](https://blog.gaomeluo.com/archives/anzhuangTypecho/ "【教程】如何安装Typecho网站程序？")》
 

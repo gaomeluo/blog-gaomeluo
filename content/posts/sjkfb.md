@@ -5,6 +5,7 @@ date: "2020-03-25T17:49:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 8741
+tags: ["数据库"]
 ---
 之前的教程《[如何处理高并发流量问题](https://blog.gaomeluo.com/archives/chulibingfa/ "如何处理高并发流量问题")》中提到需要对数据库进行优化。
 

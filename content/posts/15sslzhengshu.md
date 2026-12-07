@@ -5,6 +5,7 @@ date: "2026-10-20T23:59:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 1811
+tags: ["服务器", "ssl证书"]
 ---
 这个ssl证书虽好，但是Cloudflare必须得用他们的CDN节点，有点儿操蛋，国外的速度还可以，但是国内的速度实在是太慢了，还是用国内的好一些。
 

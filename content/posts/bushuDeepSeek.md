@@ -5,6 +5,7 @@ date: "2025-11-22T19:43:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 707
+tags: ["AI智能"]
 ---
 最近DeepSeek太火了，以至于每个小伙伴都想试试。DeepSeek 的到来可谓是开启了全民AI热潮。
 

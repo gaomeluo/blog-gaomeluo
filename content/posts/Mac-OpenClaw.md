@@ -5,6 +5,7 @@ date: "2026-06-07T22:23:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 285
+tags: ["AI智能", "openclaw"]
 ---
 突然想——家里还有一台2015款的MacBook Pro还在吃灰,扔了可惜,用又担心装不上。
 

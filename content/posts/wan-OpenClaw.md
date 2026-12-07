@@ -5,6 +5,7 @@ date: "2026-06-09T22:27:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 307
+tags: ["AI智能", "openclaw"]
 ---
 如何拥有属于24小时服务自己的小龙虾？
 

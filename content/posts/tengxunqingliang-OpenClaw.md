@@ -5,6 +5,7 @@ date: "2026-05-26T23:40:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 276
+tags: ["Linux", "服务器", "openclaw"]
 ---
 我之前教大家《**[【教程】手把手教你在云服务器上安装openclaw](https://blog.gaomeluo.com/archives/openclaw/ "【教程】手把手教你在云服务器上安装openclaw")**》，如果你还没有部署自己的 OpenClaw，还可以通过购买腾讯的轻量云服务器，一键秒级部署指南一键秒级部署指南，一键即可在几秒内完成部署。
 

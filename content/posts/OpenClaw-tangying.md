@@ -5,6 +5,7 @@ date: "2026-06-09T23:36:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 430
+tags: ["AI智能", "openclaw"]
 ---
 授人以鱼不如授人以渔，希望本文能够打开你的思路，走向财富的大门。
 

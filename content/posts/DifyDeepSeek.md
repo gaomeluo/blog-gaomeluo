@@ -5,6 +5,7 @@ date: "2025-11-22T21:41:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 679
+tags: ["AI智能", "DeepSeek"]
 ---
 Dify是一个新兴的平台，旨在简化AI应用的开发和部署过程。本文将详细介绍如何使用Dify来搭建基于DeepSeek的本地知识库系统。
 

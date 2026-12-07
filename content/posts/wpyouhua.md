@@ -5,6 +5,7 @@ date: "2024-09-08T16:54:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 933
+tags: ["wordpress"]
 ---
 书接上文《[【教程】如何安装wordpress网站程序？](https://blog.gaomeluo.com/archives/anzhuangwordpress/ "【教程】如何安装wordpress网站程序？")》
 

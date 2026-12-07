@@ -5,6 +5,7 @@ date: "2026-06-09T22:00:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 352
+tags: ["AI智能", "openclaw"]
 ---
 ## 一、前期准备：
 

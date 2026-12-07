@@ -5,6 +5,7 @@ date: "2023-08-13T16:17:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 4510
+tags: ["服务器"]
 ---
 ### 购买服务器
 

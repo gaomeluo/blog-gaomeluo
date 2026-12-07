@@ -5,6 +5,7 @@ date: "2026-06-22T22:49:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 655
+tags: ["服务器", "ssl证书"]
 ---
 上一篇的教程，教大家《**[如何用GitHub搭建自己的个人主页网站](https://blog.gaomeluo.com/archives/GitHub-web/ "如何用GitHub搭建自己的个人主页网站")**》
 

@@ -5,6 +5,7 @@ date: "2020-08-17T16:05:00+08:00"
 draft: false
 categories: ["fuli"]
 views: 4908
+tags: ["薅羊毛"]
 ---
 ## 薅羊毛最新可撸贴
 

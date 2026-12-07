@@ -5,6 +5,7 @@ date: "2025-02-22T14:30:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 750
+tags: ["服务器", "ssl证书"]
 ---
 发现新大陆了，这个SSL证书续签工具比他们的都好用。
 

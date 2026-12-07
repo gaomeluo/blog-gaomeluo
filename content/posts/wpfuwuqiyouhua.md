@@ -5,6 +5,7 @@ date: "2024-09-11T17:30:05+08:00"
 draft: false
 categories: ["yuanma"]
 views: 744
+tags: ["服务器", "wordpress"]
 ---
 上一期，我们讲到《[wordpress性能优化方案 全面提升wordpress打开速度](https://blog.gaomeluo.com/archives/wpyouhua/ "wordpress性能优化方案 全面提升wordpress打开速度")》。其中一项是如何对wordpress建站的服务器进行优化，来提高wordpress网站的速度。
 

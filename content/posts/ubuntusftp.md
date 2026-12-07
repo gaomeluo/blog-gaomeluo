@@ -5,6 +5,7 @@ date: "2023-08-29T17:27:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 5842
+tags: ["Linux", "服务器", "ubuntu", "sftp"]
 ---
 ### 什么是 SFTP？
 

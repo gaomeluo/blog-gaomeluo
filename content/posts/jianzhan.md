@@ -5,6 +5,7 @@ date: "2024-09-05T16:13:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 825
+tags: ["Linux", "centos", "Typecho", "服务器", "数据库", "Nginx"]
 ---
 网上建站的程序有很多，比如：wordpress、dedecms、Discuz、Typecho等等，
 

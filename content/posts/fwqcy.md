@@ -5,6 +5,7 @@ date: "2026-10-17T21:37:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 30963
+tags: ["服务器"]
 ---
 #### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 

@@ -5,6 +5,7 @@ date: "2024-09-10T16:37:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 882
+tags: ["wordpress"]
 ---
 上一期，我们讲到《[wordpress性能优化方案 全面提升wordpress打开速度](https://blog.gaomeluo.com/archives/wpyouhua/ "wordpress性能优化方案 全面提升wordpress打开速度")》。其中一项就是如何通过CDN为wordpress提速。
 

@@ -5,6 +5,7 @@ date: "2020-03-25T17:41:00+08:00"
 draft: false
 categories: ["daijinqun"]
 views: 4703
+tags: ["服务器"]
 ---
 这是最新版的购买阿里云服务器省钱攻略：2019年5月30日更新。
 

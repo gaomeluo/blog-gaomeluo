@@ -5,6 +5,7 @@ date: "2024-09-11T18:31:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 855
+tags: ["wordpress"]
 ---
 上一期，我们讲到《[wordpress性能优化方案 全面提升wordpress打开速度](https://blog.gaomeluo.com/archives/wpyouhua/ "wordpress性能优化方案 全面提升wordpress打开速度")》。其中一项是wordpress开启Memcached缓存，来提高wordpress网站的速度。
 

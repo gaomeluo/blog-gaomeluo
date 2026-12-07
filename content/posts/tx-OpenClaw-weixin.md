@@ -5,6 +5,7 @@ date: "2026-05-27T09:54:34+08:00"
 draft: false
 categories: ["yuanma"]
 views: 284
+tags: ["Linux", "服务器", "AI智能", "openclaw"]
 ---
 书接上文，上一篇教程讲到《**[腾讯轻量云服务器一键配置OpenClaw](https://blog.gaomeluo.com/archives/tengxunqingliang-OpenClaw/ "腾讯轻量云服务器一键配置OpenClaw")**》
 

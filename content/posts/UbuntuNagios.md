@@ -5,6 +5,7 @@ date: "2023-09-08T09:37:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 6698
+tags: ["Linux", "ubuntu", "Apache"]
 ---
 ## Nagios 的功能
 

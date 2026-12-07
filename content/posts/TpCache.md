@@ -5,6 +5,7 @@ date: "2024-09-23T15:39:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 762
+tags: ["Typecho", "服务器"]
 ---
 上一期，我们讲到《[【教程】如何安装Typecho网站程序？](https://blog.gaomeluo.com/archives/anzhuangTypecho/ "【教程】如何安装Typecho网站程序？")》。今天来讲一下如何优化Typecho网站的响应速度。
 

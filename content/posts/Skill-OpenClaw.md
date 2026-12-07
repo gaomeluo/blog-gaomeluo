@@ -5,6 +5,7 @@ date: "2026-06-09T23:33:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 559
+tags: ["AI智能", "openclaw"]
 ---
 OpenClaw生态中的赚钱新思路：卖Skill、卖服务、卖产能，月入数万不是梦。
 

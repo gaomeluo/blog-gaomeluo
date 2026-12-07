@@ -5,6 +5,7 @@ date: "2025-11-22T21:55:00+08:00"
 draft: false
 categories: ["yuanma", "ziyuan"]
 views: 1294
+tags: ["破解"]
 ---
 想用IDM直接下载百度网盘里的资料，还得做一些准备工作。
 

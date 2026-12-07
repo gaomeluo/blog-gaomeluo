@@ -5,6 +5,7 @@ date: "2023-08-16T13:15:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 6551
+tags: ["服务器"]
 ---
 ### 为什么要推荐购买香港的云服务器？
 

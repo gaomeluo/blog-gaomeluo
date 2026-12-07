@@ -5,6 +5,7 @@ date: "2026-06-09T23:34:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 411
+tags: ["AI智能", "openclaw"]
 ---
 一句话远程指挥TRAE干活，解放你的双手！来看看开发者如何通过OpenClaw轻松实现远程任务调度。
 

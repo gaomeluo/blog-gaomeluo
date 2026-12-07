@@ -5,6 +5,7 @@ date: "2020-03-25T17:35:00+08:00"
 draft: false
 categories: ["fuli", "daijinqun"]
 views: 4323
+tags: ["搬瓦工", "Vultr", "服务器", "数据库"]
 ---
 ![20191028213253.png](https://img.inurl.link/i/936d3b66-2f9d-4885-a850-3c8ec84c13b1)
 

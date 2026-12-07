@@ -5,6 +5,7 @@ date: "2026-08-10T11:08:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 744
+tags: ["AI智能", "DeepSeek", "openclaw"]
 ---
 虽然很多厂子都有免费Token，但是都有额度的，不可能无限量的供应，要么每日限、每月限、要么是注册赠送多少。
 

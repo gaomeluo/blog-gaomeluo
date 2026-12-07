@@ -5,6 +5,7 @@ date: "2025-02-14T17:08:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 574
+tags: ["AI智能"]
 ---
 在上一篇文章中，我们说了怎么在本地部署DeepSeek。对本地部署DeepSeek感兴趣的小伙伴看过来。
 

@@ -5,6 +5,7 @@ date: "2023-08-12T18:44:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 2249
+tags: ["Linux", "服务器"]
 ---
 本文为您介绍如何使用迁云工具，把其他服务商的服务器项目迁移到阿里云服务器上。
 

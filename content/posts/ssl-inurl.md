@@ -5,6 +5,7 @@ date: "2026-10-23T22:10:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 315
+tags: ["服务器", "ssl证书"]
 ---
 很多网友网站做成了之后，网站是`http://www.demo.com`形式的，不安全，因为现在的网站基本上都是`https://www.demo.com`，就是浏览器网址栏前面带一个锁状的网址。
 

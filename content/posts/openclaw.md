@@ -5,6 +5,7 @@ date: "2026-05-26T22:37:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 296
+tags: ["Linux", "服务器", "openclaw"]
 ---
 执行一键安装脚本，安装openclaw，只要是按照下面的步骤，一步一步操作，就能安装下来。
 

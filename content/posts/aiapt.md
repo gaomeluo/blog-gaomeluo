@@ -5,6 +5,7 @@ date: "2024-08-25T16:24:00+08:00"
 draft: false
 categories: ["yuanma", "ziyuan"]
 views: 782
+tags: ["AI智能"]
 ---
 ![](https://img.inurl.link/i/0116d6fe-a599-4d4b-b024-107207f559a0)
 

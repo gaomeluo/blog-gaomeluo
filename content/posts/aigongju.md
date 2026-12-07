@@ -5,6 +5,7 @@ date: "2023-07-10T09:36:00+08:00"
 draft: false
 categories: ["yuanma", "fuli"]
 views: 4065
+tags: ["AI智能"]
 ---
 ### 一、免费的AI制作短视频：
 

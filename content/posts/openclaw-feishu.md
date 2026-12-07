@@ -5,6 +5,7 @@ date: "2026-05-26T23:05:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 317
+tags: ["Linux", "服务器", "openclaw"]
 ---
 ### 前期准备：
 

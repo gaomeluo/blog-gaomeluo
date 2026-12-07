@@ -5,6 +5,7 @@ date: "2024-09-10T17:34:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 834
+tags: ["wordpress"]
 ---
 上一期，我们讲到《[wordpress性能优化方案 全面提升wordpress打开速度](https://blog.gaomeluo.com/archives/wpyouhua/ "wordpress性能优化方案 全面提升wordpress打开速度")》。其中一项是如何用阿里云的OSS，让wordpress站实现动静分离。
 

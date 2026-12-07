@@ -5,6 +5,7 @@ date: "2023-08-11T17:36:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 1987
+tags: ["服务器", "ssl证书"]
 ---
 上一篇文章，我们讲到《[服务器如何安装宝塔控制面板](https://blog.gaomeluo.com/archives/anzhuangbt/ "服务器如何安装宝塔控制面板")》，下面我来教大家如何给大家的网站上个https的小锁。
 

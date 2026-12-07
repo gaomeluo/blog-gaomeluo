@@ -5,6 +5,7 @@ date: "2024-08-24T18:12:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 959
+tags: ["服务器", "Docker"]
 ---
 ![](https://img.inurl.link/i/58eb5aea-ffbd-4f9a-a7b6-89bba7fe66c6)
 

@@ -5,6 +5,7 @@ date: "2026-10-23T21:50:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 261
+tags: ["服务器"]
 ---
 独乐了不如众乐乐，今天分享一个我自己用的NAV网站导航系统。
 

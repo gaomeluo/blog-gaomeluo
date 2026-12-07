@@ -5,6 +5,7 @@ date: "2020-03-25T17:50:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 6570
+tags: ["服务器"]
 ---
 前面搞了个教程教大家《[如何处理高并发流量问题？](https://blog.gaomeluo.com/archives/chulibingfa/ "如何处理高并发流量问题？")》
 

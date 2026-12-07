@@ -5,6 +5,7 @@ date: "2025-02-25T16:41:10+08:00"
 draft: false
 categories: ["yuanma"]
 views: 492
+tags: ["服务器", "AI智能"]
 ---
 本教程教大家如何使用阿里云 GPU 实例 ECS 基于 Ollama + Open WebUI 部署 DeepSeek R1 模型的过程。
 

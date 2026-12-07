@@ -5,6 +5,7 @@ date: "2026-06-12T22:05:02+08:00"
 draft: false
 categories: ["yuanma"]
 views: 446
+tags: ["AI智能", "openclaw"]
 ---
 ![](https://img.inurl.link/i/c57645b7-a463-4881-99ee-ace7bf1c608b)
 

@@ -5,6 +5,7 @@ date: "2024-08-27T15:46:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 959
+tags: ["Linux", "服务器"]
 ---
 ### 一、基本介绍
 

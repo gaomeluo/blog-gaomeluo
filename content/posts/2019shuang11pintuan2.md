@@ -5,6 +5,7 @@ date: "2020-03-25T17:32:00+08:00"
 draft: false
 categories: ["fuli"]
 views: 3843
+tags: ["搬瓦工", "Vultr", "服务器"]
 ---
 我们都知道阿里云的学生机便宜，是性价比最高的云服务器。
 

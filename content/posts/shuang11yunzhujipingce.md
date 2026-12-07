@@ -5,6 +5,7 @@ date: "2020-03-25T17:20:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 7191
+tags: ["服务器"]
 ---
 ![0001.jpg](https://img.inurl.link/i/3df20ada-a739-4ec0-bcea-e4c11b4dbc5c)
 

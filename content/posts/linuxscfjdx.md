@@ -5,6 +5,7 @@ date: "2020-03-25T17:47:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 10638
+tags: ["服务器"]
 ---
 我们在[处理大流量网站并发问题](https://blog.gaomeluo.com/archives/chulibingfa/ "处理大流量网站并发问题")时，会通过限制网站上传文件的大小，来解决一部分并发流量。下面来讲一下Linux系统如何上传文件的大小。如果你的是win系统，可参考《[如何限制windows系统服务器上传文件的大小](https://blog.gaomeluo.com/archives/winscfjdx/ "如何限制windows系统服务器上传文件的大小")》。
 

@@ -5,6 +5,7 @@ date: "2026-06-06T21:32:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 583
+tags: ["AI智能"]
 ---
 给 Codex 装上这 6 个 GitHub Skills，直接让它参与整条视频制作流程。
 

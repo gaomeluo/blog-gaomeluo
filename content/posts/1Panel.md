@@ -5,6 +5,7 @@ date: "2024-08-30T15:17:00+08:00"
 draft: false
 categories: ["ziyuan"]
 views: 940
+tags: ["Linux", "centos", "服务器", "ssl证书", "ubuntu"]
 ---
 ### 教程目的：
 

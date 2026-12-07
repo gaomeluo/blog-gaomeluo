@@ -5,6 +5,7 @@ date: "2025-11-22T22:28:00+08:00"
 draft: false
 categories: ["daijinqun"]
 views: 8481
+tags: ["Vultr"]
 ---
 #### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 

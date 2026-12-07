@@ -5,6 +5,7 @@ date: "2023-08-12T18:22:00+08:00"
 draft: false
 categories: ["yuanma"]
 views: 1397
+tags: ["Linux", "服务器"]
 ---
 ### 操作场景
 
