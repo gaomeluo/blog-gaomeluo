@@ -263,4 +263,15 @@ WorkBuddy登录一直转圈，先检查浏览器。NAS这种环境里默认没�
 
 这篇写到这份上，该踩的坑我都踩过了。你按步骤走，遇到卡住的地方对照第八节看一眼，基本都能解决。
 
-如果想接着折腾建站，可以看我这篇《[从0到1，手把手教你创建网站【保姆级教程】](https://blog.gaomeluo.com/archives/jianzhan/)》：
+WorkBuddy 有签到送积分活动，如果你的工作量少，免费的基本上够用，如果工作量大的话，**推荐用阿里云的Token plan，反正我用的比较顺手，最主要的是便宜**。
+
+**阿里云的Token plan：https://t.aliyun.com/U/froH4v**
+
+## 更多玩法
+[【教程】nas怎样下载电影？（PT、BT一网打尽）](https://zhuanlan.zhihu.com/p/623175195)
+
+[NAS如何安装迅雷套件实现远程下载](https://zhuanlan.zhihu.com/p/623461726)
+
+[NAS上Emby的海报墙搜刮不出来怎么办？【解决方案】](https://inurl.top/archives/embyhaibao/)
+
+[迅雷下载“学习资料”的教程](https://inurl.top/archives/xiazaixuexiziliao/)
