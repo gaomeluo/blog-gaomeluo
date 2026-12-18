@@ -7,6 +7,7 @@ categories: ["yuanma"]
 description: 从环境、配置、安装到使用方式，把 NAS 云桌面这条命令的完整落地过程一步一步写出来，踩过的坑都标在对应步骤里。
 ---
 
+为了解决不同电脑之间，workbuddy数据同步、训练模型同步问题，我做了个这样一个平台，随时随地都能无缝衔接workbuddy。
 
 之前写过一篇《**[给绿联NAS装个WorkBuddy，公司VS家里两不误](https://blog.gaomeluo.com/archives/nas-workbuddy/)**》，讲的是怎么在 NAS 宿主机上直装 Debian 图形桌面和 WorkBuddy。
 
