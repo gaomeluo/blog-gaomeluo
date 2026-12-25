@@ -22,7 +22,7 @@ const api = async (path, opts = {}) => {
 const toast = (msg) => { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 2600); };
 let state = { status: {}, files: [], siteCfg: null, postCache: null };
 
-/* ---------- 统一图片上传：优先外部图床（粘贴截图自动上传），否则本地媒体库 ---------- */
+/* ---------- 么罗博客独立图片上传：走自有图床 img.inurl.link，不进入标准系统 ---------- */
 async function uploadImages(files) {
   if (!state.siteCfg) { try { await loadSiteCfg(); } catch (_) {} }
   const host = state.siteCfg?.data?.imageHost;
@@ -1159,8 +1159,8 @@ async function viewSite() {
       ${field('site.logo', 'Logo 图片 URL（可留空）', d.site.logo)}
       <p class="muted" style="margin:12px 0 0">分类在左侧「🗂 分类」中单独管理，支持自定义标题与 URL 路径。</p>
     </div>
-    <div class="panel"><h2>图片上传 / 图床</h2>
-      <p class="muted" style="margin:0 0 12px">启用外部图床后，写作时<strong>粘贴截图自动上传</strong>，选图也直接上传并返回永久外链（如 <code>https://img.inurl.link/api/paste-upload</code>）；关闭则存入本站媒体库。</p>
+    <div class="panel"><h2>图片上传 / 独立图床</h2>
+      <p class="muted" style="margin:0 0 12px">启用后，写作时<strong>粘贴截图自动上传</strong>到本站专属图床并返回永久外链；关闭则存入本站媒体库。</p>
       <label class="nav-blank" style="display:inline-flex;margin-bottom:10px"><input type="checkbox" data-k="imageHost.enabled" ${d.imageHost?.enabled ? 'checked' : ''}> 启用外部图床（粘贴截图自动上传）</label>
       ${field('imageHost.url', '图床上传接口 URL', d.imageHost?.url)}
     </div>

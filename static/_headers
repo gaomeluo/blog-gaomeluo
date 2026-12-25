@@ -1,6 +1,6 @@
 # Cloudflare Pages 自定义响应头
-# 策略：与么罗博客及新页 XinPress 保持一致
-#   后台/编辑器整套实时拉取（no-cache），其余静态资源保守兜底缓存 300 秒。
+# 策略与么罗博客 blog.gaomeluo.com 保持一致：
+#   后台 / 编辑器整套实时拉取最新版本（no-cache），其余静态资源保守兜底缓存 300 秒。
 #   /api/* 由 Functions 各自设置 Cache-Control: no-store，不在此重复。
 
 # 全站基础安全头
@@ -8,13 +8,13 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
 
-# 新页后台整套：HTML + CSS / JS / 缩略图都必须实时拿最新版本
+# 后台整套：HTML + CSS / JS / 缩略图都必须实时拿最新版本
 /admin/*
   Cache-Control: no-cache, no-store, must-revalidate
   Pragma: no-cache
   Expires: 0
 
-# 旧编辑器路由兼容
+# 兼容旧编辑器路由（若从么罗博客迁移，/editor 会跳转到 /admin/）
 /editor
   Cache-Control: no-cache, no-store, must-revalidate
   Pragma: no-cache
