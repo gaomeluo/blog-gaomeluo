@@ -12,6 +12,7 @@ summaryLength = 60
 
 # ===== 站点副标题（顶栏/横幅用） =====
 [params]
+  demo = false
   description = "不要问我搞么罗，我都不知道要搞么罗~"
 
 # ===== 永久链接：1:1 还原原 Typecho 结构 =====
