@@ -23,6 +23,7 @@
       </div>
       <div class="article-foot">
         <a href="/admin/" target="_blank" rel="noopener">✎ 在后台编辑此文</a>
+        {{ with $.Site.Data.site.comments }}{{ if .enabled }}<a href="#comments">评论</a>{{ end }}{{ end }}
         <span>用新页 XinPress 搭建</span>
       </div>
     </article>
