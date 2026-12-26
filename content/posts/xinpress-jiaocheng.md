@@ -1,5 +1,5 @@
 ---
-title: 【教程】新页 XinPress：免服务器免数据库，手把手搭建自己的博客网站
+title: 【教程】新页 XinPress：0成本、免服务器、免数据库，手把手搭建自己的博客网站
 date: 2026-12-26
 slug: xinpress-jiaocheng
 categories: ["yuanma"]
@@ -12,6 +12,10 @@ draft: false
 也有些人会写点 Hugo、Hexo 这类静态博客，速度快、不用维护数据库，可每次发文章都得打开命令行敲命令、改 Markdown、再 push 到 GitHub，对新手来说实在是不友好，想找个可视化后台都难。
 
 今天给大家推荐一款我自己也在用的建站工具——**新页 XinPress**，它把 GitHub 仓库、Cloudflare 免费托管和一个可视化的文章后台融合到了一起。你只需要在浏览器里打开后台写文章，点一下「保存」，文章就自动提交到你的 GitHub 仓库并发布上线，约 1 分钟生效。不用买服务器，不用装数据库，也不用敲一行命令，而且整套程序免费开源，数据全部留在你自己的仓库里。
+
+内置有3套模板，官网、博客、个人主页，随意切换。
+
+**0成本，不需要服务器、数据库，你只需要掏钱买个域名就行了。**
 
 新页 XinPress 官网：https://xinpress.inurl.link/
 
@@ -49,11 +53,13 @@ draft: false
 
 ### 二、一键云部署（推荐，不用服务器，约 5 分钟）
 
+这里有一个致命问题，你可能
+
 这是最省事的方式，全程不用买服务器、不用敲命令、不用装数据库，靠 Cloudflare 免费额度就能跑起来。
 
 打开官网 https://xinpress.inurl.link/ ，点击页面上那个黑色的「Deploy to Cloudflare」按钮。
 
-![](https://img.inurl.link/i/b1a622e6-6fa5-4307-b38d-4af6eb25c69c)
+![](https://img.inurl.link/i/cf0c2646-2cf3-4489-a8ed-0e5d82068ab4)
 
 **① 点哪里授权、怎么授权**
 
