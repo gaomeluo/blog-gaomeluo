@@ -47,17 +47,37 @@ draft: false
 
 演示站看明白了，下面正式开始搭自己的站。
 
-### 二、一键云部署（推荐，不用服务器）
+### 二、一键云部署（推荐，不用服务器，约 5 分钟）
 
-这是最省事的方式，全程不用买服务器、不用敲命令，靠 Cloudflare 免费额度就能跑起来。
+这是最省事的方式，全程不用买服务器、不用敲命令、不用装数据库，靠 Cloudflare 免费额度就能跑起来。
 
 打开官网 https://xinpress.inurl.link/ ，点击页面上那个黑色的「Deploy to Cloudflare」按钮。
 
 ![](https://img.inurl.link/i/b1a622e6-6fa5-4307-b38d-4af6eb25c69c)
 
-第一次点会让你登录 GitHub 授权，然后 Cloudflare 会自动把开源模板复制到你自己的 GitHub 账号下，并帮你创建好 Pages 项目和构建配置，一路点「继续 / 授权 / 部署」即可。
+**① 点哪里授权、怎么授权**
 
-等个几十秒，Cloudflare 会分配给你一个 `你的项目名.pages.dev` 的网址，打开就能看到站点了。有自己域名的，再到 Cloudflare Pages 项目的「Custom domains」里绑定上去，HTTPS 证书会自动配好，不用自己申请。
+第一次点会跳到 Cloudflare 的部署页，先登录（或注册）Cloudflare，然后点「Connect to GitHub」→「Authorize Cloudflare」。这时会弹出 GitHub 的授权页面，勾选允许 Cloudflare 访问你的仓库，点「Authorize（授权）」就完成了。授权的作用是让 Cloudflare 把开源模板复制到你自己的 GitHub 账号下（fork 一份），以后后台保存文章也能自动提交到这个仓库。
+
+**② 确认仓库名，完成安装**
+
+授权回来后，页面上会让你确认新仓库的名字（默认 `xinpress-template`，可以改成 `my-blog` 之类），构建命令 `hugo --minify`、输出目录 `public` 都已经自动填好，不用动。点「Deploy to Cloudflare」，等个几十秒，Cloudflare 就会自动构建并分配一个 `你的项目名.pages.dev` 的网址，打开就能看到站点了。
+
+**③ 绑定 KV 和环境变量（后台登录的关键，别漏）**
+
+Cloudflare 的 Deploy 按钮不会自动绑定 KV，这一步要手动补一下，否则后台进不去。到 Cloudflare 控制台点开你刚建的项目：
+
+1. 先建 KV：左侧「Workers & Pages → KV → Create a namespace」，名字随意，比如 `XINPRESS_KV`；
+2. 绑定 KV：回到项目 →「Settings → Functions → KV namespace bindings → Add binding」，变量名**必须填 `XINPRESS_KV`**，值选刚建的那个命名空间；
+3. 加环境变量：项目 →「Settings → Environment variables → Add secret」，添加 `GITHUB_TOKEN`（你的 GitHub 个人令牌，生成时勾选 `repo` 读写权限）和 `GITHUB_REPO`（填 `你的GitHub用户名/仓库名`，也就是第 ② 步 fork 出来的那个仓库）。
+
+保存后触发一次重新部署（在「Deployments」里点「Retry deployment」，或进后台随便改一下设置触发重建）。之后后台的登录校验、文章保存全靠这套配置，配一次就行。
+
+**④ 绑定自己的域名，以及 HTTPS 证书怎么选**
+
+有自己域名的，到项目 →「Custom domains → Set up a custom domain」，输入你的域名（如 `blog.example.com`），按提示加一条 CNAME 解析即可，Cloudflare 会自动签好 HTTPS 证书。
+
+但这里有个坑要提前说清楚：**Cloudflare Pages 绑定自定义域名必须开「小黄云」（代理模式）才会自动签证书**，而小黄云会把访问流量绕到 Cloudflare 的海外节点，国内打开往往比较慢。如果你更看重国内访问速度，建议改用下面「第九节」的服务器独立版：域名直接解析到自己的国内服务器（灰云，不经 Cloudflare 代理），再用免费证书工具 https://ssl.inurl.link/ 签发并自动续签 Let's Encrypt + ZeroSSL 证书，速度会快一大截，证书也不用自己维护续期（第九节有详细步骤）。
 
 整个过程就三步：一键部署模板 → 设置管理员账号密码 → 后台写作自动发布。
 
@@ -65,9 +85,9 @@ draft: false
 
 站点部署好之后，在网址后面加上 `/admin/` 打开后台，比如 `https://你的域名/admin/`。
 
-第一次打开会让你初始化管理员账号和密码，填好保存就行。这个账号密码是服务端托管校验的，你不用去碰 GitHub 令牌，也不用担心令牌泄露。以后每次进后台，输入账号密码登录即可。
+第一次打开会让你初始化管理员账号和密码，填好点「创建并进入」就行。这个账号密码经 PBKDF2 加密存在 Cloudflare KV 里，由服务端校验，你不用去碰 GitHub 令牌，也不用担心令牌泄露。以后每次进后台，输入账号密码登录即可。
 
-![](https://img.inurl.link/i/ce53adf8-11cb-4fc7-80f6-4733b6192d5c)
+![](https://img.inurl.link/i/d75fdb46-7f92-4f9e-ad8d-6f9be3b27459)
 
 登录进来就是仪表盘，上面能看到文章数、页面数、当前主题，还有「写新文章」「上传图片」「切换主题」「迁移老站」这些快捷操作，下面列出最近的文章。
 
@@ -86,12 +106,12 @@ draft: false
 
 点左侧「新建文章」，就进入了可视化编辑器：
 
-![](https://img.inurl.link/i/978fae89-e650-42ee-803f-320b9146862f)
+![](https://img.inurl.link/i/d875dabf-f634-4f0f-8367-48dc2796fc41)
 
 1. 最上面填**文章标题**；
 2. **Slug** 是网址里那一段，留空会自动生成，也可以自己填英文；
-3. 选好**分类**、**标签**，需要的话填**缩略图**地址；
-4. 中间是编辑区，上面有一排工具栏（加粗、斜体、标题、列表、链接、插图、代码等），直接点按钮就能套用格式，不用死记 Markdown 符号，同时也完全兼容 Markdown 语法，右侧还能实时预览；
+3. 选好**分类**、**标签**，需要的话填**缩略图**地址（右侧的「选图」可以上传或挑图，「首图」一键取正文第一张图）；
+4. 中间是编辑区，上面有一排工具栏（加粗、斜体、标题、列表、链接、插图、代码等），直接点按钮就能套用格式，不用死记 Markdown 符号，同时也完全兼容 Markdown 语法；下面采用**左右双栏等高布局**，左边写 Markdown、右边实时预览，滚动自动同步，写的时候一眼就能看到排版效果，不会因为插图而错位；
 5. 右上角点「保存文章」，就自动提交到仓库并发布上线，不用再敲任何命令。
 
 如果只想先存着不公开，勾选「保存为草稿（不发布上线）」即可，改好了再取消勾选发布。
@@ -168,7 +188,11 @@ draft: false
 
 ### 九、不想用 Cloudflare？装到自己服务器 / 宝塔面板
 
-如果你有自己的服务器（腾讯云、阿里云等）或者装了宝塔面板，也可以不用 GitHub 和 Cloudflare，直接用服务器独立版。
+如果你有自己的服务器（腾讯云、阿里云等）或者装了宝塔面板，也可以不用 GitHub 和 Cloudflare，直接用服务器独立版，国内访问速度还更快。
+
+**先说清楚一个大家最关心的问题：不需要数据库。** 很多朋友看到「账号登录」就以为要装 MySQL、建库、连数据库，其实新页是免数据库设计：云部署版把账号密码加密存在 Cloudflare KV，服务器独立版则存在安装包自动生成的本地 `.xpdata/kv.json` 里。所以宝塔里**不用建数据库、不用装 MySQL、不用填数据库连接信息**，首次打开 `/admin/` 直接设置管理员账号密码就能登录，跟装 WordPress 完全两回事。
+
+还没装宝塔服务器的，可以先看这篇图文：[【图文】云服务器如何安装宝塔面板？](https://blog.gaomeluo.com/archives/anzhuangbt/)。装好宝塔后，在「软件商店」装一个 **Node.js 20.x 或 22.x**（后台服务需要 Node.js 18 以上），然后点「网站 → 添加站点」，填域名、PHP 选「纯静态」即可，不用勾选数据库。
 
 打开官网 https://xinpress.inurl.link/ ，点「服务器版下载（宝塔）」，下载 `xinpress-server-v1.1.1.tar.gz` 安装包（约 19MB，里面已经打包好了 Hugo 程序和预构建站点，解压即用）：
 
@@ -180,9 +204,23 @@ draft: false
 cd /www/wwwroot/你的域名 && bash install-bt.sh
 ```
 
-脚本会自动初始化管理员账号、启动后台服务并生成 Nginx 配置片段。最后在宝塔里把网站目录指向 `public/`，把生成的 `nginx-bt.conf` 粘贴到配置文件，重载 Nginx，打开 `/admin/` 就能写作了。
+脚本会自动检查 Node.js、准备好 Hugo、首次构建静态站、启动后台服务（注册为 systemd 常驻，监听 3789 端口），并生成 `nginx-bt.conf` 配置片段和初始管理员账号文件 `.xpdata/initial-admin.txt`。最后在宝塔里做两步：
 
-服务器版保存文章后会直接本地重建静态站，约 1 秒上线，数据存在本地磁盘，不依赖 GitHub 和 Cloudflare，后台、主题、功能和云部署版完全一致。
+1. 「网站 → 设置 → 网站目录」，把运行目录设为安装目录下的 `public/`；
+2. 「网站 → 设置 → 配置文件」，把生成的 `nginx-bt.conf` 内容粘贴到 `server { ... }` 里，保存并重载 Nginx。
+
+然后打开 `https://你的域名/admin/`，用初始账号登录（登录后可在「账号设置」里改密码），就能开始写作了。服务器版保存文章后会直接本地重建静态站，约 1 秒上线，数据存在本地磁盘，不依赖 GitHub 和 Cloudflare，后台、主题、功能和云部署版完全一致。
+
+**再配一个 HTTPS 证书：推荐用 https://ssl.inurl.link/（不走小黄云，自动续签）**
+
+服务器版最怕的坑，就是很多人又去套 Cloudflare 小黄云，结果国内访问被拖慢。既然站点已经在自己的国内服务器上，域名直接用 A 记录解析到服务器（灰云，不开启 Cloudflare 代理）就好，证书则用免费的 https://ssl.inurl.link/ 来签发和自动续签：
+
+1. 打开 https://ssl.inurl.link/ 注册登录，控制台点「+ 添加域名」，填你的域名（不带 `https://` 和 `/`），点「添加并获取 DNS 指引」；
+2. 按提示在域名解析里加 **1 条 `_acme-challenge` 的 CNAME 记录**（只用于验证，不影响网站访问和现有解析），一般 1–5 分钟生效；
+3. 回到控制台点「签发」，平台通过 DNS-01 验证自动向 Let's Encrypt / ZeroSSL 申请免费证书，状态变成「已签发」后下载证书（`.pem` 和 `.key`）；
+4. 在宝塔「网站 → 设置 → SSL → 其他证书」里，把 `.pem` 粘贴到证书、`.key` 粘贴到密钥，保存并开启「强制 HTTPS」即可。（付费版还能在签发/续签后自动部署到宝塔 Nginx，连手动粘贴都省了。）
+
+之后每 90 天到期前平台自动续签，你不用装 certbot、不用登服务器、不用管续期，网站 HTTPS 一直有效，国内访问也不经过 Cloudflare，速度最快。证书每一步的详细图文，也可以看官方的 [使用教程](https://ssl.inurl.link/docs.html)。
 
 ### 写在最后
 
