@@ -1,10 +1,10 @@
 ---
-title: "【教程】新页 XinPress：免服务器免数据库，手把手搭建自己的博客网站"
-slug: xinpress-jiaocheng
+title: 【教程】新页 XinPress：免服务器免数据库，手把手搭建自己的博客网站
 date: 2026-12-26
+slug: xinpress-jiaocheng
 categories: ["yuanma"]
-views: 1
-tags: ["建站", "新页XinPress", "Cloudflare"]
+tags: ["建站","新页XinPress","Cloudflare"]
+draft: false
 ---
 
 很多网友想自己搭个博客或者网站，一搜教程全是买服务器、装宝塔、装数据库、再装 WordPress 或者 Typecho，光环境就能折腾大半天，后面还要时不时升级程序、补安全漏洞、备份数据库，稍微不注意站点就挂了。
@@ -116,7 +116,7 @@ tags: ["建站", "新页XinPress", "Cloudflare"]
 
 ![](https://img.inurl.link/i/55c94db9-4a6e-40b3-aa08-0f7e426f2638)
 
-**3）图片上传 / 图床**：这里填你的图床上传接口（比如我用的是 `https://img.inurl.link/api/paste-upload`），勾选「启用外部图床」后，写作时粘贴截图就会自动上传到图床，返回永久外链，不占用 GitHub 仓库空间；不启用则图片存到本站媒体库。
+**3）图片上传 / 图床**：这里填你的图床上传接口，勾选「启用外部图床」后，写作时粘贴截图就会自动上传到图床，返回永久外链，不占用 GitHub 仓库空间；不启用则图片存到本站媒体库。
 
 ![](https://img.inurl.link/i/b1aa9a66-7dba-42d8-a4bf-e5452da79778)
 
