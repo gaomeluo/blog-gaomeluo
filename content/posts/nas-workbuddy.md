@@ -1,9 +1,10 @@
 ---
 title: 【教程】给绿联NAS装个WorkBuddy，公司VS家里两不误
-slug: nas-workbuddy
 date: 2026-12-11
-tags: ["NAS"]
+slug: nas-workbuddy
 categories: ["yuanma"]
+tags: ["NAS"]
+draft: false
 ---
 
 最新方案《[**【教程】NAS + workbuddy 打造的全场景 AI 办公工作台**](https://blog.gaomeluo.com/archives/nas-ai-workbuddy/)》
@@ -271,7 +272,7 @@ WorkBuddy登录一直转圈，先检查浏览器。NAS这种环境里默认没�
 
 WorkBuddy 有签到送积分活动，如果你的工作量少，免费的基本上够用，如果工作量大的话，**推荐用阿里云的Token plan，反正我用的比较顺手，最主要的是便宜**。
 
-**阿里云的Token plan：https://t.aliyun.com/U/froH4v**
+**阿里云的Token plan：https://inurl.link/aliyuntokenplan**
 
 ## 更多玩法
 [【教程】nas怎样下载电影？（PT、BT一网打尽）](https://zhuanlan.zhihu.com/p/623175195)
