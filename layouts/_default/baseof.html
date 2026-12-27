@@ -28,7 +28,6 @@
   {{ if $demo }}<link rel="stylesheet" href="/css/demo.css?v=20261225l">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="alternate" type="application/rss+xml" href="/index.xml" title="{{ $cfg.site.name }}">
-  {{ with (or $cfg.analytics $cfg.site.analytics) }}<script>window.addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://inurl.link/track.js';s.setAttribute('data-site',{{ . | jsonify }});document.body.appendChild(s);},{once:true});</script>{{ end }}
 </head>
 <body data-theme="{{ $theme }}"{{ if not $builtin }} data-custom-theme="1"{{ end }}{{ if $isPreview }} data-preview="1"{{ end }}>
   {{ if not $isPreview }}{{ partial (printf "themes/%s/header.html" $baseTheme) . }}{{ end }}
@@ -139,5 +138,6 @@
     bt.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
   })();
   </script>
+<script src="https://inurl.link/track.js" data-site="5d9bf3f9-a274-4cf5-b16a-ba5c513b69b1"></script>
 </body>
 </html>
