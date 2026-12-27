@@ -215,7 +215,7 @@ Cloudflare 的 Deploy 按钮不会自动绑定 KV，这一步要手动补一下�
 
 打开官网 https://xinpress.inurl.link/ ，点「服务器版下载（宝塔）」，下载 `xinpress-server-v1.1.1.tar.gz` 安装包（约 19MB，里面已经打包好了 Hugo 程序和预构建站点，解压即用）：
 
-![](https://img.inurl.link/i/8a6d46bc-9535-4bcd-ba21-c84ff0dc9ee0)
+![](https://img.inurl.link/i/f48eecb5-6fd6-4533-8924-50103b9deeb5)
 
 把压缩包解压到宝塔站点目录，比如 `/www/wwwroot/你的域名`，然后在该目录下执行一键安装脚本：
 
