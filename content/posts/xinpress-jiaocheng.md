@@ -1,5 +1,5 @@
 ---
-title: 【教程】新页 XinPress：0成本、免服务器、免数据库，手把手搭建自己的博客网站
+title: 【教程】新页 XinPress：0成本、免服务器、免数据库，一键搭建自己的博客网站
 date: 2026-12-26
 slug: xinpress-jiaocheng
 categories: ["yuanma"]
@@ -80,7 +80,7 @@ draft: false
 
 **② 确认仓库名，完成安装**
 
-授权回来后，页面上会让你确认新仓库的名字（默认 `xinpress-template`，可以改成 `my-blog` 之类），构建命令 `hugo --minify`、输出目录 `public` 都已经自动填好，不用动。点**「Deploy to Cloudflare」**，等个几十秒，Cloudflare 就会自动构建并分配一个 `你的项目名.pages.dev` 的网址，打开就能看到站点了。
+授权回来后，页面上会让你确认新仓库的名字（默认 `xinpress-template`，可以改成 `my-blog` 之类），构建命令 `hugo --minify`、输出目录 `public` 都已经自动填好，不用动。点 **「Deploy to Cloudflare」**，等个几十秒，Cloudflare 就会自动构建并分配一个 `你的项目名.pages.dev` 的网址，打开就能看到站点了。
 
 **③ 绑定 KV 和环境变量（后台登录的关键，别漏）**
 
