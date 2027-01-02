@@ -1,11 +1,11 @@
 ---
-title: "目前能下载电影的网址"
-slug: "xiazaimovie"
+title: 目前能下载电影的网址
 date: "2025-11-22T22:15:00+08:00"
-draft: false
+slug: xiazaimovie
 categories: ["yuanma"]
-views: 45672
+draft: false
 ---
+
 #### 《[Clash for OpenWRT（软路由）实现全屋设备科学上网【图文教程】](https://inurl.top/archives/ClashforOpenWRT/ "Clash for OpenWRT（软路由）实现全屋设备科学上网")》
 
 
@@ -14,7 +14,7 @@ views: 45672
 
 ### 影视剧打包下载：
 
-https://blog.gaomeluo.com/go/yingshidabao/
+[https://inurl.link/yingshidabao](https://inurl.link/yingshidabao)
 
 
 
@@ -22,7 +22,7 @@ https://blog.gaomeluo.com/go/yingshidabao/
 
 ### 杂铺下载：
 
-https://blog.gaomeluo.com/go/tmioe/
+[https://inurl.link/movie](https://inurl.link/movie)
 
 
 
