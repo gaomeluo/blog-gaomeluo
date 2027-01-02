@@ -1,5 +1,5 @@
 ---
-title: 【教程】新页 XinPress：0成本、免服务器、免数据库，一键搭建自己的博客网站
+title: 【教程】新页 XinPress：0成本、0服务器、0数据库，一键搭建自己的博客网站
 date: 2026-12-26
 slug: xinpress-jiaocheng
 categories: ["yuanma"]
