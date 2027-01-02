@@ -1,5 +1,5 @@
 ---
-title: 搬瓦工最新优惠码【2026年最新更新】
+title: 搬瓦工最新优惠码【2027年最新更新】
 date: "2020-03-25T17:03:00+08:00"
 slug: bandwagongyouhuima
 categories: ["daijinqun"]
